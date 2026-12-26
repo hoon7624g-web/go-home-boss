@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 82" width="144" height="82">
+  <!-- 월요일 주간 회고 칠판 (안쪽 짙은 초록 면을 넓혀 글자 대비 >9:1 확보) -->
+  <rect x="3" y="3" width="138" height="70" rx="6" fill="#d89b52" stroke="#1d2733" stroke-width="3"/>
+  <rect x="8" y="8" width="128" height="60" rx="3" fill="#1a4339" stroke="#1d2733" stroke-width="2.2"/>
+  <rect x="9" y="59" width="126" height="8" fill="#12312a"/>
+  <!-- 분필 받침 + 분필 + 지우개 -->
+  <rect x="12" y="70" width="120" height="8" rx="3" fill="#b46b2c" stroke="#1d2733" stroke-width="2.4"/>
+  <rect x="24" y="66" width="14" height="4.5" rx="1.5" fill="#ffffff" stroke="#1d2733" stroke-width="1.5"/>
+  <rect x="42" y="66" width="12" height="4.5" rx="1.5" fill="#ffd94d" stroke="#1d2733" stroke-width="1.5"/>
+  <rect x="98" y="63" width="22" height="8" rx="2" fill="#ff9d2b" stroke="#1d2733" stroke-width="1.8"/>
+  <!-- 자석 둘 (가장자리 배치) -->
+  <circle cx="15" cy="15" r="3.6" fill="#f2574c" stroke="#1d2733" stroke-width="1.6"/>
+  <circle cx="129" cy="15" r="3.6" fill="#ffd94d" stroke="#1d2733" stroke-width="1.6"/>
+</svg>

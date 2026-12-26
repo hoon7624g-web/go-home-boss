@@ -1,0 +1,344 @@
+{
+  "industry": "build",
+  "places": [
+    {
+      "key": "build-1",
+      "industry": "build",
+      "order": 1,
+      "name": "노을 지는 공사장",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "build-1-far.svg",
+          "webp": "build-1-far.webp",
+          "svgBytes": 27082,
+          "webpBytes": 26722,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "build-1-mid.svg",
+          "webp": "build-1-mid.webp",
+          "svgBytes": 67764,
+          "webpBytes": 35694,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "build-1-floor.svg",
+          "webp": "build-1-floor.webp",
+          "svgBytes": 1886,
+          "webpBytes": 5434,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "노을",
+      "mood": "뻥 뚫린 고층 현장 · 살구주황·황금·녹슨철골",
+      "palette": [
+        "#799ec0",
+        "#f4a975",
+        "#ffd07d",
+        "#b86744",
+        "#f5ba36"
+      ],
+      "landmarks": [
+        "좌우 철골 골조와 안전 난간",
+        "거실 소파를 매단 타워크레인",
+        "벽돌 팔레트와 노란 안전모 쓴 라바콘"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".build1-sofa",
+        "desc": "타워크레인에 매달린 소파가 노을 하늘에서 살랑살랑 그네탐",
+        "props": [
+          "transform"
+        ],
+        "duration": "5.4s"
+      }
+    },
+    {
+      "key": "build-2",
+      "industry": "build",
+      "order": 2,
+      "name": "지하 터널",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "build-2-far.svg",
+          "webp": "build-2-far.webp",
+          "svgBytes": 24209,
+          "webpBytes": 60560,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "build-2-mid.svg",
+          "webp": "build-2-mid.webp",
+          "svgBytes": 62213,
+          "webpBytes": 40590,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "build-2-floor.svg",
+          "webp": "build-2-floor.webp",
+          "svgBytes": 2201,
+          "webpBytes": 680,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "지하 (작업등)",
+      "mood": "대형 지하 굴착 현장 · 암갈색·호박 앰버·청록 광물",
+      "palette": [
+        "#6e4d37",
+        "#edd2a4",
+        "#44ccb6",
+        "#f5b832",
+        "#6b7e8a"
+      ],
+      "landmarks": [
+        "대형 원형 터널 굴착기 드릴 헤드",
+        "청록·황금 광물 결정과 아치형 철골 천장",
+        "테이크아웃 커피컵이 산처럼 쌓인 탄광차"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".build2-lamps",
+        "desc": "터널 천장의 호박색 작업등이 줄에 매달려 살랑 흔들림",
+        "props": [
+          "transform"
+        ],
+        "duration": "4.4s"
+      }
+    },
+    {
+      "key": "build-3",
+      "industry": "build",
+      "order": 3,
+      "name": "안개 낀 바다 다리",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "build-3-far.svg",
+          "webp": "build-3-far.webp",
+          "svgBytes": 9991,
+          "webpBytes": 13110,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "build-3-mid.svg",
+          "webp": "build-3-mid.webp",
+          "svgBytes": 27861,
+          "webpBytes": 22566,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "build-3-floor.svg",
+          "webp": "build-3-floor.webp",
+          "svgBytes": 1829,
+          "webpBytes": 3822,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "안개 낀 아침",
+      "mood": "해상 현수교 현장 · 옅은 청록 안개·스틸·오렌지 부표",
+      "palette": [
+        "#8db9c4",
+        "#d4ecee",
+        "#5a7887",
+        "#f5683d",
+        "#f5ba36"
+      ],
+      "landmarks": [
+        "안개 속으로 이어진 해상 현수교 주탑과 케이블",
+        "철골 주탑과 대형 케이블 드럼",
+        "바다 위에 떠 있는 버스만 한 거대 종이배"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".build3-boat",
+        "desc": "버스만 한 흰 종이배가 청록 바다 파도에 출렁거림",
+        "props": [
+          "transform"
+        ],
+        "duration": "4.2s"
+      }
+    },
+    {
+      "key": "build-4",
+      "industry": "build",
+      "order": 4,
+      "name": "사막 초고층 현장",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "build-4-far.svg",
+          "webp": "build-4-far.webp",
+          "svgBytes": 3725,
+          "webpBytes": 12484,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "build-4-mid.svg",
+          "webp": "build-4-mid.webp",
+          "svgBytes": 26080,
+          "webpBytes": 17890,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "build-4-floor.svg",
+          "webp": "build-4-floor.webp",
+          "svgBytes": 829,
+          "webpBytes": 4768,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "사막 정오",
+      "mood": "사막 초고층 현장 · 터키옥 하늘·황금 모래·유리 피라미드",
+      "palette": [
+        "#53bed6",
+        "#f7da86",
+        "#f5ba36",
+        "#72dcf0",
+        "#ead6b0"
+      ],
+      "landmarks": [
+        "공사 중인 거대 황금 유리 피라미드와 크레인",
+        "노란 굴착기와 사막 모래 언덕",
+        "사막 한가운데 외롭게 선 사무실 정수기와 낙타 볼라드"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".build4-hoist",
+        "desc": "피라미드 옆 크레인이 황금 블록을 천천히 오르내림",
+        "props": [
+          "transform"
+        ],
+        "duration": "4.5s"
+      }
+    },
+    {
+      "key": "build-5",
+      "industry": "build",
+      "order": 5,
+      "name": "눈보라 꼭대기",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "build-5-far.svg",
+          "webp": "build-5-far.webp",
+          "svgBytes": 3877,
+          "webpBytes": 5146,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "build-5-mid.svg",
+          "webp": "build-5-mid.webp",
+          "svgBytes": 51703,
+          "webpBytes": 38436,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "build-5-floor.svg",
+          "webp": "build-5-floor.webp",
+          "svgBytes": 828,
+          "webpBytes": 3882,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "눈보라 고공",
+      "mood": "구름 위 초고층 꼭대기 · 아이스블루·화이트·주황 방풍천",
+      "palette": [
+        "#87bedb",
+        "#e1f2fa",
+        "#ffffff",
+        "#628399",
+        "#f58438"
+      ],
+      "landmarks": [
+        "구름 바다 위 얼어붙은 철골과 주황 방풍천",
+        "철골 위에 친 작은 노란 텐트",
+        "허공에 혼자 우뚝 서 있는 엘리베이터 문"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".build5-snow",
+        "desc": "상공 눈송이들이 대각선으로 흩날림",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "3.6s"
+      }
+    },
+    {
+      "key": "build-6",
+      "industry": "build",
+      "order": 6,
+      "name": "화산 공장",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "build-6-far.svg",
+          "webp": "build-6-far.webp",
+          "svgBytes": 15437,
+          "webpBytes": 21504,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "build-6-mid.svg",
+          "webp": "build-6-mid.webp",
+          "svgBytes": 45893,
+          "webpBytes": 31936,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "build-6-floor.svg",
+          "webp": "build-6-floor.webp",
+          "svgBytes": 1902,
+          "webpBytes": 4742,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "용암 화산 (클라이맥스)",
+      "mood": "숨이 멎게 웅장한 화산 제철소 · 용암 황금·벽돌적·흑철",
+      "palette": [
+        "#54261e",
+        "#ff8d24",
+        "#ffe466",
+        "#66514d",
+        "#4ad2b8"
+      ],
+      "landmarks": [
+        "쌍둥이 용암 폭포와 중앙 거대 용광로 성채",
+        "쇳물이 쏟아지는 초대형 도가니와 철골 캣워크",
+        "파라솔 아래 선베드에서 쉬는 소화기들"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".sp4-embers",
+        "desc": "용암 폭포 위로 납작한 불꽃 불티들이 천천히 솟아오름",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "3.0s"
+      },
+      "alias": "sp-4"
+    }
+  ]
+}

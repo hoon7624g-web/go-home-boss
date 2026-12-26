@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 108" width="156" height="108">
+  <!-- 회장실 구름 위 황금 전망 창가 -->
+  <rect x="4" y="4" width="148" height="96" rx="6" fill="#b46b2c" stroke="#1d2733" stroke-width="3"/>
+  <clipPath id="tm2wh">
+    <rect x="10" y="10" width="136" height="84" rx="3"/>
+  </clipPath>
+  <g clip-path="url(#tm2wh)">
+    <!-- 노을 3단 납작 하늘 -->
+    <rect x="10" y="10" width="136" height="30" fill="#ff9d2b"/>
+    <rect x="10" y="40" width="136" height="28" fill="#ffc35a"/>
+    <rect x="10" y="68" width="136" height="26" fill="#fff4d8"/>
+    <!-- 큰 노을 해 -->
+    <circle cx="78" cy="56" r="18" fill="#fff4d8" stroke="#1d2733" stroke-width="2.2"/>
+    <!-- 발밑 구름 바다 -->
+    <path d="M6 80 Q22 66 40 76 Q56 64 78 75 Q98 63 118 76 Q134 68 150 80 V98 H6 Z" fill="#ffffff" stroke="#1d2733" stroke-width="2"/>
+    <path d="M6 88 H150 V98 H6 Z" fill="#f0d7a2"/>
+    <!-- 유리 사선 빛 -->
+    <polygon points="24,10 38,10 10,64 10,44" fill="#ffffff" opacity="0.4"/>
+  </g>
+  <!-- 황금 창살 -->
+  <line x1="78" y1="8" x2="78" y2="96" stroke="#1d2733" stroke-width="3.5"/>
+  <rect x="1" y="96" width="154" height="10" rx="4" fill="#ffd94d" stroke="#1d2733" stroke-width="2.6"/>
+  <rect x="3" y="101" width="150" height="3.5" fill="#d96d10"/>
+</svg>

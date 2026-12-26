@@ -1,0 +1,2516 @@
+{
+ "version": 2,
+ "viewBox": "0 -150 430 570",
+ "width": 430,
+ "height": 570,
+ "floorY": 236,
+ "topHeadroom": 150,
+ "rasterScale": 2,
+ "rasterWidth": 860,
+ "rasterHeight": 1140,
+ "parallax": {
+  "far": 0.25,
+  "mid": 0.6,
+  "floor": 1.0
+ },
+ "aliases": {
+  "sp-1": "it-6",
+  "sp-4": "build-6"
+ },
+ "specials": [
+  {
+   "sp": "sp-1",
+   "key": "it-6",
+   "name": "회장님의 황금 펜트하우스"
+  },
+  {
+   "sp": "sp-2",
+   "key": "sp-2",
+   "name": "달 지사"
+  },
+  {
+   "sp": "sp-3",
+   "key": "sp-3",
+   "name": "심해 지사"
+  },
+  {
+   "sp": "sp-4",
+   "key": "build-6",
+   "name": "화산 공장"
+  },
+  {
+   "sp": "sp-5",
+   "key": "sp-5",
+   "name": "구름 위 본사"
+  },
+  {
+   "sp": "sp-6",
+   "key": "sp-6",
+   "name": "끝나지 않는 야근 차원"
+  }
+ ],
+ "readyCount": 40,
+ "svgReadyCount": 40,
+ "totalCount": 40,
+ "places": [
+  {
+   "key": "it-1",
+   "industry": "it",
+   "order": 1,
+   "name": "스타트업 사무실",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "it-1-far.svg",
+     "webp": "it-1-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 23073,
+     "webpBytes": 18386
+    },
+    "mid": {
+     "svg": "it-1-mid.svg",
+     "webp": "it-1-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 85734,
+     "webpBytes": 41510
+    },
+    "floor": {
+     "svg": "it-1-floor.svg",
+     "webp": "it-1-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 759,
+     "webpBytes": 1228
+    }
+   },
+   "time": "아침",
+   "mood": "밝은 창가 · 화이트·민트·밝은 나무",
+   "palette": [
+    "#faf4e6",
+    "#9be2fa",
+    "#54ccb3",
+    "#f0d09c",
+    "#ff9e3d"
+   ],
+   "landmarks": [
+    "대형 통창과 아침 하늘",
+    "2층 복층 난간과 모니터 데스크",
+    "2층에서 쓰레기통으로 빠지는 주황 미끄럼틀"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".it1-clouds",
+    "desc": "창밖 뭉게구름이 천천히 좌우로 흘러감",
+    "props": [
+     "transform"
+    ],
+    "duration": "12s"
+   },
+   "still": "it-1.webp",
+   "thumb": "it-1-s.webp",
+   "wall": "#9be2fa",
+   "ground": "#cde6ec",
+   "mean": 200
+  },
+  {
+   "key": "it-2",
+   "industry": "it",
+   "order": 2,
+   "name": "아침의 공유 라운지",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "it-2-far.svg",
+     "webp": "it-2-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 20150,
+     "webpBytes": 15250
+    },
+    "mid": {
+     "svg": "it-2-mid.svg",
+     "webp": "it-2-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 39580,
+     "webpBytes": 27574
+    },
+    "floor": {
+     "svg": "it-2-floor.svg",
+     "webp": "it-2-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 971,
+     "webpBytes": 5986
+    }
+   },
+   "time": "화사한 오전",
+   "mood": "중층 공유 아트리움 · 버터크림·민트·따뜻한 우드",
+   "palette": [
+    "#fff7df",
+    "#b5ebfb",
+    "#ffd952",
+    "#48c7b0",
+    "#e3ad6d"
+   ],
+   "landmarks": [
+    "대형 아트리움 통창과 우드 천장",
+    "단 한 대뿐인 커피머신 앞 줄 서기 밧줄",
+    "사무실 의자를 통째로 삼킨 대형 빈백과 실내 나무"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".it2-steam",
+    "desc": "단독 커피머신 위로 따뜻한 커피 김이 피어오름",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "3.4s"
+   },
+   "still": "it-2.webp",
+   "thumb": "it-2-s.webp",
+   "wall": "#b5ebfb",
+   "ground": "#efe2c2",
+   "mean": 203
+  },
+  {
+   "key": "it-3",
+   "industry": "it",
+   "order": 3,
+   "name": "서버실 깊은 곳",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "it-3-far.svg",
+     "webp": "it-3-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 13216,
+     "webpBytes": 15776
+    },
+    "mid": {
+     "svg": "it-3-mid.svg",
+     "webp": "it-3-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 62366,
+     "webpBytes": 30956
+    },
+    "floor": {
+     "svg": "it-3-floor.svg",
+     "webp": "it-3-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1834,
+     "webpBytes": 1494
+    }
+   },
+   "time": "실내 (냉각 코어)",
+   "mood": "보안 핵심 서버 코어 · 틸블루·청회색·LED",
+   "palette": [
+    "#c8ebf7",
+    "#9ecde0",
+    "#4c839e",
+    "#6ee3cc",
+    "#ff8e80"
+   ],
+   "landmarks": [
+    "원형 대형 냉각 팬과 천장 데이터 케이블",
+    "양쪽 고층 서버 랙 타워",
+    "서버 위에 올린 얼음 양동이와 탁상 선풍기"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".it3-leds, .it3-wind",
+    "desc": "서버 LED 깜빡임과 선풍기 바람결",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "2.2s"
+   },
+   "still": "it-3.webp",
+   "thumb": "it-3-s.webp",
+   "wall": "#c8ebf7",
+   "ground": "#badce8",
+   "mean": 201
+  },
+  {
+   "key": "it-4",
+   "industry": "it",
+   "order": 4,
+   "name": "옥상 정원의 밤",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "it-4-far.svg",
+     "webp": "it-4-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 7868,
+     "webpBytes": 2446
+    },
+    "mid": {
+     "svg": "it-4-mid.svg",
+     "webp": "it-4-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 57533,
+     "webpBytes": 36712
+    },
+    "floor": {
+     "svg": "it-4-floor.svg",
+     "webp": "it-4-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1098,
+     "webpBytes": 6182
+    }
+   },
+   "time": "밤 (고층 루프탑)",
+   "mood": "고층 옥상 정원 · 딥틸나이트·따뜻한 전구·야경",
+   "palette": [
+    "#1e3c52",
+    "#507d96",
+    "#ffcf4d",
+    "#f28c4b",
+    "#4ad2b8"
+   ],
+   "landmarks": [
+    "별빛 도시 야경과 알전구 퍼걸러",
+    "스탠드가 켜진 야근용 미니 텐트",
+    "바비큐 그릴 위에 올려둔 노트북"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".it4-lights",
+    "desc": "루프탑 알전구 줄이 밤바람에 은은히 반짝이며 흔들림",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "3.8s"
+   },
+   "still": "it-4.webp",
+   "thumb": "it-4-s.webp",
+   "wall": "#2d5570",
+   "ground": "#597485",
+   "mean": 118
+  },
+  {
+   "key": "it-5",
+   "industry": "it",
+   "order": 5,
+   "name": "로봇 연구실",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "it-5-far.svg",
+     "webp": "it-5-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 20741,
+     "webpBytes": 19122
+    },
+    "mid": {
+     "svg": "it-5-mid.svg",
+     "webp": "it-5-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 36391,
+     "webpBytes": 32040
+    },
+    "floor": {
+     "svg": "it-5-floor.svg",
+     "webp": "it-5-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 698,
+     "webpBytes": 1100
+    }
+   },
+   "time": "백색광 연구실",
+   "mood": "최상위 R&D 비밀 연구소 · 화이트·라임민트·유리",
+   "palette": [
+    "#f3faf7",
+    "#8fe06e",
+    "#c7f2eb",
+    "#ffd44d",
+    "#f26a5b"
+   ],
+   "landmarks": [
+    "종이 커피잔을 조심스레 든 거대 로봇팔",
+    "중앙 원통형 유리 실험 부스와 플로우차트 보드",
+    "나무 개집 안에 주차된 로봇청소기"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".it5-arm",
+    "desc": "거대 로봇팔이 작은 커피잔을 안 쏟으려 살살 균형 잡음",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.2s"
+   },
+   "still": "it-5.webp",
+   "thumb": "it-5-s.webp",
+   "wall": "#dcf5f0",
+   "ground": "#d6ebe4",
+   "mean": 231
+  },
+  {
+   "key": "it-6",
+   "industry": "it",
+   "order": 6,
+   "name": "회장님의 황금 펜트하우스",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "it-6-far.svg",
+     "webp": "it-6-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 73105,
+     "webpBytes": 49602
+    },
+    "mid": {
+     "svg": "it-6-mid.svg",
+     "webp": "it-6-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 40486,
+     "webpBytes": 30346
+    },
+    "floor": {
+     "svg": "it-6-floor.svg",
+     "webp": "it-6-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 832,
+     "webpBytes": 6880
+    }
+   },
+   "alias": "sp-1",
+   "time": "최고층 밤 (클라이맥스)",
+   "mood": "숨이 멎게 화려한 회장님 황금 궁전 · 황금·아이보리 대리석·진홍 벨벳",
+   "palette": [
+    "#1b3552",
+    "#fff9eb",
+    "#f5c342",
+    "#cf3c3c",
+    "#545b63"
+   ],
+   "landmarks": [
+    "크리스털 샹들리에 3대와 대리석 기둥·야경",
+    "황금 동전이 폭포처럼 쏟아지는 사자 분수대",
+    "왕실 소파 옆에 덩그러니 놓인 싸구려 파란 목욕탕 의자"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".sp1-spark",
+    "desc": "황금 동전 분수 주변으로 반짝임이 별처럼 피어오름",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "2.4s"
+   },
+   "still": "it-6.webp",
+   "thumb": "it-6-s.webp",
+   "wall": "#1b3552",
+   "ground": "#545b63",
+   "mean": 165
+  },
+  {
+   "key": "food-1",
+   "industry": "food",
+   "order": 1,
+   "name": "튀김 주방",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "food-1-far.svg",
+     "webp": "food-1-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 12766,
+     "webpBytes": 6348
+    },
+    "mid": {
+     "svg": "food-1-mid.svg",
+     "webp": "food-1-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 64665,
+     "webpBytes": 40510
+    },
+    "floor": {
+     "svg": "food-1-floor.svg",
+     "webp": "food-1-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1067,
+     "webpBytes": 6942
+    }
+   },
+   "time": "점심",
+   "mood": "따뜻하고 바쁜 주방 · 주황·크림·스테인리스",
+   "palette": [
+    "#fdf1d8",
+    "#e7b388",
+    "#cfdce3",
+    "#eb8931",
+    "#ee5b4d"
+   ],
+   "landmarks": [
+    "고래 입 모양 초대형 스테인리스 환풍기",
+    "기름 바스켓이 올라온 튀김기",
+    "거대 뒤집개가 꽂힌 닭다리 산"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".food1-steam1, .food1-steam2",
+    "desc": "튀김기에서 만화 김이 환풍기 쪽으로 천천히 피어오름",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "3.4s"
+   },
+   "still": "food-1.webp",
+   "thumb": "food-1-s.webp",
+   "wall": "#fdf1d8",
+   "ground": "#e7b388",
+   "mean": 219
+  },
+  {
+   "key": "food-2",
+   "industry": "food",
+   "order": 2,
+   "name": "야시장 골목",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "food-2-far.svg",
+     "webp": "food-2-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 11370,
+     "webpBytes": 6940
+    },
+    "mid": {
+     "svg": "food-2-mid.svg",
+     "webp": "food-2-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 60767,
+     "webpBytes": 43362
+    },
+    "floor": {
+     "svg": "food-2-floor.svg",
+     "webp": "food-2-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 2504,
+     "webpBytes": 8378
+    }
+   },
+   "time": "깊은 밤 (야시장)",
+   "mood": "활기찬 직영 포차 거리 · 남청·홍등·따뜻한 호박빛",
+   "palette": [
+    "#223e57",
+    "#e8d7be",
+    "#f27c38",
+    "#f25e4f",
+    "#ffd86b"
+   ],
+   "landmarks": [
+    "좌우 줄무늬 직영 포차 천막과 홍등 줄",
+    "먼 골목 전통 기와 아치문",
+    "포차 지붕 위 치즈 고양이와 바닥까지 말린 단체주문 영수증"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".food2-l1, .food2-l2",
+    "desc": "줄에 매달린 야시장 홍등이 밤바람에 부드럽게 흔들림",
+    "props": [
+     "transform"
+    ],
+    "duration": "3.8s"
+   },
+   "still": "food-2.webp",
+   "thumb": "food-2-s.webp",
+   "wall": "#325673",
+   "ground": "#c9a682",
+   "mean": 171
+  },
+  {
+   "key": "food-3",
+   "industry": "food",
+   "order": 3,
+   "name": "비 오는 배달 골목",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "food-3-far.svg",
+     "webp": "food-3-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 16533,
+     "webpBytes": 17744
+    },
+    "mid": {
+     "svg": "food-3-mid.svg",
+     "webp": "food-3-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 39311,
+     "webpBytes": 40180
+    },
+    "floor": {
+     "svg": "food-3-floor.svg",
+     "webp": "food-3-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 821,
+     "webpBytes": 7682
+    }
+   },
+   "time": "비 오는 오후",
+   "mood": "서늘한 배달 거점 골목 · 청회·민트·노랑",
+   "palette": [
+    "#8fb2c7",
+    "#d9e8f0",
+    "#42bda8",
+    "#ffd23f",
+    "#f27c38"
+   ],
+   "landmarks": [
+    "하늘 다리로 이어진 배달 거점 건물과 픽업 락커",
+    "노란 배달통이 4단 쌓이고 미니 우산을 쓴 스쿠터",
+    "빗물 웅덩이가 반짝이는 젖은 골목길"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".food3-r1, .food3-r2",
+    "desc": "납작한 빗줄기가 비스듬히 부드럽게 내림",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "1.5s"
+   },
+   "still": "food-3.webp",
+   "thumb": "food-3-s.webp",
+   "wall": "#e2eef4",
+   "ground": "#7b95a8",
+   "mean": 204
+  },
+  {
+   "key": "food-4",
+   "industry": "food",
+   "order": 4,
+   "name": "빵 공장의 아침",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "food-4-far.svg",
+     "webp": "food-4-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 47957,
+     "webpBytes": 30224
+    },
+    "mid": {
+     "svg": "food-4-mid.svg",
+     "webp": "food-4-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 48804,
+     "webpBytes": 28698
+    },
+    "floor": {
+     "svg": "food-4-floor.svg",
+     "webp": "food-4-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 815,
+     "webpBytes": 4972
+    }
+   },
+   "time": "상쾌한 아침",
+   "mood": "대규모 중앙 제빵 공장 · 버터옐로·민트·코랄",
+   "palette": [
+    "#fff7e2",
+    "#f5d293",
+    "#6cc7b7",
+    "#f28b79",
+    "#f29e38"
+   ],
+   "landmarks": [
+    "구리 파이프와 아침 햇살 드는 아치형 공장 창",
+    "민트·코랄 대형 데크 오븐과 제빵 컨베이어",
+    "요리사 모자를 쓴 초대형 부푼 크루아상"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".food4-b1..3",
+    "desc": "갓 구운 크루아상과 도넛이 컨베이어 위를 천천히 지나감",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "5.4s"
+   },
+   "still": "food-4.webp",
+   "thumb": "food-4-s.webp",
+   "wall": "#fff3d4",
+   "ground": "#f5d9a8",
+   "mean": 206
+  },
+  {
+   "key": "food-5",
+   "industry": "food",
+   "order": 5,
+   "name": "초대형 냉동 창고",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "food-5-far.svg",
+     "webp": "food-5-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 27869,
+     "webpBytes": 15440
+    },
+    "mid": {
+     "svg": "food-5-mid.svg",
+     "webp": "food-5-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 41360,
+     "webpBytes": 29250
+    },
+    "floor": {
+     "svg": "food-5-floor.svg",
+     "webp": "food-5-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1638,
+     "webpBytes": 5384
+    }
+   },
+   "time": "서늘한 영하 실내",
+   "mood": "초대형 전국 콜드체인 허브 · 아이스블루·서리화이트·안전주황",
+   "palette": [
+    "#e3f4fc",
+    "#87b7d1",
+    "#ffffff",
+    "#f58b36",
+    "#3d6882"
+   ],
+   "landmarks": [
+    "고드름 달린 철골 천창과 3단 주황 냉동 파렛트 랙",
+    "거대 송풍팬이 달린 급속 냉동고",
+    "얼음 생선 산 위 빨간 목도리 펭귄 인형과 깃발"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".food5-f1, .food5-f2",
+    "desc": "서늘한 냉기 결정들이 공중으로 천천히 흘러감",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "4.4s"
+   },
+   "still": "food-5.webp",
+   "thumb": "food-5-s.webp",
+   "wall": "#e6f5fc",
+   "ground": "#c2e0f0",
+   "mean": 222
+  },
+  {
+   "key": "food-6",
+   "industry": "food",
+   "order": 6,
+   "name": "황금 미식 본사 연회장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "food-6-far.svg",
+     "webp": "food-6-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 35464,
+     "webpBytes": 25478
+    },
+    "mid": {
+     "svg": "food-6-mid.svg",
+     "webp": "food-6-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 63315,
+     "webpBytes": 36408
+    },
+    "floor": {
+     "svg": "food-6-floor.svg",
+     "webp": "food-6-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 934,
+     "webpBytes": 2774
+    }
+   },
+   "time": "황금 노을 (그랜드 홀)",
+   "mood": "최고급 황금 미식 본사 연회장 · 골드·대리석·크림슨레드·에메랄드",
+   "palette": [
+    "#fff7e3",
+    "#ffd24d",
+    "#ffae66",
+    "#d9453b",
+    "#36a892"
+   ],
+   "landmarks": [
+    "노을빛 아치 유리 돔과 3단 황금 샹들리에",
+    "왕관 쓴 3단 축하 케이크와 붉은 카펫",
+    "황금 접시 뚜껑 아래 모셔진 1호점 황금 닭다리"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".food6-c1, .food6-c2",
+    "desc": "황금 샹들리에 아래로 납작한 금빛 종이꽃가루가 천천히 흩날림",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "4.2s"
+   },
+   "still": "food-6.webp",
+   "thumb": "food-6-s.webp",
+   "wall": "#fcf1d7",
+   "ground": "#f5e2ba",
+   "mean": 216
+  },
+  {
+   "key": "hospital-1",
+   "industry": "hospital",
+   "order": 1,
+   "name": "중앙 로비",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "hospital-1-far.svg",
+     "webp": "hospital-1-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 30805,
+     "webpBytes": 23760
+    },
+    "mid": {
+     "svg": "hospital-1-mid.svg",
+     "webp": "hospital-1-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 47052,
+     "webpBytes": 27944
+    },
+    "floor": {
+     "svg": "hospital-1-floor.svg",
+     "webp": "hospital-1-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1096,
+     "webpBytes": 5142
+    }
+   },
+   "time": "맑은 오전",
+   "mood": "높은 아치형 아트리움 · 화이트·민트·소프트코랄",
+   "palette": [
+    "#f4faf9",
+    "#8ad9ca",
+    "#f29585",
+    "#d6ece9",
+    "#fff7dc"
+   ],
+   "landmarks": [
+    "2층 민트 아치 회랑과 숫자 없는 큰 시계",
+    "하트비트 모니터가 놓인 접수대",
+    "바닥까지 끝없이 둘둘 말린 번호표 기계"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".hosp1-ticket",
+    "desc": "번호표 띠가 기계에서 살랑살랑 출렁임",
+    "props": [
+     "transform"
+    ],
+    "duration": "3.2s"
+   },
+   "still": "hospital-1.webp",
+   "thumb": "hospital-1-s.webp",
+   "wall": "#f4faf9",
+   "ground": "#d6ece9",
+   "mean": 227
+  },
+  {
+   "key": "hospital-2",
+   "industry": "hospital",
+   "order": 2,
+   "name": "응급실 앞의 밤",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "hospital-2-far.svg",
+     "webp": "hospital-2-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 21746,
+     "webpBytes": 15538
+    },
+    "mid": {
+     "svg": "hospital-2-mid.svg",
+     "webp": "hospital-2-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 26494,
+     "webpBytes": 16820
+    },
+    "floor": {
+     "svg": "hospital-2-floor.svg",
+     "webp": "hospital-2-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1649,
+     "webpBytes": 6576
+    }
+   },
+   "time": "새벽 깊은 밤",
+   "mood": "불 켜진 응급센터 앞 · 딥네이비·민트·코랄·시안",
+   "palette": [
+    "#183147",
+    "#e3f4f7",
+    "#f25e52",
+    "#39c2d6",
+    "#ffd245"
+   ],
+   "landmarks": [
+    "야간 응급실 차양과 교대 깜빡이는 경광등",
+    "대기 중인 구급차와 하늘 위 큰 보름달",
+    "출구에 캔이 걸린 새벽 3시 병원 자판기"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".hosp2-red, .hosp2-cyan",
+    "desc": "응급실 차양 위 코랄·시안 경광등이 교대로 톡톡 깜빡임",
+    "props": [
+     "opacity"
+    ],
+    "duration": "1.4s"
+   },
+   "still": "hospital-2.webp",
+   "thumb": "hospital-2-s.webp",
+   "wall": "#e3f4f7",
+   "ground": "#667f91",
+   "mean": 204
+  },
+  {
+   "key": "hospital-3",
+   "industry": "hospital",
+   "order": 3,
+   "name": "약병이 빛나는 조제실",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "hospital-3-far.svg",
+     "webp": "hospital-3-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 31422,
+     "webpBytes": 15988
+    },
+    "mid": {
+     "svg": "hospital-3-mid.svg",
+     "webp": "hospital-3-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 45228,
+     "webpBytes": 22840
+    },
+    "floor": {
+     "svg": "hospital-3-floor.svg",
+     "webp": "hospital-3-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 815,
+     "webpBytes": 5104
+    }
+   },
+   "time": "따뜻한 오후 (실내)",
+   "mood": "원목과 에메랄드 약제 조제실 · 크림·월넛·민트·앰버",
+   "palette": [
+    "#fcf3e1",
+    "#c48750",
+    "#4fd1ba",
+    "#ffbe3b",
+    "#f26a5e"
+   ],
+   "landmarks": [
+    "알록달록 약병이 가득한 높은 원목 약장",
+    "구리 파이프와 에메랄드 배합 유리 탱크",
+    "황동 막자사발에 끼인 초대형 알약과 에너지 캔"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".hosp3-b1, .hosp3-b2",
+    "desc": "에메랄드 배합 탱크 안에서 납작한 기포가 뽀글뽀글 떠오름",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "3.2s"
+   },
+   "still": "hospital-3.webp",
+   "thumb": "hospital-3-s.webp",
+   "wall": "#f5e6c8",
+   "ground": "#e6c99e",
+   "mean": 207
+  },
+  {
+   "key": "hospital-4",
+   "industry": "hospital",
+   "order": 4,
+   "name": "새벽 옥상 헬기장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "hospital-4-far.svg",
+     "webp": "hospital-4-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 5920,
+     "webpBytes": 12892
+    },
+    "mid": {
+     "svg": "hospital-4-mid.svg",
+     "webp": "hospital-4-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 27504,
+     "webpBytes": 16300
+    },
+    "floor": {
+     "svg": "hospital-4-floor.svg",
+     "webp": "hospital-4-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1700,
+     "webpBytes": 6376
+    }
+   },
+   "time": "새벽 여명",
+   "mood": "구름 위 초고층 옥상 헬기장 · 살구·골드 여명·항공스틸",
+   "palette": [
+    "#7cb9d9",
+    "#ffb68a",
+    "#fff0cc",
+    "#9cb1bf",
+    "#f26a5e"
+   ],
+   "landmarks": [
+    "구름 바다 위로 떠오르는 새벽 해와 열기구",
+    "대기 중인 흰·민트·코랄 닥터 헬기",
+    "바람에 펄럭이는 줄무늬 풍향 자루와 헬기 착륙 링"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".hosp4-sock",
+    "desc": "줄무늬 항공 풍향 자루가 새벽바람에 펄럭임",
+    "props": [
+     "transform"
+    ],
+    "duration": "2.6s"
+   },
+   "still": "hospital-4.webp",
+   "thumb": "hospital-4-s.webp",
+   "wall": "#ffb68a",
+   "ground": "#9cb1bf",
+   "mean": 214
+  },
+  {
+   "key": "hospital-5",
+   "industry": "hospital",
+   "order": 5,
+   "name": "어린이 병동",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "hospital-5-far.svg",
+     "webp": "hospital-5-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 11095,
+     "webpBytes": 21708
+    },
+    "mid": {
+     "svg": "hospital-5-mid.svg",
+     "webp": "hospital-5-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 34284,
+     "webpBytes": 29524
+    },
+    "floor": {
+     "svg": "hospital-5-floor.svg",
+     "webp": "hospital-5-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 755,
+     "webpBytes": 5174
+    }
+   },
+   "time": "화창한 한낮",
+   "mood": "밝고 다정한 신관 어린이 병동 · 레몬옐로·민트·코랄·하늘",
+   "palette": [
+    "#fffdf2",
+    "#bce8fa",
+    "#ffd859",
+    "#6cd4bd",
+    "#f78878"
+   ],
+   "landmarks": [
+    "기린 벽화와 깃발 가랜드가 걸린 햇살 통창",
+    "장난감 성·풍선 아치와 실내 동화 나무",
+    "몰래 탈출하는 구름 풍선과 기다리는 곰 인형"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".hosp5-float, .hosp5-mobile",
+    "desc": "탈출 중인 구름 풍선과 천장 별 모빌이 둥실 흔들림",
+    "props": [
+     "transform"
+    ],
+    "duration": "3.6s"
+   },
+   "still": "hospital-5.webp",
+   "thumb": "hospital-5-s.webp",
+   "wall": "#fffdf5",
+   "ground": "#fff5db",
+   "mean": 238
+  },
+  {
+   "key": "hospital-6",
+   "industry": "hospital",
+   "order": 6,
+   "name": "스카이 힐링 본원 그랜드 돔",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "hospital-6-far.svg",
+     "webp": "hospital-6-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 39003,
+     "webpBytes": 30878
+    },
+    "mid": {
+     "svg": "hospital-6-mid.svg",
+     "webp": "hospital-6-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 46856,
+     "webpBytes": 33482
+    },
+    "floor": {
+     "svg": "hospital-6-floor.svg",
+     "webp": "hospital-6-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 934,
+     "webpBytes": 2890
+    }
+   },
+   "time": "황금빛 오후 (스카이 돔)",
+   "mood": "최상층 글로벌 힐링 본원 그랜드 돔 · 순백대리석·에메랄드·샴페인골드",
+   "palette": [
+    "#f4fcf9",
+    "#42b8a3",
+    "#f5c749",
+    "#76d4d4",
+    "#f26a5e"
+   ],
+   "landmarks": [
+    "황금 리브 유리 온실 돔과 중앙 의료 엠블럼",
+    "물줄기가 솟는 3단 대리석 치유 분수대",
+    "VIP 황금 의자에 왕관 쓰고 앉은 곰 인형"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".hosp6-water, .hosp6-leaf",
+    "desc": "대리석 분수대 물줄기가 출렁이고 금빛 잎사귀가 천천히 흩날림",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "1.8s"
+   },
+   "still": "hospital-6.webp",
+   "thumb": "hospital-6-s.webp",
+   "wall": "#eaf7f3",
+   "ground": "#e6f5f1",
+   "mean": 220
+  },
+  {
+   "key": "build-1",
+   "industry": "build",
+   "order": 1,
+   "name": "노을 지는 공사장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "build-1-far.svg",
+     "webp": "build-1-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 27082,
+     "webpBytes": 26722
+    },
+    "mid": {
+     "svg": "build-1-mid.svg",
+     "webp": "build-1-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 67764,
+     "webpBytes": 35694
+    },
+    "floor": {
+     "svg": "build-1-floor.svg",
+     "webp": "build-1-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1886,
+     "webpBytes": 5434
+    }
+   },
+   "time": "노을",
+   "mood": "뻥 뚫린 고층 현장 · 살구주황·황금·녹슨철골",
+   "palette": [
+    "#799ec0",
+    "#f4a975",
+    "#ffd07d",
+    "#b86744",
+    "#f5ba36"
+   ],
+   "landmarks": [
+    "좌우 철골 골조와 안전 난간",
+    "거실 소파를 매단 타워크레인",
+    "벽돌 팔레트와 노란 안전모 쓴 라바콘"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".build1-sofa",
+    "desc": "타워크레인에 매달린 소파가 노을 하늘에서 살랑살랑 그네탐",
+    "props": [
+     "transform"
+    ],
+    "duration": "5.4s"
+   },
+   "still": "build-1.webp",
+   "thumb": "build-1-s.webp",
+   "wall": "#ffd07d",
+   "ground": "#d9cab4",
+   "mean": 197
+  },
+  {
+   "key": "build-2",
+   "industry": "build",
+   "order": 2,
+   "name": "지하 터널",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "build-2-far.svg",
+     "webp": "build-2-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 24209,
+     "webpBytes": 60560
+    },
+    "mid": {
+     "svg": "build-2-mid.svg",
+     "webp": "build-2-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 62213,
+     "webpBytes": 40590
+    },
+    "floor": {
+     "svg": "build-2-floor.svg",
+     "webp": "build-2-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 2201,
+     "webpBytes": 680
+    }
+   },
+   "time": "지하 (작업등)",
+   "mood": "대형 지하 굴착 현장 · 암갈색·호박 앰버·청록 광물",
+   "palette": [
+    "#6e4d37",
+    "#edd2a4",
+    "#44ccb6",
+    "#f5b832",
+    "#6b7e8a"
+   ],
+   "landmarks": [
+    "대형 원형 터널 굴착기 드릴 헤드",
+    "청록·황금 광물 결정과 아치형 철골 천장",
+    "테이크아웃 커피컵이 산처럼 쌓인 탄광차"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".build2-lamps",
+    "desc": "터널 천장의 호박색 작업등이 줄에 매달려 살랑 흔들림",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.4s"
+   },
+   "still": "build-2.webp",
+   "thumb": "build-2-s.webp",
+   "wall": "#edd2a4",
+   "ground": "#c9ab88",
+   "mean": 170
+  },
+  {
+   "key": "build-3",
+   "industry": "build",
+   "order": 3,
+   "name": "안개 낀 바다 다리",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "build-3-far.svg",
+     "webp": "build-3-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 9991,
+     "webpBytes": 13110
+    },
+    "mid": {
+     "svg": "build-3-mid.svg",
+     "webp": "build-3-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 27861,
+     "webpBytes": 22566
+    },
+    "floor": {
+     "svg": "build-3-floor.svg",
+     "webp": "build-3-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1829,
+     "webpBytes": 3822
+    }
+   },
+   "time": "안개 낀 아침",
+   "mood": "해상 현수교 현장 · 옅은 청록 안개·스틸·오렌지 부표",
+   "palette": [
+    "#8db9c4",
+    "#d4ecee",
+    "#5a7887",
+    "#f5683d",
+    "#f5ba36"
+   ],
+   "landmarks": [
+    "안개 속으로 이어진 해상 현수교 주탑과 케이블",
+    "철골 주탑과 대형 케이블 드럼",
+    "바다 위에 떠 있는 버스만 한 거대 종이배"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".build3-boat",
+    "desc": "버스만 한 흰 종이배가 청록 바다 파도에 출렁거림",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.2s"
+   },
+   "still": "build-3.webp",
+   "thumb": "build-3-s.webp",
+   "wall": "#7fb4c2",
+   "ground": "#b3c9d1",
+   "mean": 180
+  },
+  {
+   "key": "build-4",
+   "industry": "build",
+   "order": 4,
+   "name": "사막 초고층 현장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "build-4-far.svg",
+     "webp": "build-4-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 3725,
+     "webpBytes": 12484
+    },
+    "mid": {
+     "svg": "build-4-mid.svg",
+     "webp": "build-4-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 26080,
+     "webpBytes": 17890
+    },
+    "floor": {
+     "svg": "build-4-floor.svg",
+     "webp": "build-4-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 829,
+     "webpBytes": 4768
+    }
+   },
+   "time": "사막 정오",
+   "mood": "사막 초고층 현장 · 터키옥 하늘·황금 모래·유리 피라미드",
+   "palette": [
+    "#53bed6",
+    "#f7da86",
+    "#f5ba36",
+    "#72dcf0",
+    "#ead6b0"
+   ],
+   "landmarks": [
+    "공사 중인 거대 황금 유리 피라미드와 크레인",
+    "노란 굴착기와 사막 모래 언덕",
+    "사막 한가운데 외롭게 선 사무실 정수기와 낙타 볼라드"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".build4-hoist",
+    "desc": "피라미드 옆 크레인이 황금 블록을 천천히 오르내림",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.5s"
+   },
+   "still": "build-4.webp",
+   "thumb": "build-4-s.webp",
+   "wall": "#d4f3f5",
+   "ground": "#ead6b0",
+   "mean": 208
+  },
+  {
+   "key": "build-5",
+   "industry": "build",
+   "order": 5,
+   "name": "눈보라 꼭대기",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "build-5-far.svg",
+     "webp": "build-5-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 3877,
+     "webpBytes": 5146
+    },
+    "mid": {
+     "svg": "build-5-mid.svg",
+     "webp": "build-5-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 51703,
+     "webpBytes": 38436
+    },
+    "floor": {
+     "svg": "build-5-floor.svg",
+     "webp": "build-5-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 828,
+     "webpBytes": 3882
+    }
+   },
+   "time": "눈보라 고공",
+   "mood": "구름 위 초고층 꼭대기 · 아이스블루·화이트·주황 방풍천",
+   "palette": [
+    "#87bedb",
+    "#e1f2fa",
+    "#ffffff",
+    "#628399",
+    "#f58438"
+   ],
+   "landmarks": [
+    "구름 바다 위 얼어붙은 철골과 주황 방풍천",
+    "철골 위에 친 작은 노란 텐트",
+    "허공에 혼자 우뚝 서 있는 엘리베이터 문"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".build5-snow",
+    "desc": "상공 눈송이들이 대각선으로 흩날림",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "3.6s"
+   },
+   "still": "build-5.webp",
+   "thumb": "build-5-s.webp",
+   "wall": "#cce6f5",
+   "ground": "#cfe3ee",
+   "mean": 210
+  },
+  {
+   "key": "build-6",
+   "industry": "build",
+   "order": 6,
+   "name": "화산 공장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "build-6-far.svg",
+     "webp": "build-6-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 15437,
+     "webpBytes": 21504
+    },
+    "mid": {
+     "svg": "build-6-mid.svg",
+     "webp": "build-6-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 45893,
+     "webpBytes": 31936
+    },
+    "floor": {
+     "svg": "build-6-floor.svg",
+     "webp": "build-6-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1902,
+     "webpBytes": 4742
+    }
+   },
+   "alias": "sp-4",
+   "time": "용암 화산 (클라이맥스)",
+   "mood": "숨이 멎게 웅장한 화산 제철소 · 용암 황금·벽돌적·흑철",
+   "palette": [
+    "#54261e",
+    "#ff8d24",
+    "#ffe466",
+    "#66514d",
+    "#4ad2b8"
+   ],
+   "landmarks": [
+    "쌍둥이 용암 폭포와 중앙 거대 용광로 성채",
+    "쇳물이 쏟아지는 초대형 도가니와 철골 캣워크",
+    "파라솔 아래 선베드에서 쉬는 소화기들"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".sp4-embers",
+    "desc": "용암 폭포 위로 납작한 불꽃 불티들이 천천히 솟아오름",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "3.0s"
+   },
+   "still": "build-6.webp",
+   "thumb": "build-6-s.webp",
+   "wall": "#f79935",
+   "ground": "#786862",
+   "mean": 132
+  },
+  {
+   "key": "tv-1",
+   "industry": "tv",
+   "order": 1,
+   "name": "음악 방송 무대",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "tv-1-far.svg",
+     "webp": "tv-1-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 23119,
+     "webpBytes": 22542
+    },
+    "mid": {
+     "svg": "tv-1-mid.svg",
+     "webp": "tv-1-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 28671,
+     "webpBytes": 29910
+    },
+    "floor": {
+     "svg": "tv-1-floor.svg",
+     "webp": "tv-1-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 754,
+     "webpBytes": 6834
+    }
+   },
+   "time": "밤 (쇼)",
+   "mood": "화려한 생방송 무대 · 딥네이비·코랄·노랑·민트",
+   "palette": [
+    "#27435e",
+    "#dff1f7",
+    "#f5695c",
+    "#ffd94d",
+    "#4ad2b8"
+   ],
+   "landmarks": [
+    "삼각 조명 트러스와 스포트라이트",
+    "좌우 대형 콘서트 스피커 타워",
+    "천장까지 두 배로 솟은 마이크 스탠드와 발판"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".tv1-beam-l, .tv1-beam-r",
+    "desc": "무대 상단 납작 스포트라이트 빔 둘이 좌우로 부드럽게 교차",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.6s"
+   },
+   "still": "tv-1.webp",
+   "thumb": "tv-1-s.webp",
+   "wall": "#eaf6fa",
+   "ground": "#4a6b87",
+   "mean": 222
+  },
+  {
+   "key": "tv-2",
+   "industry": "tv",
+   "order": 2,
+   "name": "사극 촬영장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "tv-2-far.svg",
+     "webp": "tv-2-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 27290,
+     "webpBytes": 12706
+    },
+    "mid": {
+     "svg": "tv-2-mid.svg",
+     "webp": "tv-2-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 21473,
+     "webpBytes": 18878
+    },
+    "floor": {
+     "svg": "tv-2-floor.svg",
+     "webp": "tv-2-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1089,
+     "webpBytes": 8922
+    }
+   },
+   "time": "황금 노을",
+   "mood": "야외 한옥 세트장 · 살구노을·기와회색·단청청록·주홍",
+   "palette": [
+    "#f0a272",
+    "#4e5e69",
+    "#3d9c87",
+    "#c94f3d",
+    "#f5c23b"
+   ],
+   "landmarks": [
+    "이중 기와 단청 궁궐 지붕과 펄럭이는 깃발",
+    "좌측 붐 크레인 카메라와 조명 스탠드",
+    "조선 기둥 옆에 놓인 노란 현대 음료 자판기"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".tv2-flag",
+    "desc": "처마 아래 붉은 비단 깃발 둘이 저녁 바람에 살랑임",
+    "props": [
+     "transform"
+    ],
+    "duration": "3.6s"
+   },
+   "still": "tv-2.webp",
+   "thumb": "tv-2-s.webp",
+   "wall": "#f5e7cc",
+   "ground": "#e0c9a8",
+   "mean": 180
+  },
+  {
+   "key": "tv-3",
+   "industry": "tv",
+   "order": 3,
+   "name": "분장실 복도",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "tv-3-far.svg",
+     "webp": "tv-3-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 21840,
+     "webpBytes": 16354
+    },
+    "mid": {
+     "svg": "tv-3-mid.svg",
+     "webp": "tv-3-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 33201,
+     "webpBytes": 23978
+    },
+    "floor": {
+     "svg": "tv-3-floor.svg",
+     "webp": "tv-3-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1094,
+     "webpBytes": 6126
+    }
+   },
+   "time": "따뜻한 오전 (실내)",
+   "mood": "아늑한 백스테이지 분장실 · 버터크림·장미코랄·라이트우드·민트",
+   "palette": [
+    "#fff4e0",
+    "#f2a498",
+    "#e6b88a",
+    "#58c7b3",
+    "#ffe57a"
+   ],
+   "landmarks": [
+    "전구 테두리 분장 거울과 화장대",
+    "무대 의상이 걸린 행거",
+    "가발 선반에서 가발인 척 자는 주황 고양이"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".tv3-bulbs",
+    "desc": "복도 위 줄전구가 따뜻하게 은은히 깜빡임",
+    "props": [
+     "opacity"
+    ],
+    "duration": "2.8s"
+   },
+   "still": "tv-3.webp",
+   "thumb": "tv-3-s.webp",
+   "wall": "#fff4e0",
+   "ground": "#e8c4aa",
+   "mean": 223
+  },
+  {
+   "key": "tv-4",
+   "industry": "tv",
+   "order": 4,
+   "name": "바닷가 콘서트",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "tv-4-far.svg",
+     "webp": "tv-4-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 10567,
+     "webpBytes": 12906
+    },
+    "mid": {
+     "svg": "tv-4-mid.svg",
+     "webp": "tv-4-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 22010,
+     "webpBytes": 29538
+    },
+    "floor": {
+     "svg": "tv-4-floor.svg",
+     "webp": "tv-4-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 820,
+     "webpBytes": 1212
+    }
+   },
+   "time": "맑은 한낮",
+   "mood": "청량한 해변 페스티벌 · 하늘블루·터쿼이즈바다·산호오렌지",
+   "palette": [
+    "#6ecbf5",
+    "#5cc8d9",
+    "#ff7a59",
+    "#ffd94d",
+    "#e0c094"
+   ],
+   "landmarks": [
+    "바다 위 돌아가는 관람차와 축제 가랜드",
+    "서핑보드 콘서트 스피커와 해변 파라솔",
+    "난간 뒤로 뛰어오르는 파란 돌고래"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".tv4-wheel",
+    "desc": "바다 건너편 관람차가 천천히 돌아감",
+    "props": [
+     "transform"
+    ],
+    "duration": "36s"
+   },
+   "still": "tv-4.webp",
+   "thumb": "tv-4-s.webp",
+   "wall": "#a8e3fc",
+   "ground": "#e0c094",
+   "mean": 195
+  },
+  {
+   "key": "tv-5",
+   "industry": "tv",
+   "order": 5,
+   "name": "뉴스 조정실",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "tv-5-far.svg",
+     "webp": "tv-5-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 42899,
+     "webpBytes": 23850
+    },
+    "mid": {
+     "svg": "tv-5-mid.svg",
+     "webp": "tv-5-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 30211,
+     "webpBytes": 13032
+    },
+    "floor": {
+     "svg": "tv-5-floor.svg",
+     "webp": "tv-5-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1095,
+     "webpBytes": 6472
+    }
+   },
+   "time": "심야 (생방송)",
+   "mood": "첨단 생방송 조정실 · 슬레이트블루·시안·실버·레드",
+   "palette": [
+    "#27445e",
+    "#d9edf5",
+    "#5cd6eb",
+    "#f0564a",
+    "#ffd94d"
+   ],
+   "landmarks": [
+    "대형 멀티 모니터 벽과 컬러바·세계지도",
+    "좌측 스위처 콘솔과 6단 아슬아슬 커피컵 탑",
+    "우측 방송 랙과 깜빡이는 빨간 녹화등"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".tv5-tally",
+    "desc": "모니터 위 빨간 생방송 표시등이 규칙적으로 점멸",
+    "props": [
+     "opacity"
+    ],
+    "duration": "1.8s"
+   },
+   "still": "tv-5.webp",
+   "thumb": "tv-5-s.webp",
+   "wall": "#d9edf5",
+   "ground": "#b7ccd9",
+   "mean": 166
+  },
+  {
+   "key": "tv-6",
+   "industry": "tv",
+   "order": 6,
+   "name": "연말 대상 시상식장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "tv-6-far.svg",
+     "webp": "tv-6-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 24458,
+     "webpBytes": 19682
+    },
+    "mid": {
+     "svg": "tv-6-mid.svg",
+     "webp": "tv-6-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 42851,
+     "webpBytes": 33452
+    },
+    "floor": {
+     "svg": "tv-6-floor.svg",
+     "webp": "tv-6-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 878,
+     "webpBytes": 872
+    }
+   },
+   "time": "황금 갈라 (축제의 밤)",
+   "mood": "최고로 화려한 연말 시상식장 · 로열크림슨·황금·아이보리대리석",
+   "palette": [
+    "#8f2431",
+    "#ffd74d",
+    "#fff5dc",
+    "#d63c48",
+    "#4ecbb8"
+   ],
+   "landmarks": [
+    "3단 황금 샹들리에와 크림슨 벨벳 커튼",
+    "금테 레드카펫과 대리석 월계관 기둥",
+    "왕관 쓴 초대형 점눈 황금 TV 대상 트로피"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".tv6-conf",
+    "desc": "시상식장 상단에서 황금·코랄 꽃가루가 부드럽게 흩날림",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "4.2s"
+   },
+   "still": "tv-6.webp",
+   "thumb": "tv-6-s.webp",
+   "wall": "#fff5dc",
+   "ground": "#f5ebd3",
+   "mean": 225
+  },
+  {
+   "key": "ship-1",
+   "industry": "ship",
+   "order": 1,
+   "name": "택배 분류장",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "ship-1-far.svg",
+     "webp": "ship-1-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 21694,
+     "webpBytes": 15466
+    },
+    "mid": {
+     "svg": "ship-1-mid.svg",
+     "webp": "ship-1-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 64773,
+     "webpBytes": 29528
+    },
+    "floor": {
+     "svg": "ship-1-floor.svg",
+     "webp": "ship-1-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1775,
+     "webpBytes": 4914
+    }
+   },
+   "time": "늦은 오후",
+   "mood": "높은 물류 허브 · 골판지갈색·스틸블루·화이트",
+   "palette": [
+    "#eef4f7",
+    "#60839c",
+    "#dfa86d",
+    "#f5c23b",
+    "#f25e4f"
+   ],
+   "landmarks": [
+    "높은 철골 지붕 트러스와 롤케이지",
+    "노란 스캐너 아치와 긴 컨베이어 벨트",
+    "깃발 꽂힌 택배 상자 성채 요새"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".ship1-parcel1..3",
+    "desc": "택배 상자 셋이 컨베이어 벨트 위를 일정 속도로 흘러감",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "6.0s"
+   },
+   "still": "ship-1.webp",
+   "thumb": "ship-1-s.webp",
+   "wall": "#e3edf2",
+   "ground": "#c7d6df",
+   "mean": 201
+  },
+  {
+   "key": "ship-2",
+   "industry": "ship",
+   "order": 2,
+   "name": "노을 항구",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "ship-2-far.svg",
+     "webp": "ship-2-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 35410,
+     "webpBytes": 26326
+    },
+    "mid": {
+     "svg": "ship-2-mid.svg",
+     "webp": "ship-2-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 30754,
+     "webpBytes": 17834
+    },
+    "floor": {
+     "svg": "ship-2-floor.svg",
+     "webp": "ship-2-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1709,
+     "webpBytes": 3780
+    }
+   },
+   "time": "붉은 노을",
+   "mood": "활기찬 컨테이너 부두 · 주황노을·항만레드·청록·콘크리트",
+   "palette": [
+    "#eb8664",
+    "#d94f3d",
+    "#5693a6",
+    "#3d99a3",
+    "#eda740"
+   ],
+   "landmarks": [
+    "하늘을 가르는 붉은 항만 크레인과 컨테이너선",
+    "컨테이너 더미와 주황 지게차",
+    "거대 화물선 옆을 당당히 지나는 하얀 종이배"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".ship2-boat",
+    "desc": "종이배가 노을 항구 물결 위에서 잔잔히 흔들림",
+    "props": [
+     "transform"
+    ],
+    "duration": "3.8s"
+   },
+   "still": "ship-2.webp",
+   "thumb": "ship-2-s.webp",
+   "wall": "#ffbe6e",
+   "ground": "#d6c5b2",
+   "mean": 155
+  },
+  {
+   "key": "ship-3",
+   "industry": "ship",
+   "order": 3,
+   "name": "심야 화물 활주로",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "ship-3-far.svg",
+     "webp": "ship-3-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 24586,
+     "webpBytes": 16972
+    },
+    "mid": {
+     "svg": "ship-3-mid.svg",
+     "webp": "ship-3-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 17442,
+     "webpBytes": 12434
+    },
+    "floor": {
+     "svg": "ship-3-floor.svg",
+     "webp": "ship-3-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 7773,
+     "webpBytes": 4546
+    }
+   },
+   "time": "맑은 심야",
+   "mood": "야간 국제 화물 공항 · 딥미드나이트블루·실버·활주로등",
+   "palette": [
+    "#1b354d",
+    "#c8dce8",
+    "#4b92c7",
+    "#45cf9e",
+    "#ffd84d"
+   ],
+   "landmarks": [
+    "깜빡이는 관제탑과 대형 화물기 꼬리날개",
+    "노란 수하물 트랙터와 바람자루",
+    "활주로 가장자리를 줄지어 건너는 고슴도치 가족"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".ship3-beacon",
+    "desc": "공항 관제탑 꼭대기 빨간 항공등이 규칙적으로 점멸",
+    "props": [
+     "opacity"
+    ],
+    "duration": "1.6s"
+   },
+   "still": "ship-3.webp",
+   "thumb": "ship-3-s.webp",
+   "wall": "#294c6b",
+   "ground": "#566f85",
+   "mean": 152
+  },
+  {
+   "key": "ship-4",
+   "industry": "ship",
+   "order": 4,
+   "name": "눈 덮인 휴게소",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "ship-4-far.svg",
+     "webp": "ship-4-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1373,
+     "webpBytes": 13274
+    },
+    "mid": {
+     "svg": "ship-4-mid.svg",
+     "webp": "ship-4-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 34531,
+     "webpBytes": 22566
+    },
+    "floor": {
+     "svg": "ship-4-floor.svg",
+     "webp": "ship-4-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 2300,
+     "webpBytes": 4782
+    }
+   },
+   "time": "동틀 녘 새벽 (겨울)",
+   "mood": "포근한 겨울 설원 휴게소 · 설원화이트·아이스블루·우드·어묵주황",
+   "palette": [
+    "#a5d2ec",
+    "#ffffff",
+    "#7ee0cb",
+    "#c4814e",
+    "#f25e4f"
+   ],
+   "landmarks": [
+    "민트 오로라와 설산 봉우리",
+    "눈 쌓인 통나무 휴게소 오두막",
+    "김이 모락모락 나는 초대형 어묵 꼬치 포장마차"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".ship4-snow",
+    "desc": "하얀 눈송이가 설원 위로 잔잔히 흩날림",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "4.4s"
+   },
+   "still": "ship-4.webp",
+   "thumb": "ship-4-s.webp",
+   "wall": "#9ec4de",
+   "ground": "#d5e7f2",
+   "mean": 214
+  },
+  {
+   "key": "ship-5",
+   "industry": "ship",
+   "order": 5,
+   "name": "드론 배송 하늘섬",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "ship-5-far.svg",
+     "webp": "ship-5-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 20851,
+     "webpBytes": 19582
+    },
+    "mid": {
+     "svg": "ship-5-mid.svg",
+     "webp": "ship-5-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 24785,
+     "webpBytes": 19956
+    },
+    "floor": {
+     "svg": "ship-5-floor.svg",
+     "webp": "ship-5-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 878,
+     "webpBytes": 3688
+    }
+   },
+   "time": "화창한 정오",
+   "mood": "청량한 하늘섬 드론 허브 · 스카이블루·순백구름·화이트·민트·오렌지",
+   "palette": [
+    "#5ec4f2",
+    "#ffffff",
+    "#46c7ad",
+    "#ff9a3c",
+    "#e2eef2"
+   ],
+   "landmarks": [
+    "구름 바다 위 하얀 하늘 관제탑과 아치 다리",
+    "태양광 드론 격납고와 분류 로봇 팔",
+    "배송 드론과 나란히 날아가는 거대 종이비행기"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".ship5-fly",
+    "desc": "배송 드론과 종이비행기가 구름 위를 나란히 둥실 날아감",
+    "props": [
+     "transform"
+    ],
+    "duration": "3.6s"
+   },
+   "still": "ship-5.webp",
+   "thumb": "ship-5-s.webp",
+   "wall": "#a2e1fc",
+   "ground": "#e2eef2",
+   "mean": 219
+  },
+  {
+   "key": "ship-6",
+   "industry": "ship",
+   "order": 6,
+   "name": "황금 우주 물류 본부",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "ship-6-far.svg",
+     "webp": "ship-6-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 24890,
+     "webpBytes": 41074
+    },
+    "mid": {
+     "svg": "ship-6-mid.svg",
+     "webp": "ship-6-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 35919,
+     "webpBytes": 25690
+    },
+    "floor": {
+     "svg": "ship-6-floor.svg",
+     "webp": "ship-6-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1271,
+     "webpBytes": 4722
+    }
+   },
+   "time": "황금 성층권 (우주 본부)",
+   "mood": "최고로 화려한 우주 물류 본부 · 딥틸우주·황금아치·대리석·지구",
+   "palette": [
+    "#14384d",
+    "#ffd74d",
+    "#f7eed2",
+    "#3ca9db",
+    "#3fc4b5"
+   ],
+   "landmarks": [
+    "황금 아치 전망돔 너머 푸른 지구와 궤도 위성",
+    "황금 택배가 줄 선 크리스털 초고속 발사관",
+    "날개 달린 황금 특송 택배 로켓"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".ship6-sat",
+    "desc": "황금 배송 위성이 지구 상공을 부드럽게 횡단",
+    "props": [
+     "transform"
+    ],
+    "duration": "9s"
+   },
+   "still": "ship-6.webp",
+   "thumb": "ship-6-s.webp",
+   "wall": "#efe1bc",
+   "ground": "#efe2c2",
+   "mean": 184
+  },
+  {
+   "key": "sp-2",
+   "industry": "sp",
+   "order": 2,
+   "name": "달 지사",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "sp-2-far.svg",
+     "webp": "sp-2-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 20833,
+     "webpBytes": 49518
+    },
+    "mid": {
+     "svg": "sp-2-mid.svg",
+     "webp": "sp-2-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 22105,
+     "webpBytes": 16586
+    },
+    "floor": {
+     "svg": "sp-2-floor.svg",
+     "webp": "sp-2-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 829,
+     "webpBytes": 3064
+    }
+   },
+   "time": "우주 (달 기지)",
+   "mood": "달 지사 유리 돔 · 딥네이비 우주·푸른 지구·달먼지",
+   "palette": [
+    "#142a40",
+    "#54b5f0",
+    "#dfe7ee",
+    "#5ce0cc",
+    "#ff9d3b"
+   ],
+   "landmarks": [
+    "거대한 푸른 지구가 떠 있는 유리 돔 천장",
+    "주황 안전벨트 의자와 무중력 둥둥 머그컵",
+    "달먼지 한가운데 홀로 선 출근 도장기"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".sp2-float",
+    "desc": "클립보드와 커피 머그가 무중력으로 둥실둥실 떠다님",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.2s"
+   },
+   "still": "sp-2.webp",
+   "thumb": "sp-2-s.webp",
+   "wall": "#dfe7ee",
+   "ground": "#cfdbe3",
+   "mean": 144
+  },
+  {
+   "key": "sp-3",
+   "industry": "sp",
+   "order": 3,
+   "name": "심해 지사",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "sp-3-far.svg",
+     "webp": "sp-3-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 17761,
+     "webpBytes": 52204
+    },
+    "mid": {
+     "svg": "sp-3-mid.svg",
+     "webp": "sp-3-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 38833,
+     "webpBytes": 24194
+    },
+    "floor": {
+     "svg": "sp-3-floor.svg",
+     "webp": "sp-3-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 768,
+     "webpBytes": 5524
+    }
+   },
+   "time": "심해 (해저 돔)",
+   "mood": "심해 지사 수중 오피스 · 청록 바다·황동 돔·산호 코랄",
+   "palette": [
+    "#1b6478",
+    "#58b7c9",
+    "#d4a650",
+    "#ff725c",
+    "#ffd44d"
+   ],
+   "landmarks": [
+    "고래가 지나가는 황동 수중 유리 돔과 기포",
+    "산호가 자라난 서류함과 닻 문진",
+    "오리발이 가득 꽂힌 사무실 우산꽂이"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".sp3-bubbles",
+    "desc": "수중 유리 돔 너머로 만화 기포들이 천천히 올라감",
+    "props": [
+     "transform",
+     "opacity"
+    ],
+    "duration": "4.0s"
+   },
+   "still": "sp-3.webp",
+   "thumb": "sp-3-s.webp",
+   "wall": "#58b7c9",
+   "ground": "#96c6d1",
+   "mean": 174
+  },
+  {
+   "key": "sp-5",
+   "industry": "sp",
+   "order": 5,
+   "name": "구름 위 본사",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "sp-5-far.svg",
+     "webp": "sp-5-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 6327,
+     "webpBytes": 14874
+    },
+    "mid": {
+     "svg": "sp-5-mid.svg",
+     "webp": "sp-5-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 29508,
+     "webpBytes": 27470
+    },
+    "floor": {
+     "svg": "sp-5-floor.svg",
+     "webp": "sp-5-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1745,
+     "webpBytes": 5732
+    }
+   },
+   "time": "천상 해돋이",
+   "mood": "구름 위 천상 본사 · 아이보리 대리석·황금·살구빛 구름",
+   "palette": [
+    "#8ad2f2",
+    "#ffe5c7",
+    "#fffdf5",
+    "#f5c851",
+    "#a8ebd9"
+   ],
+   "landmarks": [
+    "구름 위 대리석 기둥과 둥둥 뜬 황금 정자",
+    "허공으로 곧장 올라가는 에스컬레이터",
+    "구름 한 조각 위에 떠 있는 안내 데스크"
+   ],
+   "anim": {
+    "layer": "far",
+    "selector": ".sp5-island",
+    "desc": "구름 위 황금 정자가 하늘에서 천천히 위아래로 둥실거림",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.6s"
+   },
+   "still": "sp-5.webp",
+   "thumb": "sp-5-s.webp",
+   "wall": "#ffe5c7",
+   "ground": "#f5ecd9",
+   "mean": 236
+  },
+  {
+   "key": "sp-6",
+   "industry": "sp",
+   "order": 6,
+   "name": "끝나지 않는 야근 차원",
+   "ready": true,
+   "layers": {
+    "far": {
+     "svg": "sp-6-far.svg",
+     "webp": "sp-6-far.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 44951,
+     "webpBytes": 30500
+    },
+    "mid": {
+     "svg": "sp-6-mid.svg",
+     "webp": "sp-6-mid.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 37010,
+     "webpBytes": 23576
+    },
+    "floor": {
+     "svg": "sp-6-floor.svg",
+     "webp": "sp-6-floor.webp",
+     "width": 860,
+     "height": 1140,
+     "svgBytes": 1000,
+     "webpBytes": 1698
+    }
+   },
+   "time": "무한 야근 차원",
+   "mood": "끝없는 야근 공간 · 딥네이비·형광등·녹은 시계·보라색 없음",
+   "palette": [
+    "#193047",
+    "#325d80",
+    "#fff9cc",
+    "#5ce0cc",
+    "#f29552"
+   ],
+   "landmarks": [
+    "끝없이 이어지는 형광등 행렬과 일출·일몰 마주 본 창문",
+    "형광등 보에 녹아내린 숫자 없는 거대 시계",
+    "스스로 이어지는 에셔 계단과 공중에 뜬 야근 책상"
+   ],
+   "anim": {
+    "layer": "mid",
+    "selector": ".sp6-float",
+    "desc": "공중에 뜬 야근 책상과 서류들이 무중력처럼 둥실거림",
+    "props": [
+     "transform"
+    ],
+    "duration": "4.8s"
+   },
+   "still": "sp-6.webp",
+   "thumb": "sp-6-s.webp",
+   "wall": "#eef7f7",
+   "ground": "#4c6880",
+   "mean": 174
+  }
+ ]
+}

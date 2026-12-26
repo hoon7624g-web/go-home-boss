@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "viewBox": "0 -150 430 570",
+  "width": 430,
+  "height": 570,
+  "floorY": 236,
+  "topHeadroom": 150,
+  "rasterScale": 2,
+  "rasterWidth": 860,
+  "rasterHeight": 1140,
+  "parallax": {
+    "far": 0.25,
+    "mid": 0.6,
+    "floor": 1.0
+  },
+  "readyCount": 5,
+  "totalCount": 5,
+  "places": [
+    {
+      "key": "hospital-2",
+      "industry": "hospital",
+      "order": 2,
+      "name": "응급실 앞의 밤",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "hospital-2-far.svg",
+          "webp": "hospital-2-far.webp",
+          "svgBytes": 21746,
+          "webpBytes": 15538,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "hospital-2-mid.svg",
+          "webp": "hospital-2-mid.webp",
+          "svgBytes": 26494,
+          "webpBytes": 16820,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "hospital-2-floor.svg",
+          "webp": "hospital-2-floor.webp",
+          "svgBytes": 1649,
+          "webpBytes": 6576,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "새벽 깊은 밤",
+      "mood": "불 켜진 응급센터 앞 · 딥네이비·민트·코랄·시안",
+      "palette": [
+        "#183147",
+        "#e3f4f7",
+        "#f25e52",
+        "#39c2d6",
+        "#ffd245"
+      ],
+      "landmarks": [
+        "야간 응급실 차양과 교대 깜빡이는 경광등",
+        "대기 중인 구급차와 하늘 위 큰 보름달",
+        "출구에 캔이 걸린 새벽 3시 병원 자판기"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".hosp2-red, .hosp2-cyan",
+        "desc": "응급실 차양 위 코랄·시안 경광등이 교대로 톡톡 깜빡임",
+        "props": [
+          "opacity"
+        ],
+        "duration": "1.4s"
+      }
+    },
+    {
+      "key": "hospital-3",
+      "industry": "hospital",
+      "order": 3,
+      "name": "약병이 빛나는 조제실",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "hospital-3-far.svg",
+          "webp": "hospital-3-far.webp",
+          "svgBytes": 31422,
+          "webpBytes": 15988,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "hospital-3-mid.svg",
+          "webp": "hospital-3-mid.webp",
+          "svgBytes": 45228,
+          "webpBytes": 22840,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "hospital-3-floor.svg",
+          "webp": "hospital-3-floor.webp",
+          "svgBytes": 815,
+          "webpBytes": 5104,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "따뜻한 오후 (실내)",
+      "mood": "원목과 에메랄드 약제 조제실 · 크림·월넛·민트·앰버",
+      "palette": [
+        "#fcf3e1",
+        "#c48750",
+        "#4fd1ba",
+        "#ffbe3b",
+        "#f26a5e"
+      ],
+      "landmarks": [
+        "알록달록 약병이 가득한 높은 원목 약장",
+        "구리 파이프와 에메랄드 배합 유리 탱크",
+        "황동 막자사발에 끼인 초대형 알약과 에너지 캔"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".hosp3-b1, .hosp3-b2",
+        "desc": "에메랄드 배합 탱크 안에서 납작한 기포가 뽀글뽀글 떠오름",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "3.2s"
+      }
+    },
+    {
+      "key": "hospital-4",
+      "industry": "hospital",
+      "order": 4,
+      "name": "새벽 옥상 헬기장",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "hospital-4-far.svg",
+          "webp": "hospital-4-far.webp",
+          "svgBytes": 5920,
+          "webpBytes": 12892,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "hospital-4-mid.svg",
+          "webp": "hospital-4-mid.webp",
+          "svgBytes": 27504,
+          "webpBytes": 16300,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "hospital-4-floor.svg",
+          "webp": "hospital-4-floor.webp",
+          "svgBytes": 1700,
+          "webpBytes": 6376,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "새벽 여명",
+      "mood": "구름 위 초고층 옥상 헬기장 · 살구·골드 여명·항공스틸",
+      "palette": [
+        "#7cb9d9",
+        "#ffb68a",
+        "#fff0cc",
+        "#9cb1bf",
+        "#f26a5e"
+      ],
+      "landmarks": [
+        "구름 바다 위로 떠오르는 새벽 해와 열기구",
+        "대기 중인 흰·민트·코랄 닥터 헬기",
+        "바람에 펄럭이는 줄무늬 풍향 자루와 헬기 착륙 링"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".hosp4-sock",
+        "desc": "줄무늬 항공 풍향 자루가 새벽바람에 펄럭임",
+        "props": [
+          "transform"
+        ],
+        "duration": "2.6s"
+      }
+    },
+    {
+      "key": "hospital-5",
+      "industry": "hospital",
+      "order": 5,
+      "name": "어린이 병동",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "hospital-5-far.svg",
+          "webp": "hospital-5-far.webp",
+          "svgBytes": 11095,
+          "webpBytes": 21708,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "hospital-5-mid.svg",
+          "webp": "hospital-5-mid.webp",
+          "svgBytes": 34284,
+          "webpBytes": 29524,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "hospital-5-floor.svg",
+          "webp": "hospital-5-floor.webp",
+          "svgBytes": 755,
+          "webpBytes": 5174,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "화창한 한낮",
+      "mood": "밝고 다정한 신관 어린이 병동 · 레몬옐로·민트·코랄·하늘",
+      "palette": [
+        "#fffdf2",
+        "#bce8fa",
+        "#ffd859",
+        "#6cd4bd",
+        "#f78878"
+      ],
+      "landmarks": [
+        "기린 벽화와 깃발 가랜드가 걸린 햇살 통창",
+        "장난감 성·풍선 아치와 실내 동화 나무",
+        "몰래 탈출하는 구름 풍선과 기다리는 곰 인형"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".hosp5-float, .hosp5-mobile",
+        "desc": "탈출 중인 구름 풍선과 천장 별 모빌이 둥실 흔들림",
+        "props": [
+          "transform"
+        ],
+        "duration": "3.6s"
+      }
+    },
+    {
+      "key": "hospital-6",
+      "industry": "hospital",
+      "order": 6,
+      "name": "스카이 힐링 본원 그랜드 돔",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "hospital-6-far.svg",
+          "webp": "hospital-6-far.webp",
+          "svgBytes": 39003,
+          "webpBytes": 30878,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "hospital-6-mid.svg",
+          "webp": "hospital-6-mid.webp",
+          "svgBytes": 46856,
+          "webpBytes": 33482,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "hospital-6-floor.svg",
+          "webp": "hospital-6-floor.webp",
+          "svgBytes": 934,
+          "webpBytes": 2890,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "황금빛 오후 (스카이 돔)",
+      "mood": "최상층 글로벌 힐링 본원 그랜드 돔 · 순백대리석·에메랄드·샴페인골드",
+      "palette": [
+        "#f4fcf9",
+        "#42b8a3",
+        "#f5c749",
+        "#76d4d4",
+        "#f26a5e"
+      ],
+      "landmarks": [
+        "황금 리브 유리 온실 돔과 중앙 의료 엠블럼",
+        "물줄기가 솟는 3단 대리석 치유 분수대",
+        "VIP 황금 의자에 왕관 쓰고 앉은 곰 인형"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".hosp6-water, .hosp6-leaf",
+        "desc": "대리석 분수대 물줄기가 출렁이고 금빛 잎사귀가 천천히 흩날림",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "1.8s"
+      }
+    }
+  ]
+}

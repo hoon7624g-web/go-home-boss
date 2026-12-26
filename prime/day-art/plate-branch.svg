@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="62" viewBox="0 0 280 62"><g stroke="#1d2733" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Hanging chains/pins -->
+  <circle cx="34" cy="8" r="4" fill="#ffd94d" stroke-width="2.4"/>
+  <circle cx="246" cy="8" r="4" fill="#ffd94d" stroke-width="2.4"/>
+  <!-- Outer dark ink shadow base -->
+  <rect x="8" y="13" width="264" height="46" rx="11" fill="#1d2733" stroke="none"/>
+  <!-- Main slate-navy office plaque -->
+  <rect x="8" y="9" width="264" height="45" rx="11" fill="#2c4152" stroke-width="3.4"/>
+  <!-- Crisp top highlight strip (hard edge, zero gradient!) -->
+  <path d="M19 12 H261 Q268 12 269 18 H11 Q12 12 19 12 Z" fill="#435d70" stroke="none"/>
+  <!-- Inner gold brass trim frame -->
+  <rect x="14" y="14" width="252" height="35" rx="7" fill="none" stroke="#ffd94d" stroke-width="2"/>
+  <!-- Corner rivets -->
+  <circle cx="21" cy="21" r="2" fill="#ffd94d" stroke="none"/>
+  <circle cx="259" cy="21" r="2" fill="#ffd94d" stroke="none"/>
+  <circle cx="21" cy="42" r="2" fill="#ffd94d" stroke="none"/>
+  <circle cx="259" cy="42" r="2" fill="#ffd94d" stroke="none"/>
+</g></svg>

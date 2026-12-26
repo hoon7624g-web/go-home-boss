@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "viewBox": "0 -150 430 570",
+  "width": 430,
+  "height": 570,
+  "floorY": 236,
+  "topHeadroom": 150,
+  "rasterScale": 2,
+  "rasterWidth": 860,
+  "rasterHeight": 1140,
+  "parallax": {
+    "far": 0.25,
+    "mid": 0.6,
+    "floor": 1.0
+  },
+  "readyCount": 5,
+  "totalCount": 5,
+  "places": [
+    {
+      "key": "ship-2",
+      "industry": "ship",
+      "order": 2,
+      "name": "노을 항구",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "ship-2-far.svg",
+          "webp": "ship-2-far.webp",
+          "svgBytes": 35410,
+          "webpBytes": 26326,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "ship-2-mid.svg",
+          "webp": "ship-2-mid.webp",
+          "svgBytes": 30754,
+          "webpBytes": 17834,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "ship-2-floor.svg",
+          "webp": "ship-2-floor.webp",
+          "svgBytes": 1709,
+          "webpBytes": 3780,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "붉은 노을",
+      "mood": "활기찬 컨테이너 부두 · 주황노을·항만레드·청록·콘크리트",
+      "palette": [
+        "#eb8664",
+        "#d94f3d",
+        "#5693a6",
+        "#3d99a3",
+        "#eda740"
+      ],
+      "landmarks": [
+        "하늘을 가르는 붉은 항만 크레인과 컨테이너선",
+        "컨테이너 더미와 주황 지게차",
+        "거대 화물선 옆을 당당히 지나는 하얀 종이배"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".ship2-boat",
+        "desc": "종이배가 노을 항구 물결 위에서 잔잔히 흔들림",
+        "props": [
+          "transform"
+        ],
+        "duration": "3.8s"
+      }
+    },
+    {
+      "key": "ship-3",
+      "industry": "ship",
+      "order": 3,
+      "name": "심야 화물 활주로",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "ship-3-far.svg",
+          "webp": "ship-3-far.webp",
+          "svgBytes": 24586,
+          "webpBytes": 16972,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "ship-3-mid.svg",
+          "webp": "ship-3-mid.webp",
+          "svgBytes": 17442,
+          "webpBytes": 12434,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "ship-3-floor.svg",
+          "webp": "ship-3-floor.webp",
+          "svgBytes": 7773,
+          "webpBytes": 4546,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "맑은 심야",
+      "mood": "야간 국제 화물 공항 · 딥미드나이트블루·실버·활주로등",
+      "palette": [
+        "#1b354d",
+        "#c8dce8",
+        "#4b92c7",
+        "#45cf9e",
+        "#ffd84d"
+      ],
+      "landmarks": [
+        "깜빡이는 관제탑과 대형 화물기 꼬리날개",
+        "노란 수하물 트랙터와 바람자루",
+        "활주로 가장자리를 줄지어 건너는 고슴도치 가족"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".ship3-beacon",
+        "desc": "공항 관제탑 꼭대기 빨간 항공등이 규칙적으로 점멸",
+        "props": [
+          "opacity"
+        ],
+        "duration": "1.6s"
+      }
+    },
+    {
+      "key": "ship-4",
+      "industry": "ship",
+      "order": 4,
+      "name": "눈 덮인 휴게소",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "ship-4-far.svg",
+          "webp": "ship-4-far.webp",
+          "svgBytes": 1373,
+          "webpBytes": 13274,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "ship-4-mid.svg",
+          "webp": "ship-4-mid.webp",
+          "svgBytes": 34531,
+          "webpBytes": 22566,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "ship-4-floor.svg",
+          "webp": "ship-4-floor.webp",
+          "svgBytes": 2300,
+          "webpBytes": 4782,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "동틀 녘 새벽 (겨울)",
+      "mood": "포근한 겨울 설원 휴게소 · 설원화이트·아이스블루·우드·어묵주황",
+      "palette": [
+        "#a5d2ec",
+        "#ffffff",
+        "#7ee0cb",
+        "#c4814e",
+        "#f25e4f"
+      ],
+      "landmarks": [
+        "민트 오로라와 설산 봉우리",
+        "눈 쌓인 통나무 휴게소 오두막",
+        "김이 모락모락 나는 초대형 어묵 꼬치 포장마차"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".ship4-snow",
+        "desc": "하얀 눈송이가 설원 위로 잔잔히 흩날림",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "4.4s"
+      }
+    },
+    {
+      "key": "ship-5",
+      "industry": "ship",
+      "order": 5,
+      "name": "드론 배송 하늘섬",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "ship-5-far.svg",
+          "webp": "ship-5-far.webp",
+          "svgBytes": 20851,
+          "webpBytes": 19582,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "ship-5-mid.svg",
+          "webp": "ship-5-mid.webp",
+          "svgBytes": 24785,
+          "webpBytes": 19956,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "ship-5-floor.svg",
+          "webp": "ship-5-floor.webp",
+          "svgBytes": 878,
+          "webpBytes": 3688,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "화창한 정오",
+      "mood": "청량한 하늘섬 드론 허브 · 스카이블루·순백구름·화이트·민트·오렌지",
+      "palette": [
+        "#5ec4f2",
+        "#ffffff",
+        "#46c7ad",
+        "#ff9a3c",
+        "#e2eef2"
+      ],
+      "landmarks": [
+        "구름 바다 위 하얀 하늘 관제탑과 아치 다리",
+        "태양광 드론 격납고와 분류 로봇 팔",
+        "배송 드론과 나란히 날아가는 거대 종이비행기"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".ship5-fly",
+        "desc": "배송 드론과 종이비행기가 구름 위를 나란히 둥실 날아감",
+        "props": [
+          "transform"
+        ],
+        "duration": "3.6s"
+      }
+    },
+    {
+      "key": "ship-6",
+      "industry": "ship",
+      "order": 6,
+      "name": "황금 우주 물류 본부",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "ship-6-far.svg",
+          "webp": "ship-6-far.webp",
+          "svgBytes": 24890,
+          "webpBytes": 41074,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "ship-6-mid.svg",
+          "webp": "ship-6-mid.webp",
+          "svgBytes": 35919,
+          "webpBytes": 25690,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "ship-6-floor.svg",
+          "webp": "ship-6-floor.webp",
+          "svgBytes": 1271,
+          "webpBytes": 4722,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "황금 성층권 (우주 본부)",
+      "mood": "최고로 화려한 우주 물류 본부 · 딥틸우주·황금아치·대리석·지구",
+      "palette": [
+        "#14384d",
+        "#ffd74d",
+        "#f7eed2",
+        "#3ca9db",
+        "#3fc4b5"
+      ],
+      "landmarks": [
+        "황금 아치 전망돔 너머 푸른 지구와 궤도 위성",
+        "황금 택배가 줄 선 크리스털 초고속 발사관",
+        "날개 달린 황금 특송 택배 로켓"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".ship6-sat",
+        "desc": "황금 배송 위성이 지구 상공을 부드럽게 횡단",
+        "props": [
+          "transform"
+        ],
+        "duration": "9s"
+      }
+    }
+  ]
+}

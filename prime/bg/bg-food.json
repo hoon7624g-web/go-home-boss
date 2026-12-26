@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "viewBox": "0 -150 430 570",
+  "width": 430,
+  "height": 570,
+  "floorY": 236,
+  "topHeadroom": 150,
+  "rasterScale": 2,
+  "rasterWidth": 860,
+  "rasterHeight": 1140,
+  "parallax": {
+    "far": 0.25,
+    "mid": 0.6,
+    "floor": 1.0
+  },
+  "readyCount": 5,
+  "totalCount": 5,
+  "places": [
+    {
+      "key": "food-2",
+      "industry": "food",
+      "order": 2,
+      "name": "야시장 골목",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "food-2-far.svg",
+          "webp": "food-2-far.webp",
+          "svgBytes": 11370,
+          "webpBytes": 6940,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "food-2-mid.svg",
+          "webp": "food-2-mid.webp",
+          "svgBytes": 60767,
+          "webpBytes": 43362,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "food-2-floor.svg",
+          "webp": "food-2-floor.webp",
+          "svgBytes": 2504,
+          "webpBytes": 8378,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "깊은 밤 (야시장)",
+      "mood": "활기찬 직영 포차 거리 · 남청·홍등·따뜻한 호박빛",
+      "palette": [
+        "#223e57",
+        "#e8d7be",
+        "#f27c38",
+        "#f25e4f",
+        "#ffd86b"
+      ],
+      "landmarks": [
+        "좌우 줄무늬 직영 포차 천막과 홍등 줄",
+        "먼 골목 전통 기와 아치문",
+        "포차 지붕 위 치즈 고양이와 바닥까지 말린 단체주문 영수증"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".food2-l1, .food2-l2",
+        "desc": "줄에 매달린 야시장 홍등이 밤바람에 부드럽게 흔들림",
+        "props": [
+          "transform"
+        ],
+        "duration": "3.8s"
+      }
+    },
+    {
+      "key": "food-3",
+      "industry": "food",
+      "order": 3,
+      "name": "비 오는 배달 골목",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "food-3-far.svg",
+          "webp": "food-3-far.webp",
+          "svgBytes": 16533,
+          "webpBytes": 17744,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "food-3-mid.svg",
+          "webp": "food-3-mid.webp",
+          "svgBytes": 39311,
+          "webpBytes": 40180,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "food-3-floor.svg",
+          "webp": "food-3-floor.webp",
+          "svgBytes": 821,
+          "webpBytes": 7682,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "비 오는 오후",
+      "mood": "서늘한 배달 거점 골목 · 청회·민트·노랑",
+      "palette": [
+        "#8fb2c7",
+        "#d9e8f0",
+        "#42bda8",
+        "#ffd23f",
+        "#f27c38"
+      ],
+      "landmarks": [
+        "하늘 다리로 이어진 배달 거점 건물과 픽업 락커",
+        "노란 배달통이 4단 쌓이고 미니 우산을 쓴 스쿠터",
+        "빗물 웅덩이가 반짝이는 젖은 골목길"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".food3-r1, .food3-r2",
+        "desc": "납작한 빗줄기가 비스듬히 부드럽게 내림",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "1.5s"
+      }
+    },
+    {
+      "key": "food-4",
+      "industry": "food",
+      "order": 4,
+      "name": "빵 공장의 아침",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "food-4-far.svg",
+          "webp": "food-4-far.webp",
+          "svgBytes": 47957,
+          "webpBytes": 30224,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "food-4-mid.svg",
+          "webp": "food-4-mid.webp",
+          "svgBytes": 48804,
+          "webpBytes": 28698,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "food-4-floor.svg",
+          "webp": "food-4-floor.webp",
+          "svgBytes": 815,
+          "webpBytes": 4972,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "상쾌한 아침",
+      "mood": "대규모 중앙 제빵 공장 · 버터옐로·민트·코랄",
+      "palette": [
+        "#fff7e2",
+        "#f5d293",
+        "#6cc7b7",
+        "#f28b79",
+        "#f29e38"
+      ],
+      "landmarks": [
+        "구리 파이프와 아침 햇살 드는 아치형 공장 창",
+        "민트·코랄 대형 데크 오븐과 제빵 컨베이어",
+        "요리사 모자를 쓴 초대형 부푼 크루아상"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".food4-b1..3",
+        "desc": "갓 구운 크루아상과 도넛이 컨베이어 위를 천천히 지나감",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "5.4s"
+      }
+    },
+    {
+      "key": "food-5",
+      "industry": "food",
+      "order": 5,
+      "name": "초대형 냉동 창고",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "food-5-far.svg",
+          "webp": "food-5-far.webp",
+          "svgBytes": 27869,
+          "webpBytes": 15440,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "food-5-mid.svg",
+          "webp": "food-5-mid.webp",
+          "svgBytes": 41360,
+          "webpBytes": 29250,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "food-5-floor.svg",
+          "webp": "food-5-floor.webp",
+          "svgBytes": 1638,
+          "webpBytes": 5384,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "서늘한 영하 실내",
+      "mood": "초대형 전국 콜드체인 허브 · 아이스블루·서리화이트·안전주황",
+      "palette": [
+        "#e3f4fc",
+        "#87b7d1",
+        "#ffffff",
+        "#f58b36",
+        "#3d6882"
+      ],
+      "landmarks": [
+        "고드름 달린 철골 천창과 3단 주황 냉동 파렛트 랙",
+        "거대 송풍팬이 달린 급속 냉동고",
+        "얼음 생선 산 위 빨간 목도리 펭귄 인형과 깃발"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".food5-f1, .food5-f2",
+        "desc": "서늘한 냉기 결정들이 공중으로 천천히 흘러감",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "4.4s"
+      }
+    },
+    {
+      "key": "food-6",
+      "industry": "food",
+      "order": 6,
+      "name": "황금 미식 본사 연회장",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "food-6-far.svg",
+          "webp": "food-6-far.webp",
+          "svgBytes": 35464,
+          "webpBytes": 25478,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "food-6-mid.svg",
+          "webp": "food-6-mid.webp",
+          "svgBytes": 63315,
+          "webpBytes": 36408,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "food-6-floor.svg",
+          "webp": "food-6-floor.webp",
+          "svgBytes": 934,
+          "webpBytes": 2774,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "황금 노을 (그랜드 홀)",
+      "mood": "최고급 황금 미식 본사 연회장 · 골드·대리석·크림슨레드·에메랄드",
+      "palette": [
+        "#fff7e3",
+        "#ffd24d",
+        "#ffae66",
+        "#d9453b",
+        "#36a892"
+      ],
+      "landmarks": [
+        "노을빛 아치 유리 돔과 3단 황금 샹들리에",
+        "왕관 쓴 3단 축하 케이크와 붉은 카펫",
+        "황금 접시 뚜껑 아래 모셔진 1호점 황금 닭다리"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".food6-c1, .food6-c2",
+        "desc": "황금 샹들리에 아래로 납작한 금빛 종이꽃가루가 천천히 흩날림",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "4.2s"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 모닝 커피 머그컵 (책상 위 업무 습관 소품: 똑바로 선 깔끔한 머그컵 + 납작 김) -->
+  <path d="M14 11 Q12 7 15 4" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M22 10 Q20 6 23 3" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- 손잡이 -->
+  <path d="M27 18 H32 Q35 18 35 23 Q35 28 32 28 H27" fill="none" stroke="#1d2733" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M27 18 H32 Q35 18 35 23 Q35 28 32 28 H27" fill="none" stroke="#fff4d8" stroke-width="2" stroke-linecap="round"/>
+  <!-- 컵 몸통 -->
+  <rect x="7" y="14" width="21" height="21" rx="4" fill="#fff4d8" stroke="#1d2733" stroke-width="2.6"/>
+  <rect x="8.5" y="27" width="18" height="6.5" fill="#f0d7a2"/>
+  <!-- 민트 띠 -->
+  <rect x="8.5" y="19" width="18" height="6" fill="#2cc0a2"/>
+  <ellipse cx="17.5" cy="15" rx="9" ry="2.2" fill="#7c4620" stroke="#1d2733" stroke-width="1.6"/>
+</svg>

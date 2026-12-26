@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="86" viewBox="0 0 280 86"><g stroke="#1d2733" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Subtle flat ground shadow on desk -->
+  <path d="M10 74 L24 14 Q26 8 34 8 H246 Q254 8 256 14 L270 74 Q272 82 262 82 H18 Q8 82 10 74 Z" fill="#1d2733" stroke="none"/>
+  <!-- Outer mint cutting mat trapezoid (isometric desk perspective) -->
+  <path d="M12 70 L26 14 Q28 9 35 9 H245 Q252 9 254 14 L268 70 Q270 76 262 76 H18 Q10 76 12 70 Z" fill="#8fdccb" stroke="#1d2733" stroke-width="3.6"/>
+  <!-- Bottom bevel thickness -->
+  <path d="M14 66 H266 L268 71 Q269 75 262 75 H18 Q11 75 12 71 Z" fill="#2cc0a2" stroke="none"/>
+  <!-- Crisp drafting grid -->
+  <line x1="36" y1="14" x2="36" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="58" y1="14" x2="58" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="80" y1="14" x2="80" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="102" y1="14" x2="102" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="124" y1="14" x2="124" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="146" y1="14" x2="146" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="168" y1="14" x2="168" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="190" y1="14" x2="190" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="212" y1="14" x2="212" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="234" y1="14" x2="234" y2="70" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/>
+  <line x1="20" y1="28" x2="260" y2="28" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="20" y1="44" x2="260" y2="44" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/><line x1="20" y1="60" x2="260" y2="60" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/>
+  <!-- Inner white trim frame -->
+  <path d="M23 63 L33 17 H247 L257 63 Z" fill="none" stroke="#ffffff" stroke-width="2.2"/>
+  <!-- Re-stroke clean outer ink border -->
+  <path d="M12 70 L26 14 Q28 9 35 9 H245 Q252 9 254 14 L268 70 Q270 76 262 76 H18 Q10 76 12 70 Z" fill="none" stroke="#1d2733" stroke-width="3.6"/>
+  <!-- Machine foot contact shadow -->
+  <ellipse cx="140" cy="46" rx="74" ry="13" fill="#1d2733" opacity="0.22" stroke="none"/>
+</g></svg>

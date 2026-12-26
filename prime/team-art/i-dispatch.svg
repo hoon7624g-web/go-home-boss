@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 파견 서류가방 + 출발 핀 -->
+  <path d="M18 14 V10 Q18 7 21 7 H27 Q30 7 30 10 V14" fill="none" stroke="#1d2733" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="6" y="14" width="36" height="26" rx="6" fill="#d88f46" stroke="#1d2733" stroke-width="2.8"/>
+  <path d="M7.5 29 H40.5 V37 Q40.5 38.6 38.5 38.6 H9.5 Q7.5 38.6 7.5 37 Z" fill="#b46b2c"/>
+  <path d="M6 22 Q24 27 42 22" fill="none" stroke="#1d2733" stroke-width="2.6"/>
+  <rect x="20" y="21" width="8" height="7" rx="2" fill="#ffd94d" stroke="#1d2733" stroke-width="2.2"/>
+  <!-- 여행 스티커 -->
+  <rect x="10" y="29" width="8" height="6" rx="1.5" fill="#2cc0a2" stroke="#1d2733" stroke-width="1.8" transform="rotate(-7 14 32)"/>
+  <circle cx="35" cy="31" r="4" fill="#f2574c" stroke="#1d2733" stroke-width="1.8"/>
+</svg>

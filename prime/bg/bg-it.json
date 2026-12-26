@@ -1,0 +1,346 @@
+{
+  "industry": "it",
+  "places": [
+    {
+      "key": "it-1",
+      "industry": "it",
+      "order": 1,
+      "name": "스타트업 사무실",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "it-1-far.svg",
+          "webp": "it-1-far.webp",
+          "svgBytes": 23073,
+          "webpBytes": 18386,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "it-1-mid.svg",
+          "webp": "it-1-mid.webp",
+          "svgBytes": 85734,
+          "webpBytes": 41510,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "it-1-floor.svg",
+          "webp": "it-1-floor.webp",
+          "svgBytes": 759,
+          "webpBytes": 1228,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "아침",
+      "mood": "밝은 창가 · 화이트·민트·밝은 나무",
+      "palette": [
+        "#faf4e6",
+        "#9be2fa",
+        "#54ccb3",
+        "#f0d09c",
+        "#ff9e3d"
+      ],
+      "landmarks": [
+        "대형 통창과 아침 하늘",
+        "2층 복층 난간과 모니터 데스크",
+        "2층에서 쓰레기통으로 빠지는 주황 미끄럼틀"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".it1-clouds",
+        "desc": "창밖 뭉게구름이 천천히 좌우로 흘러감",
+        "props": [
+          "transform"
+        ],
+        "duration": "12s"
+      }
+    },
+    {
+      "key": "it-2",
+      "industry": "it",
+      "order": 2,
+      "name": "아침의 공유 라운지",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "it-2-far.svg",
+          "webp": "it-2-far.webp",
+          "svgBytes": 20150,
+          "webpBytes": 15250,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "it-2-mid.svg",
+          "webp": "it-2-mid.webp",
+          "svgBytes": 39580,
+          "webpBytes": 27574,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "it-2-floor.svg",
+          "webp": "it-2-floor.webp",
+          "svgBytes": 971,
+          "webpBytes": 5986,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "화사한 오전",
+      "mood": "중층 공유 아트리움 · 버터크림·민트·따뜻한 우드",
+      "palette": [
+        "#fff7df",
+        "#b5ebfb",
+        "#ffd952",
+        "#48c7b0",
+        "#e3ad6d"
+      ],
+      "landmarks": [
+        "대형 아트리움 통창과 우드 천장",
+        "단 한 대뿐인 커피머신 앞 줄 서기 밧줄",
+        "사무실 의자를 통째로 삼킨 대형 빈백과 실내 나무"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".it2-steam",
+        "desc": "단독 커피머신 위로 따뜻한 커피 김이 피어오름",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "3.4s"
+      }
+    },
+    {
+      "key": "it-3",
+      "industry": "it",
+      "order": 3,
+      "name": "서버실 깊은 곳",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "it-3-far.svg",
+          "webp": "it-3-far.webp",
+          "svgBytes": 13216,
+          "webpBytes": 15776,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "it-3-mid.svg",
+          "webp": "it-3-mid.webp",
+          "svgBytes": 62366,
+          "webpBytes": 30956,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "it-3-floor.svg",
+          "webp": "it-3-floor.webp",
+          "svgBytes": 1834,
+          "webpBytes": 1494,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "실내 (냉각 코어)",
+      "mood": "보안 핵심 서버 코어 · 틸블루·청회색·LED",
+      "palette": [
+        "#c8ebf7",
+        "#9ecde0",
+        "#4c839e",
+        "#6ee3cc",
+        "#ff8e80"
+      ],
+      "landmarks": [
+        "원형 대형 냉각 팬과 천장 데이터 케이블",
+        "양쪽 고층 서버 랙 타워",
+        "서버 위에 올린 얼음 양동이와 탁상 선풍기"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".it3-leds, .it3-wind",
+        "desc": "서버 LED 깜빡임과 선풍기 바람결",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "2.2s"
+      }
+    },
+    {
+      "key": "it-4",
+      "industry": "it",
+      "order": 4,
+      "name": "옥상 정원의 밤",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "it-4-far.svg",
+          "webp": "it-4-far.webp",
+          "svgBytes": 7868,
+          "webpBytes": 2446,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "it-4-mid.svg",
+          "webp": "it-4-mid.webp",
+          "svgBytes": 57533,
+          "webpBytes": 36712,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "it-4-floor.svg",
+          "webp": "it-4-floor.webp",
+          "svgBytes": 1098,
+          "webpBytes": 6182,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "밤 (고층 루프탑)",
+      "mood": "고층 옥상 정원 · 딥틸나이트·따뜻한 전구·야경",
+      "palette": [
+        "#1e3c52",
+        "#507d96",
+        "#ffcf4d",
+        "#f28c4b",
+        "#4ad2b8"
+      ],
+      "landmarks": [
+        "별빛 도시 야경과 알전구 퍼걸러",
+        "스탠드가 켜진 야근용 미니 텐트",
+        "바비큐 그릴 위에 올려둔 노트북"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".it4-lights",
+        "desc": "루프탑 알전구 줄이 밤바람에 은은히 반짝이며 흔들림",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "3.8s"
+      }
+    },
+    {
+      "key": "it-5",
+      "industry": "it",
+      "order": 5,
+      "name": "로봇 연구실",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "it-5-far.svg",
+          "webp": "it-5-far.webp",
+          "svgBytes": 20741,
+          "webpBytes": 19122,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "it-5-mid.svg",
+          "webp": "it-5-mid.webp",
+          "svgBytes": 36391,
+          "webpBytes": 32040,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "it-5-floor.svg",
+          "webp": "it-5-floor.webp",
+          "svgBytes": 698,
+          "webpBytes": 1100,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "백색광 연구실",
+      "mood": "최상위 R&D 비밀 연구소 · 화이트·라임민트·유리",
+      "palette": [
+        "#f3faf7",
+        "#8fe06e",
+        "#c7f2eb",
+        "#ffd44d",
+        "#f26a5b"
+      ],
+      "landmarks": [
+        "종이 커피잔을 조심스레 든 거대 로봇팔",
+        "중앙 원통형 유리 실험 부스와 플로우차트 보드",
+        "나무 개집 안에 주차된 로봇청소기"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".it5-arm",
+        "desc": "거대 로봇팔이 작은 커피잔을 안 쏟으려 살살 균형 잡음",
+        "props": [
+          "transform"
+        ],
+        "duration": "4.2s"
+      }
+    },
+    {
+      "key": "it-6",
+      "industry": "it",
+      "order": 6,
+      "name": "회장님의 황금 펜트하우스",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "it-6-far.svg",
+          "webp": "it-6-far.webp",
+          "svgBytes": 73105,
+          "webpBytes": 49602,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "it-6-mid.svg",
+          "webp": "it-6-mid.webp",
+          "svgBytes": 40486,
+          "webpBytes": 30346,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "it-6-floor.svg",
+          "webp": "it-6-floor.webp",
+          "svgBytes": 832,
+          "webpBytes": 6880,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "최고층 밤 (클라이맥스)",
+      "mood": "숨이 멎게 화려한 회장님 황금 궁전 · 황금·아이보리 대리석·진홍 벨벳",
+      "palette": [
+        "#1b3552",
+        "#fff9eb",
+        "#f5c342",
+        "#cf3c3c",
+        "#545b63"
+      ],
+      "landmarks": [
+        "크리스털 샹들리에 3대와 대리석 기둥·야경",
+        "황금 동전이 폭포처럼 쏟아지는 사자 분수대",
+        "왕실 소파 옆에 덩그러니 놓인 싸구려 파란 목욕탕 의자"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".sp1-spark",
+        "desc": "황금 동전 분수 주변으로 반짝임이 별처럼 피어오름",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "2.4s"
+      },
+      "alias": "sp-1"
+    }
+  ]
+}

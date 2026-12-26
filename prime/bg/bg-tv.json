@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "viewBox": "0 -150 430 570",
+  "width": 430,
+  "height": 570,
+  "floorY": 236,
+  "topHeadroom": 150,
+  "rasterScale": 2,
+  "rasterWidth": 860,
+  "rasterHeight": 1140,
+  "parallax": {
+    "far": 0.25,
+    "mid": 0.6,
+    "floor": 1.0
+  },
+  "readyCount": 5,
+  "totalCount": 5,
+  "places": [
+    {
+      "key": "tv-2",
+      "industry": "tv",
+      "order": 2,
+      "name": "사극 촬영장",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "tv-2-far.svg",
+          "webp": "tv-2-far.webp",
+          "svgBytes": 27290,
+          "webpBytes": 12706,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "tv-2-mid.svg",
+          "webp": "tv-2-mid.webp",
+          "svgBytes": 21473,
+          "webpBytes": 18878,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "tv-2-floor.svg",
+          "webp": "tv-2-floor.webp",
+          "svgBytes": 1089,
+          "webpBytes": 8922,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "황금 노을",
+      "mood": "야외 한옥 세트장 · 살구노을·기와회색·단청청록·주홍",
+      "palette": [
+        "#f0a272",
+        "#4e5e69",
+        "#3d9c87",
+        "#c94f3d",
+        "#f5c23b"
+      ],
+      "landmarks": [
+        "이중 기와 단청 궁궐 지붕과 펄럭이는 깃발",
+        "좌측 붐 크레인 카메라와 조명 스탠드",
+        "조선 기둥 옆에 놓인 노란 현대 음료 자판기"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".tv2-flag",
+        "desc": "처마 아래 붉은 비단 깃발 둘이 저녁 바람에 살랑임",
+        "props": [
+          "transform"
+        ],
+        "duration": "3.6s"
+      }
+    },
+    {
+      "key": "tv-3",
+      "industry": "tv",
+      "order": 3,
+      "name": "분장실 복도",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "tv-3-far.svg",
+          "webp": "tv-3-far.webp",
+          "svgBytes": 21840,
+          "webpBytes": 16354,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "tv-3-mid.svg",
+          "webp": "tv-3-mid.webp",
+          "svgBytes": 33201,
+          "webpBytes": 23978,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "tv-3-floor.svg",
+          "webp": "tv-3-floor.webp",
+          "svgBytes": 1094,
+          "webpBytes": 6126,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "따뜻한 오전 (실내)",
+      "mood": "아늑한 백스테이지 분장실 · 버터크림·장미코랄·라이트우드·민트",
+      "palette": [
+        "#fff4e0",
+        "#f2a498",
+        "#e6b88a",
+        "#58c7b3",
+        "#ffe57a"
+      ],
+      "landmarks": [
+        "전구 테두리 분장 거울과 화장대",
+        "무대 의상이 걸린 행거",
+        "가발 선반에서 가발인 척 자는 주황 고양이"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".tv3-bulbs",
+        "desc": "복도 위 줄전구가 따뜻하게 은은히 깜빡임",
+        "props": [
+          "opacity"
+        ],
+        "duration": "2.8s"
+      }
+    },
+    {
+      "key": "tv-4",
+      "industry": "tv",
+      "order": 4,
+      "name": "바닷가 콘서트",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "tv-4-far.svg",
+          "webp": "tv-4-far.webp",
+          "svgBytes": 10567,
+          "webpBytes": 12906,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "tv-4-mid.svg",
+          "webp": "tv-4-mid.webp",
+          "svgBytes": 22010,
+          "webpBytes": 29538,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "tv-4-floor.svg",
+          "webp": "tv-4-floor.webp",
+          "svgBytes": 820,
+          "webpBytes": 1212,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "맑은 한낮",
+      "mood": "청량한 해변 페스티벌 · 하늘블루·터쿼이즈바다·산호오렌지",
+      "palette": [
+        "#6ecbf5",
+        "#5cc8d9",
+        "#ff7a59",
+        "#ffd94d",
+        "#e0c094"
+      ],
+      "landmarks": [
+        "바다 위 돌아가는 관람차와 축제 가랜드",
+        "서핑보드 콘서트 스피커와 해변 파라솔",
+        "난간 뒤로 뛰어오르는 파란 돌고래"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".tv4-wheel",
+        "desc": "바다 건너편 관람차가 천천히 돌아감",
+        "props": [
+          "transform"
+        ],
+        "duration": "36s"
+      }
+    },
+    {
+      "key": "tv-5",
+      "industry": "tv",
+      "order": 5,
+      "name": "뉴스 조정실",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "tv-5-far.svg",
+          "webp": "tv-5-far.webp",
+          "svgBytes": 42899,
+          "webpBytes": 23850,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "tv-5-mid.svg",
+          "webp": "tv-5-mid.webp",
+          "svgBytes": 30211,
+          "webpBytes": 13032,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "tv-5-floor.svg",
+          "webp": "tv-5-floor.webp",
+          "svgBytes": 1095,
+          "webpBytes": 6472,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "심야 (생방송)",
+      "mood": "첨단 생방송 조정실 · 슬레이트블루·시안·실버·레드",
+      "palette": [
+        "#27445e",
+        "#d9edf5",
+        "#5cd6eb",
+        "#f0564a",
+        "#ffd94d"
+      ],
+      "landmarks": [
+        "대형 멀티 모니터 벽과 컬러바·세계지도",
+        "좌측 스위처 콘솔과 6단 아슬아슬 커피컵 탑",
+        "우측 방송 랙과 깜빡이는 빨간 녹화등"
+      ],
+      "anim": {
+        "layer": "far",
+        "selector": ".tv5-tally",
+        "desc": "모니터 위 빨간 생방송 표시등이 규칙적으로 점멸",
+        "props": [
+          "opacity"
+        ],
+        "duration": "1.8s"
+      }
+    },
+    {
+      "key": "tv-6",
+      "industry": "tv",
+      "order": 6,
+      "name": "연말 대상 시상식장",
+      "ready": true,
+      "layers": {
+        "far": {
+          "svg": "tv-6-far.svg",
+          "webp": "tv-6-far.webp",
+          "svgBytes": 24458,
+          "webpBytes": 19682,
+          "width": 860,
+          "height": 1140
+        },
+        "mid": {
+          "svg": "tv-6-mid.svg",
+          "webp": "tv-6-mid.webp",
+          "svgBytes": 42851,
+          "webpBytes": 33452,
+          "width": 860,
+          "height": 1140
+        },
+        "floor": {
+          "svg": "tv-6-floor.svg",
+          "webp": "tv-6-floor.webp",
+          "svgBytes": 878,
+          "webpBytes": 872,
+          "width": 860,
+          "height": 1140
+        }
+      },
+      "time": "황금 갈라 (축제의 밤)",
+      "mood": "최고로 화려한 연말 시상식장 · 로열크림슨·황금·아이보리대리석",
+      "palette": [
+        "#8f2431",
+        "#ffd74d",
+        "#fff5dc",
+        "#d63c48",
+        "#4ecbb8"
+      ],
+      "landmarks": [
+        "3단 황금 샹들리에와 크림슨 벨벳 커튼",
+        "금테 레드카펫과 대리석 월계관 기둥",
+        "왕관 쓴 초대형 점눈 황금 TV 대상 트로피"
+      ],
+      "anim": {
+        "layer": "mid",
+        "selector": ".tv6-conf",
+        "desc": "시상식장 상단에서 황금·코랄 꽃가루가 부드럽게 흩날림",
+        "props": [
+          "transform",
+          "opacity"
+        ],
+        "duration": "4.2s"
+      }
+    }
+  ]
+}
