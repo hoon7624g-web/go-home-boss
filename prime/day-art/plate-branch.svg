@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="62" viewBox="0 0 280 62"><g stroke="#1d2733" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="62" viewBox="0 0 280 62" preserveAspectRatio="none"><g stroke="#1d2733" stroke-linejoin="round" stroke-linecap="round">
   <!-- Hanging chains/pins -->
   <circle cx="34" cy="8" r="4" fill="#ffd94d" stroke-width="2.4"/>
   <circle cx="246" cy="8" r="4" fill="#ffd94d" stroke-width="2.4"/>
