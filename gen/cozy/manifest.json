@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "scenes": {
+    "pocha": {
+      "key": "pocha",
+      "kind": "full",
+      "title": "포장마차",
+      "file": "gen/cozy/pocha.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 143934,
+      "faceCenter": [
+        0.39,
+        0.44
+      ],
+      "animals": [
+        "turtle"
+      ]
+    },
+    "lose": {
+      "key": "lose",
+      "kind": "full",
+      "title": "야근 밤",
+      "file": "gen/cozy/lose.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 120074,
+      "faceCenter": [
+        0.48,
+        0.45
+      ],
+      "animals": [
+        "turtle",
+        "snail",
+        "owl",
+        "hedgehog"
+      ]
+    },
+    "out": {
+      "key": "out",
+      "kind": "full",
+      "title": "금요일 퇴근",
+      "file": "gen/cozy/out.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 100676,
+      "faceCenter": [
+        0.49,
+        0.48
+      ],
+      "animals": [
+        "turtle",
+        "hedgehog"
+      ]
+    },
+    "monday": {
+      "key": "monday",
+      "kind": "half",
+      "title": "월요일 아침",
+      "file": "gen/cozy/monday.webp",
+      "w": 780,
+      "h": 900,
+      "bytes": 94124,
+      "faceCenter": [
+        0.48,
+        0.44
+      ],
+      "animals": [
+        "snail",
+        "hedgehog",
+        "owl"
+      ]
+    },
+    "promo": {
+      "key": "promo",
+      "kind": "full",
+      "title": "승진한 밤",
+      "file": "gen/cozy/promo.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 100540,
+      "faceCenter": [
+        0.43,
+        0.37
+      ],
+      "animals": [
+        "turtle",
+        "snail",
+        "owl",
+        "hedgehog",
+        "meerkat",
+        "mole",
+        "squirrel",
+        "ant"
+      ]
+    },
+    "conv": {
+      "key": "conv",
+      "kind": "full",
+      "title": "편의점",
+      "file": "gen/cozy/conv.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 146620,
+      "faceCenter": [
+        0.36,
+        0.44
+      ],
+      "animals": [
+        "owl"
+      ]
+    },
+    "river": {
+      "key": "river",
+      "kind": "full",
+      "title": "강변",
+      "file": "gen/cozy/river.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 104468,
+      "faceCenter": [
+        0.35,
+        0.44
+      ],
+      "animals": [
+        "snail"
+      ]
+    },
+    "comic": {
+      "key": "comic",
+      "kind": "full",
+      "title": "만화방",
+      "file": "gen/cozy/comic.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 151084,
+      "faceCenter": [
+        0.34,
+        0.44
+      ],
+      "animals": [
+        "squirrel"
+      ]
+    },
+    "title": {
+      "key": "title",
+      "kind": "full",
+      "title": "첫 화면",
+      "file": "gen/cozy/title.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 99612,
+      "faceCenter": [
+        0.29,
+        0.5
+      ],
+      "animals": [
+        "turtle",
+        "snail",
+        "owl",
+        "hedgehog",
+        "meerkat",
+        "mole",
+        "squirrel",
+        "ant"
+      ]
+    },
+    "nap": {
+      "key": "nap",
+      "kind": "half",
+      "title": "자리 비움",
+      "file": "gen/cozy/nap.webp",
+      "w": 780,
+      "h": 900,
+      "bytes": 95274,
+      "faceCenter": [
+        0.48,
+        0.44
+      ],
+      "animals": [
+        "snail",
+        "hedgehog",
+        "owl",
+        "turtle"
+      ]
+    },
+    "stationery": {
+      "key": "stationery",
+      "kind": "full",
+      "title": "문구점",
+      "file": "gen/cozy/stationery.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 136488,
+      "faceCenter": [
+        0.36,
+        0.44
+      ],
+      "animals": [
+        "hedgehog"
+      ]
+    },
+    "mate": {
+      "key": "mate",
+      "kind": "full",
+      "title": "동료 국수",
+      "file": "gen/cozy/mate.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 143458,
+      "faceCenter": [
+        0.34,
+        0.44
+      ],
+      "animals": [
+        "mole"
+      ]
+    },
+    "karaoke": {
+      "key": "karaoke",
+      "kind": "full",
+      "title": "노래방",
+      "file": "gen/cozy/karaoke.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 97946,
+      "faceCenter": [
+        0.36,
+        0.44
+      ],
+      "animals": [
+        "meerkat",
+        "ant"
+      ]
+    },
+    "market": {
+      "key": "market",
+      "kind": "full",
+      "title": "야시장",
+      "file": "gen/cozy/market.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 162242,
+      "faceCenter": [
+        0.38,
+        0.44
+      ],
+      "animals": [
+        "squirrel"
+      ]
+    },
+    "lunch": {
+      "key": "lunch",
+      "kind": "half",
+      "title": "옥상 점심",
+      "file": "gen/cozy/lunch.webp",
+      "w": 780,
+      "h": 900,
+      "bytes": 96140,
+      "faceCenter": [
+        0.48,
+        0.42
+      ],
+      "animals": [
+        "squirrel"
+      ]
+    },
+    "bus-back": {
+      "key": "bus-back",
+      "kind": "full",
+      "title": "버스 맨 뒷자리",
+      "file": "gen/cozy/bus-back.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 134830,
+      "faceCenter": [
+        0.51,
+        0.39
+      ],
+      "animals": [
+        "turtle",
+        "snail",
+        "owl",
+        "hedgehog",
+        "squirrel",
+        "meerkat",
+        "mole",
+        "ant"
+      ]
+    },
+    "bed-5min": {
+      "key": "bed-5min",
+      "kind": "full",
+      "title": "이불 속 5분만 더",
+      "file": "gen/cozy/bed-5min.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 115146,
+      "faceCenter": [
+        0.49,
+        0.48
+      ],
+      "animals": [
+        "turtle",
+        "snail",
+        "owl",
+        "hedgehog",
+        "meerkat",
+        "mole",
+        "squirrel",
+        "ant"
+      ]
+    },
+    "elevator-full": {
+      "key": "elevator-full",
+      "kind": "full",
+      "title": "꽉 찬 승강기",
+      "file": "gen/cozy/elevator-full.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 133360,
+      "faceCenter": [
+        0.49,
+        0.41
+      ],
+      "animals": [
+        "turtle",
+        "snail",
+        "owl",
+        "hedgehog",
+        "meerkat",
+        "mole",
+        "squirrel",
+        "ant"
+      ]
+    },
+    "claw-machine": {
+      "key": "claw-machine",
+      "kind": "full",
+      "title": "인형 뽑기",
+      "file": "gen/cozy/claw-machine.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 160344,
+      "faceCenter": [
+        0.29,
+        0.46
+      ],
+      "animals": [
+        "squirrel"
+      ]
+    },
+    "bathhouse": {
+      "key": "bathhouse",
+      "kind": "full",
+      "title": "목욕탕",
+      "file": "gen/cozy/bathhouse.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 124814,
+      "faceCenter": [
+        0.43,
+        0.48
+      ],
+      "animals": [
+        "turtle"
+      ]
+    },
+    "laundromat": {
+      "key": "laundromat",
+      "kind": "full",
+      "title": "빨래방",
+      "file": "gen/cozy/laundromat.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 106238,
+      "faceCenter": [
+        0.37,
+        0.52
+      ],
+      "animals": [
+        "turtle",
+        "snail",
+        "owl",
+        "hedgehog"
+      ]
+    },
+    "florist": {
+      "key": "florist",
+      "kind": "full",
+      "title": "꽃집",
+      "file": "gen/cozy/florist.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 174062,
+      "faceCenter": [
+        0.39,
+        0.44
+      ],
+      "animals": [
+        "hedgehog"
+      ]
+    },
+    "bookstore": {
+      "key": "bookstore",
+      "kind": "full",
+      "title": "서점",
+      "file": "gen/cozy/bookstore.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 170784,
+      "faceCenter": [
+        0.35,
+        0.47
+      ],
+      "animals": [
+        "owl"
+      ]
+    },
+    "bunsik": {
+      "key": "bunsik",
+      "kind": "full",
+      "title": "분식집",
+      "file": "gen/cozy/bunsik.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 121756,
+      "faceCenter": [
+        0.37,
+        0.45
+      ],
+      "animals": [
+        "ant",
+        "meerkat",
+        "squirrel"
+      ]
+    },
+    "rooftop-stars": {
+      "key": "rooftop-stars",
+      "kind": "full",
+      "title": "옥상 별 보기",
+      "file": "gen/cozy/rooftop-stars.webp",
+      "w": 780,
+      "h": 1690,
+      "bytes": 114278,
+      "faceCenter": [
+        0.59,
+        0.51
+      ],
+      "animals": [
+        "owl",
+        "snail",
+        "turtle"
+      ]
+    }
+  }
+}

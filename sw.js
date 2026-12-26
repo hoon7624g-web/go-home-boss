@@ -1,1 +1,80 @@
-const BUILD_ID=`0bdea36d`;const CACHE_NAME=`capy-web-`+BUILD_ID;const PRECACHE=[`./`,`./index.html`,`./play.html`,`./manifest.webmanifest`,`./assets/core.27e9faa6.css`,`./assets/core.5478a3bc.js`,`./assets/ui-icons.f72c3234.webp`,`./fonts/Pretendard-Bold.d716242a.woff`,`./fonts/NanumSquareRoundEB.7fdce50f.woff`,`./fonts/BlackHanSans-Regular.cc6a912d.woff`,`./icons/icon-192.png`,`./icons/apple-touch-icon.png`,`./prime/bg/it-1-far.webp`,`./prime/bg/it-1-mid.webp`,`./prime/bg/it-1-floor.webp`,`./prime/art/p/bust-c.webp`,`./prime/art/p/paybag.webp`,`./prime/art/p/coin.webp`,`./prime/art/p/gem.webp`,`./cut/rig/body-c1/1.webp`,`./cut/rig/body-c1/2.webp`,`./cut/rig/body-c1/3.webp`,`./cut/rig/body-c1/4.webp`,`./cut/rig/heads-1/1.webp`,`./cut/s/tiers/1.webp`,`./cut/item/machine-a/1.webp`,`./cut/mob/mobs-it/1.webp`,`./cut/mob/mobs-it/2.webp`,`./cut/mob/mobs-it/3.webp`,`./cut/mob/mobs-it/4.webp`];self.addEventListener(`install`,e=>{e.waitUntil(caches.open(CACHE_NAME).then(e=>e.addAll(PRECACHE)).then(()=>self.skipWaiting()))});self.addEventListener(`activate`,e=>{e.waitUntil(caches.keys().then(e=>Promise.all(e.filter(e=>e!==CACHE_NAME).map(e=>caches.delete(e)))).then(()=>self.clients.claim()))});self.addEventListener(`message`,e=>{if(e.data&&e.data.type===`SKIP_WAITING`)self.skipWaiting()});const isImmutable=e=>/\/[a-z0-9_-]+\.[0-9a-f]{8}\.[a-z0-9]+$/i.test(e);self.addEventListener(`fetch`,e=>{const t=e.request;if(t.method!==`GET`)return;const n=new URL(t.url);if(n.origin!==self.location.origin)return;if(/\/movie\./.test(n.pathname))return;if(t.mode===`navigate`||n.pathname.endsWith(`/play.html`)||n.pathname.endsWith(`/index.html`)||n.pathname.endsWith(`/`)){e.respondWith(fetch(t).then(e=>{if(e&&e.ok){const t=e.clone();caches.open(CACHE_NAME).then(e=>e.put(`./play.html`,t)).catch(()=>{})}return e}).catch(()=>caches.match(t,{ignoreSearch:true}).then(e=>e||caches.match(`./play.html`,{ignoreSearch:true})).then(e=>e||caches.match(`./index.html`,{ignoreSearch:true}))));return}if(isImmutable(n.pathname)){e.respondWith(caches.match(t).then(e=>{if(e)return e;return fetch(t).then(e=>{if(e&&e.ok){const n=e.clone();caches.open(CACHE_NAME).then(e=>e.put(t,n)).catch(()=>{})}return e})}));return}e.respondWith(caches.match(t,{ignoreSearch:true}).then(e=>{if(e)return e;return fetch(t).then(e=>{if(e&&e.ok&&e.status===200){const n=e.clone();caches.open(CACHE_NAME).then(e=>e.put(t,n)).catch(()=>{})}return e})}))});
+// 직장판 키우기 PWA 서비스 워커 (p-light) — 빌드 버전: 2f9158ff
+const BUILD_ID = "2f9158ff";
+const CACHE_NAME = 'capy-light-' + BUILD_ID;
+const PRECACHE = ["./","./index.html","./play.html","./manifest.webmanifest","./assets/core.b697865f.css","./assets/core.ca9cd87c.js","./assets/rest.2da0d9a0.css","./assets/rest.eb58d746.js","./fonts/pretendard-bold-a.5c3e2344.woff2","./fonts/pretendard-bold-b.f8478bef.woff2","./fonts/nanumsquareroundeb-a.23048899.woff2","./fonts/nanumsquareroundeb-b.699f517b.woff2","./gen/cozy/title.webp","./gen/cozy/monday.webp","./art-intro/1-bg-c.webp","./art-intro/1-cat.webp","./art-intro/1-hand.webp","./cut/mob3/mob3-05/5.webp","./cut/mob3/mob3-05/6.webp","./cut/mini/turtle-idle.webp","./prime/bg/it-1-far.webp","./prime/bg/it-1-mid.webp","./prime/bg/it-1-floor.webp","./cut/rig/body-c1/1.webp","./cut/rig/body-c1/2.webp","./cut/rig/body-c1/3.webp","./cut/rig/body-c1/4.webp","./cut/rig/heads-1/1.webp","./cut/s/tiers/1.webp","./cut/face/h-common-0-normal.webp","./cut/face-hold/h-common-0-hold1.webp","./cut/face/c-common-0-normal.webp"];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME)
+      .then((cache) => cache.addAll(PRECACHE))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
+});
+
+const isImmutable = (pathname) => /\/[a-z0-9_-]+\.[0-9a-f]{8}\.[a-z0-9]+$/i.test(pathname);
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+
+  if (req.mode === 'navigate' || url.pathname.endsWith('/play.html') || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/')) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put('./index.html', clone)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match(req, { ignoreSearch: true })
+          .then((hit) => hit || caches.match('./index.html', { ignoreSearch: true }))
+          .then((hit) => hit || caches.match('./play.html', { ignoreSearch: true }))
+        )
+    );
+    return;
+  }
+
+  if (isImmutable(url.pathname)) {
+    event.respondWith(
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => {
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(req, clone)).catch(() => {});
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(req, { ignoreSearch: true }).then((cached) => {
+      if (cached) return cached;
+      return fetch(req).then((res) => {
+        if (res && res.ok && res.status === 200) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(req, clone)).catch(() => {});
+        }
+        return res;
+      });
+    })
+  );
+});
