@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 106" width="88" height="106">
   <!-- 사내 교육장 문: 줄무늬 어닝 + 나무 문 + 유리창 + 문고리 -->
   <!-- 문틀 -->
-  <rect x="12" y="22" width="64" height="82" rx="4" fill="#d89b52" stroke="#1d2733" stroke-width="3"/>
-  <rect x="17" y="27" width="54" height="75" fill="#f0c888" stroke="#1d2733" stroke-width="2.2"/>
+  <rect x="12" y="22" width="64" height="82" rx="4" fill="#d89b52" stroke="#342520" stroke-width="3"/>
+  <rect x="17" y="27" width="54" height="75" fill="#f0c888" stroke="#342520" stroke-width="2.2"/>
   <!-- 문 하단 그늘 -->
   <rect x="18" y="84" width="52" height="17" fill="#d89b52"/>
   <!-- 문 유리창 (안쪽 칠판 살짝 보임) -->
-  <rect x="24" y="34" width="40" height="30" rx="3" fill="#bfe5f3" stroke="#1d2733" stroke-width="2.4"/>
-  <rect x="30" y="42" width="28" height="16" rx="2" fill="#255448" stroke="#1d2733" stroke-width="1.8"/>
+  <rect x="24" y="34" width="40" height="30" rx="3" fill="#bfe5f3" stroke="#342520" stroke-width="2.4"/>
+  <rect x="30" y="42" width="28" height="16" rx="2" fill="#255448" stroke="#342520" stroke-width="1.8"/>
   <line x1="35" y1="48" x2="52" y2="48" stroke="#fff4d8" stroke-width="2" stroke-linecap="round"/>
   <line x1="35" y1="53" x2="46" y2="53" stroke="#ffd94d" stroke-width="2" stroke-linecap="round"/>
   <!-- 문고리 -->
-  <circle cx="62" cy="76" r="4.2" fill="#ffd94d" stroke="#1d2733" stroke-width="2.2"/>
+  <circle cx="62" cy="76" r="4.2" fill="#ffd94d" stroke="#342520" stroke-width="2.2"/>
   <!-- 민트-크림 줄무늬 어닝 -->
-  <path d="M4 22 L12 8 H76 L84 22 Z" fill="#2cc0a2" stroke="#1d2733" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M4 22 L12 8 H76 L84 22 Z" fill="#2cc0a2" stroke="#342520" stroke-width="2.8" stroke-linejoin="round"/>
   <path d="M22 8 L19 22 H33 L35 8 Z" fill="#fff4d8"/>
   <path d="M51 8 L53 22 H67 L64 8 Z" fill="#fff4d8"/>
   <!-- 어닝 앞 스캘럽 -->
-  <path d="M4 22 H84 V28 Q74 32 64 28 Q54 32 44 28 Q34 32 24 28 Q14 32 4 28 Z" fill="#138370" stroke="#1d2733" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M4 22 H84 V28 Q74 32 64 28 Q54 32 44 28 Q34 32 24 28 Q14 32 4 28 Z" fill="#138370" stroke="#342520" stroke-width="2.4" stroke-linejoin="round"/>
 </svg>

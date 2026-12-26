@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 108" width="156" height="108">
   <!-- 사무실 큰 창가: 맑은 하늘 + 납작 구름 + 먼 서울 빌딩 + 두꺼운 창틀 -->
-  <rect x="4" y="4" width="148" height="96" rx="6" fill="#2c4152" stroke="#1d2733" stroke-width="3"/>
+  <rect x="4" y="4" width="148" height="96" rx="6" fill="#62463c" stroke="#342520" stroke-width="3"/>
   <clipPath id="tm2w">
     <rect x="10" y="10" width="136" height="84" rx="3"/>
   </clipPath>
@@ -9,16 +9,16 @@
     <rect x="10" y="10" width="136" height="84" fill="#bfe5f3"/>
     <rect x="10" y="10" width="136" height="32" fill="#9cd7ee"/>
     <!-- 둥근 해 -->
-    <circle cx="122" cy="28" r="11" fill="#ffd94d" stroke="#1d2733" stroke-width="2"/>
+    <circle cx="122" cy="28" r="11" fill="#ffd94d" stroke="#342520" stroke-width="2"/>
     <!-- 납작 구름 둘 -->
-    <path d="M22 36 Q22 28 30 28 Q34 22 43 24 Q52 24 54 31 Q60 31 60 37 Z" fill="#ffffff" stroke="#1d2733" stroke-width="1.8" stroke-linejoin="round"/>
-    <path d="M74 44 Q74 38 81 38 Q85 33 92 35 Q99 35 100 44 Z" fill="#ffffff" stroke="#1d2733" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M22 36 Q22 28 30 28 Q34 22 43 24 Q52 24 54 31 Q60 31 60 37 Z" fill="#ffffff" stroke="#342520" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M74 44 Q74 38 81 38 Q85 33 92 35 Q99 35 100 44 Z" fill="#ffffff" stroke="#342520" stroke-width="1.8" stroke-linejoin="round"/>
     <!-- 먼 도시 빌딩 실루엣 -->
-    <rect x="14" y="56" width="22" height="40" fill="#7cb8d2" stroke="#1d2733" stroke-width="2"/>
-    <rect x="40" y="46" width="26" height="50" fill="#64a4c2" stroke="#1d2733" stroke-width="2"/>
-    <rect x="70" y="60" width="24" height="36" fill="#7cb8d2" stroke="#1d2733" stroke-width="2"/>
-    <rect x="98" y="50" width="28" height="46" fill="#64a4c2" stroke="#1d2733" stroke-width="2"/>
-    <rect x="128" y="64" width="20" height="32" fill="#7cb8d2" stroke="#1d2733" stroke-width="2"/>
+    <rect x="14" y="56" width="22" height="40" fill="#7cb8d2" stroke="#342520" stroke-width="2"/>
+    <rect x="40" y="46" width="26" height="50" fill="#64a4c2" stroke="#342520" stroke-width="2"/>
+    <rect x="70" y="60" width="24" height="36" fill="#7cb8d2" stroke="#342520" stroke-width="2"/>
+    <rect x="98" y="50" width="28" height="46" fill="#64a4c2" stroke="#342520" stroke-width="2"/>
+    <rect x="128" y="64" width="20" height="32" fill="#7cb8d2" stroke="#342520" stroke-width="2"/>
     <!-- 빌딩 창문 점 -->
     <rect x="46" y="54" width="5" height="6" fill="#fff4d8"/>
     <rect x="55" y="54" width="5" height="6" fill="#fff4d8"/>
@@ -32,9 +32,9 @@
     <polygon points="94,10 104,10 66,94 56,94" fill="#ffffff" opacity="0.32"/>
   </g>
   <!-- 창살 -->
-  <line x1="78" y1="8" x2="78" y2="96" stroke="#1d2733" stroke-width="3.5"/>
-  <line x1="8" y1="68" x2="148" y2="68" stroke="#1d2733" stroke-width="3"/>
+  <line x1="78" y1="8" x2="78" y2="96" stroke="#342520" stroke-width="3.5"/>
+  <line x1="8" y1="68" x2="148" y2="68" stroke="#342520" stroke-width="3"/>
   <!-- 나무 창턱 -->
-  <rect x="1" y="96" width="154" height="10" rx="4" fill="#e6b672" stroke="#1d2733" stroke-width="2.6"/>
+  <rect x="1" y="96" width="154" height="10" rx="4" fill="#e6b672" stroke="#342520" stroke-width="2.6"/>
   <rect x="3" y="101" width="150" height="3.5" fill="#c68e46"/>
 </svg>

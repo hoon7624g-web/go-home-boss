@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 130" fill="none">
   <!-- Suit sleeve extending from bottom-left -->
-  <path d="M-8 128 L66 78 L92 108 L26 138 Z" fill="#2c4152" stroke="#1d2733" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M-8 128 L66 78 L92 108 L26 138 Z" fill="#62463c" stroke="#342520" stroke-width="4" stroke-linejoin="round"/>
   <!-- Crisp white shirt cuff -->
-  <path d="M58 76 L72 67 L98 97 L84 108 Z" fill="#ffffff" stroke="#1d2733" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M58 76 L72 67 L98 97 L84 108 Z" fill="#ffffff" stroke="#342520" stroke-width="3.6" stroke-linejoin="round"/>
   <!-- Gold cufflink -->
-  <circle cx="84" cy="96" r="4.5" fill="#ffd94d" stroke="#1d2733" stroke-width="2.4"/>
+  <circle cx="84" cy="96" r="4.5" fill="#ffd94d" stroke="#342520" stroke-width="2.4"/>
   <!-- Warm hand holding out business card -->
-  <path d="M76 70 Q94 56 112 62 L134 74 Q142 82 134 90 L114 92 L95 96 L84 88 Z" fill="#ffdfbe" stroke="#1d2733" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M76 70 Q94 56 112 62 L134 74 Q142 82 134 90 L114 92 L95 96 L84 88 Z" fill="#ffdfbe" stroke="#342520" stroke-width="3.6" stroke-linejoin="round"/>
   <!-- Crisp business card tilted proudly -->
   <g transform="translate(106 16) rotate(-10)">
-    <rect x="0" y="0" width="90" height="54" rx="7" fill="#fffdf6" stroke="#1d2733" stroke-width="4"/>
-    <rect x="0" y="0" width="90" height="12" rx="4" fill="#ff9d2b" stroke="#1d2733" stroke-width="3"/>
-    <rect x="10" y="21" width="44" height="7" rx="3" fill="#1d2733"/>
-    <rect x="10" y="33" width="32" height="5" rx="2.5" fill="#566c7a"/>
-    <rect x="10" y="42" width="24" height="4" rx="2" fill="#88a1b0"/>
-    <circle cx="72" cy="34" r="10" fill="#2cc0a2" stroke="#1d2733" stroke-width="2.8"/>
+    <rect x="0" y="0" width="90" height="54" rx="7" fill="#fffdf6" stroke="#342520" stroke-width="4"/>
+    <rect x="0" y="0" width="90" height="12" rx="4" fill="#ff9d2b" stroke="#342520" stroke-width="3"/>
+    <rect x="10" y="21" width="44" height="7" rx="3" fill="#342520"/>
+    <rect x="10" y="33" width="32" height="5" rx="2.5" fill="#796557"/>
+    <rect x="10" y="42" width="24" height="4" rx="2" fill="#ac998c"/>
+    <circle cx="72" cy="34" r="10" fill="#2cc0a2" stroke="#342520" stroke-width="2.8"/>
     <path d="M68 34 L71 37 L77 30" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <!-- Thumb gripping card edge -->
-  <path d="M102 68 Q116 58 128 63 Q133 68 126 74 L108 77 Z" fill="#ffd2a6" stroke="#1d2733" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M102 68 Q116 58 128 63 Q133 68 126 74 L108 77 Z" fill="#ffd2a6" stroke="#342520" stroke-width="3.4" stroke-linejoin="round"/>
   <!-- Comic shine ticks -->
   <path d="M196 10 L204 4 M200 22 L209 20 M184 4 L186 -2" stroke="#ffd94d" stroke-width="3.6" stroke-linecap="round"/>
 </svg>

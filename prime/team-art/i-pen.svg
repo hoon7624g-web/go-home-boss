@@ -2,16 +2,16 @@
   <!-- 형광펜: 굵은 손그림 검정 선 + 2톤 납작 면 -->
   <g transform="rotate(-38 20 20)">
     <!-- 몸통 -->
-    <rect x="6" y="13" width="20" height="14" rx="4" fill="#ffd94d" stroke="#1d2733" stroke-width="2.6"/>
+    <rect x="6" y="13" width="20" height="14" rx="4" fill="#ffd94d" stroke="#342520" stroke-width="2.6"/>
     <path d="M7.3 21 H24.7 V25.7 H7.3 Z" fill="#ff9d2b"/>
     <!-- 클립 줄 -->
-    <rect x="11" y="15.5" width="9" height="4" rx="1.5" fill="#fff4d8" stroke="#1d2733" stroke-width="1.8"/>
+    <rect x="11" y="15.5" width="9" height="4" rx="1.5" fill="#fff4d8" stroke="#342520" stroke-width="1.8"/>
     <!-- 뚜껑 목 -->
-    <rect x="26" y="14.5" width="5" height="11" rx="1.5" fill="#2cc0a2" stroke="#1d2733" stroke-width="2.4"/>
+    <rect x="26" y="14.5" width="5" height="11" rx="1.5" fill="#2cc0a2" stroke="#342520" stroke-width="2.4"/>
     <rect x="26.5" y="21" width="4" height="3.8" fill="#138370"/>
     <!-- 빗면 닙 -->
-    <path d="M31 16 L37 18.5 L37 22.5 L31 24 Z" fill="#74e0c8" stroke="#1d2733" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M31 16 L37 18.5 L37 22.5 L31 24 Z" fill="#74e0c8" stroke="#342520" stroke-width="2.4" stroke-linejoin="round"/>
     <!-- 밑줄 한 획 -->
-    <rect x="1" y="15" width="5" height="10" rx="2" fill="#2c4152" stroke="#1d2733" stroke-width="2.2"/>
+    <rect x="1" y="15" width="5" height="10" rx="2" fill="#62463c" stroke="#342520" stroke-width="2.2"/>
   </g>
 </svg>

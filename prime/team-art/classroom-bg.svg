@@ -4,37 +4,37 @@
   <!-- Subtle vertical wallpaper strips -->
   <path d="M36 0v296 M96 0v296 M156 0v296 M216 0v296 M276 0v296 M336 0v296" stroke="#edd299" stroke-width="4"/>
   <!-- Ceiling beam & hanging classroom lamps -->
-  <rect x="0" y="0" width="390" height="14" fill="#d9a15a" stroke="#1d2733" stroke-width="3"/>
-  <path d="M98 14v18 M292 14v18" stroke="#1d2733" stroke-width="3"/>
-  <path d="M78 32h40l-6 12H84z M272 32h40l-6 12h-28z" fill="#fff4d2" stroke="#1d2733" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="0" y="0" width="390" height="14" fill="#d9a15a" stroke="#342520" stroke-width="3"/>
+  <path d="M98 14v18 M292 14v18" stroke="#342520" stroke-width="3"/>
+  <path d="M78 32h40l-6 12H84z M272 32h40l-6 12h-28z" fill="#fff4d2" stroke="#342520" stroke-width="3" stroke-linejoin="round"/>
   <!-- Warm sunlit window on left -->
   <g>
-    <rect x="12" y="54" width="66" height="148" rx="6" fill="#bfe5f3" stroke="#1d2733" stroke-width="3.5"/>
+    <rect x="12" y="54" width="66" height="148" rx="6" fill="#bfe5f3" stroke="#342520" stroke-width="3.5"/>
     <path d="M14 94L76 62v26L14 120z" fill="#eaf8ff" opacity="0.72"/>
     <path d="M14 142L76 110v20L14 162z" fill="#eaf8ff" opacity="0.58"/>
-    <path d="M45 54v148 M12 128h66" stroke="#1d2733" stroke-width="3"/>
-    <rect x="8" y="198" width="74" height="10" rx="3" fill="#c9863d" stroke="#1d2733" stroke-width="3"/>
+    <path d="M45 54v148 M12 128h66" stroke="#342520" stroke-width="3"/>
+    <rect x="8" y="198" width="74" height="10" rx="3" fill="#c9863d" stroke="#342520" stroke-width="3"/>
   </g>
   <!-- Wide green classroom chalkboard with wooden frame -->
   <g>
-    <rect x="88" y="48" width="290" height="154" rx="10" fill="#c9863d" stroke="#1d2733" stroke-width="3.5"/>
-    <rect x="98" y="58" width="270" height="134" rx="5" fill="#18473b" stroke="#1d2733" stroke-width="3"/>
+    <rect x="88" y="48" width="290" height="154" rx="10" fill="#c9863d" stroke="#342520" stroke-width="3.5"/>
+    <rect x="98" y="58" width="270" height="134" rx="5" fill="#18473b" stroke="#342520" stroke-width="3"/>
     <!-- Subtle chalk dust streaks on board -->
     <path d="M114 178h110 M248 178h94" stroke="#286353" stroke-width="3" stroke-linecap="round"/>
     <!-- Pulled-down white projector header bar -->
-    <rect x="134" y="42" width="198" height="11" rx="4" fill="#e9f1f5" stroke="#1d2733" stroke-width="3"/>
+    <rect x="134" y="42" width="198" height="11" rx="4" fill="#faf5ea" stroke="#342520" stroke-width="3"/>
     <circle cx="233" cy="48" r="2.5" fill="#ff9d2b"/>
     <!-- Wooden chalk rail + chalk sticks + board eraser -->
-    <rect x="84" y="196" width="298" height="13" rx="4" fill="#b46f2b" stroke="#1d2733" stroke-width="3"/>
-    <rect x="116" y="189" width="24" height="7" rx="2" fill="#ffffff" stroke="#1d2733" stroke-width="2"/>
-    <rect x="145" y="190" width="18" height="6" rx="2" fill="#ffd94d" stroke="#1d2733" stroke-width="2"/>
-    <rect x="314" y="185" width="38" height="11" rx="3" fill="#f2574c" stroke="#1d2733" stroke-width="2.4"/>
-    <rect x="314" y="191" width="38" height="5" fill="#3a4c5c" stroke="#1d2733" stroke-width="2"/>
+    <rect x="84" y="196" width="298" height="13" rx="4" fill="#b46f2b" stroke="#342520" stroke-width="3"/>
+    <rect x="116" y="189" width="24" height="7" rx="2" fill="#ffffff" stroke="#342520" stroke-width="2"/>
+    <rect x="145" y="190" width="18" height="6" rx="2" fill="#ffd94d" stroke="#342520" stroke-width="2"/>
+    <rect x="314" y="185" width="38" height="11" rx="3" fill="#f2574c" stroke="#342520" stroke-width="2.4"/>
+    <rect x="314" y="191" width="38" height="5" fill="#745347" stroke="#342520" stroke-width="2"/>
   </g>
   <!-- Classroom wooden wainscoting dado rail -->
-  <rect x="0" y="232" width="390" height="66" fill="#d99f57" stroke="#1d2733" stroke-width="3"/>
+  <rect x="0" y="232" width="390" height="66" fill="#d99f57" stroke="#342520" stroke-width="3"/>
   <path d="M48 232v66 M96 232v66 M144 232v66 M192 232v66 M240 232v66 M288 232v66 M336 232v66" stroke="#ba7e38" stroke-width="3"/>
-  <rect x="0" y="226" width="390" height="9" fill="#f0c37a" stroke="#1d2733" stroke-width="3"/>
+  <rect x="0" y="226" width="390" height="9" fill="#f0c37a" stroke="#342520" stroke-width="3"/>
   <!-- Classroom warm wooden plank floor -->
   <rect x="0" y="296" width="390" height="224" fill="#e9bd6e"/>
   <!-- Sunbeam trapezoid on floor from left window -->
@@ -44,7 +44,7 @@
   <path d="M84 296v42 M214 296v42 M334 296v42 M46 338v46 M174 338v46 M298 338v46 M112 384v46 M252 384v46 M62 430v46 M196 430v46 M326 430v46" stroke="#cf9a4b" stroke-width="2"/>
   <!-- Back-row classroom desk hint on right edge -->
   <g opacity="0.9">
-    <rect x="296" y="264" width="76" height="16" rx="4" fill="#c77e39" stroke="#1d2733" stroke-width="3"/>
-    <path d="M306 280v28 M362 280v28" stroke="#1d2733" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="296" y="264" width="76" height="16" rx="4" fill="#c77e39" stroke="#342520" stroke-width="3"/>
+    <path d="M306 280v28 M362 280v28" stroke="#342520" stroke-width="3.5" stroke-linecap="round"/>
   </g>
 </svg>
