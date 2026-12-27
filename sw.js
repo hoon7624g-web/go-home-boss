@@ -1,7 +1,7 @@
-// 직장판 키우기 PWA 서비스 워커 (p-light) — 빌드 버전: 1a76b12d
-const BUILD_ID = "1a76b12d";
+// 직장판 키우기 PWA 서비스 워커 (p-light) — 빌드 버전: 085afa48
+const BUILD_ID = "085afa48";
 const CACHE_NAME = 'capy-light-' + BUILD_ID;
-const PRECACHE = ["./","./index.html","./play.html","./manifest.webmanifest","./assets/core.62f83fa4.css","./assets/core.c39a5e73.js","./assets/rest.14d62e08.css","./assets/rest.8c1af3e7.js","./fonts/pretendard-bold-a.1236f9cc.woff2","./fonts/pretendard-bold-b.007cfe7e.woff2","./fonts/nanumsquareroundeb-a.2e426019.woff2","./fonts/nanumsquareroundeb-b.712f0ee1.woff2","./gen/cozy/title.webp","./gen/cozy/monday.webp","./art-intro/1-bg-c.webp","./art-intro/1-cat.webp","./art-intro/1-hand.webp","./cut/mob3/mob3-05/5.webp","./cut/mob3/mob3-05/6.webp","./cut/mini/turtle-idle.webp","./prime/bg/it-1-far.webp","./prime/bg/it-1-mid.webp","./prime/bg/it-1-floor.webp","./cut/rig/body-c1/1.webp","./cut/rig/body-c1/2.webp","./cut/rig/body-c1/3.webp","./cut/rig/body-c1/4.webp","./cut/rig/heads-1/1.webp","./cut/s/tiers/1.webp","./cut/face/h-common-0-normal.webp","./cut/face-hold/h-common-0-hold1.webp","./cut/face/c-common-0-normal.webp"];
+const PRECACHE = ["./","./index.html","./play.html","./manifest.webmanifest","./assets/core.62f83fa4.css","./assets/core.184cb22c.js","./assets/rest.14d62e08.css","./assets/rest.8c1af3e7.js","./fonts/pretendard-bold-a.1236f9cc.woff2","./fonts/pretendard-bold-b.007cfe7e.woff2","./fonts/nanumsquareroundeb-a.2e426019.woff2","./fonts/nanumsquareroundeb-b.712f0ee1.woff2","./gen/cozy/title.webp","./gen/cozy/monday.webp","./art-intro/1-bg-c.webp","./art-intro/1-cat.webp","./art-intro/1-hand.webp","./cut/mob3/mob3-05/5.webp","./cut/mob3/mob3-05/6.webp","./cut/mini/turtle-idle.webp","./prime/bg/it-1-far.webp","./prime/bg/it-1-mid.webp","./prime/bg/it-1-floor.webp","./cut/rig/body-c1/1.webp","./cut/rig/body-c1/2.webp","./cut/rig/body-c1/3.webp","./cut/rig/body-c1/4.webp","./cut/rig/heads-1/1.webp","./cut/s/tiers/1.webp","./cut/face/h-common-0-normal.webp","./cut/face-hold/h-common-0-hold1.webp","./cut/face/c-common-0-normal.webp"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
