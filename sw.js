@@ -1,11 +1,11 @@
-// 직장판 키우기 PWA 서비스 워커 (p-light) — 빌드 버전: 2c628d49
-const BUILD_ID = "2c628d49";
+// 직장판 키우기 PWA 서비스 워커 (p-light) — 빌드 버전: a9b35a60
+const BUILD_ID = "a9b35a60";
 // 이 GitHub Pages 경로에서 만든 캐시만 관리한다. 같은 도메인 아래 다른 게임은 별도다.
 const SCOPE = new URL(self.registration.scope);
 const CACHE_PREFIX = 'capy-light:' + SCOPE.pathname + ':';
 const CACHE_NAME = CACHE_PREFIX + BUILD_ID;
 const matchHere = (req, opts) => caches.match(req, { ...opts, cacheName: CACHE_NAME });
-const PRECACHE = ["./","./index.html","./play.html","./manifest.webmanifest","./assets/core.94a6a57b.css","./assets/core.2dfa2a44.js","./assets/rest.2c484b07.css","./assets/rest.e1fdd621.js","./fonts/pretendard-bold-a.961be84f.woff2","./fonts/pretendard-bold-b.df8cecd2.woff2","./fonts/nanumsquareroundeb-a.0c5b5f62.woff2","./fonts/nanumsquareroundeb-b.fc6e2653.woff2","./gen/cozy/title.webp","./gen/cozy/monday.webp","./art-intro/1-bg-c.webp","./art-intro/1-cat.webp","./art-intro/1-hand.webp","./cut/mob3/mob3-05/5.webp","./cut/mob3/mob3-05/6.webp","./cut/mini/turtle-idle.webp","./prime/bg/it-1-far.webp","./prime/bg/it-1-mid.webp","./prime/bg/it-1-floor.webp","./cut/rig/body-c1/1.webp","./cut/rig/body-c1/2.webp","./cut/rig/body-c1/3.webp","./cut/rig/body-c1/4.webp","./cut/rig/heads-1/1.webp","./cut/s/tiers/1.webp","./cut/face/h-common-0-normal.webp","./cut/face-hold/h-common-0-hold1.webp","./cut/face/c-common-0-normal.webp"];
+const PRECACHE = ["./","./index.html","./play.html","./manifest.webmanifest","./assets/core.3e7c4b16.css","./assets/core.a5dc875c.js","./assets/rest.5eaa368a.css","./assets/rest.a813e1eb.js","./fonts/pretendard-bold-a.8492a9f6.woff2","./fonts/pretendard-bold-b.39a5452b.woff2","./fonts/nanumsquareroundeb-a.6e27c030.woff2","./fonts/nanumsquareroundeb-b.3f469eaa.woff2","./gen/cozy/title.webp","./gen/cozy/monday.webp","./art-intro/1-bg-c.webp","./art-intro/1-cat.webp","./art-intro/1-hand.webp","./cut/mob3/mob3-05/5.webp","./cut/mob3/mob3-05/6.webp","./cut/mini/turtle-idle.webp","./prime/bg/it-1-far.webp","./prime/bg/it-1-mid.webp","./prime/bg/it-1-floor.webp","./cut/rig/body-c1/1.webp","./cut/rig/body-c1/2.webp","./cut/rig/body-c1/3.webp","./cut/rig/body-c1/4.webp","./cut/rig/heads-1/1.webp","./cut/s/tiers/1.webp","./cut/face/h-common-0-normal.webp","./cut/face-hold/h-common-0-hold1.webp","./cut/face/c-common-0-normal.webp"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
