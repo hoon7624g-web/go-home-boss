@@ -10,7 +10,9 @@ const PRECACHE = ["./","./index.html","./play.html","./manifest.webmanifest","./
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE))
+      .then((cache) => cache.addAll(PRECACHE.map((p) =>
+        isImmutable(p) ? p : new Request(new URL(p, SCOPE), { cache: 'reload' })
+      )))
       .then(() => self.skipWaiting())
   );
 });
