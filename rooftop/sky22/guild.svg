@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <!-- Soft outer sticker shadow & golden rim aura (kept tight inside viewBox) -->
+    <filter id="g-sticker-shadow" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#11162E" flood-opacity="0.34"/>
+    </filter>
+    <filter id="g-gold-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Rich Luminous Gold Gradients (matching assets/icons.png gold coin & ticket) -->
+    <linearGradient id="g-gold-main" x1="35%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8B8"/>
+      <stop offset="22%" stop-color="#FFE14D"/>
+      <stop offset="58%" stop-color="#F7A70E"/>
+      <stop offset="88%" stop-color="#D46E06"/>
+      <stop offset="100%" stop-color="#A64604"/>
+    </linearGradient>
+    <linearGradient id="g-gold-wing-l" x1="15%" y1="5%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="28%" stop-color="#FFE14A"/>
+      <stop offset="65%" stop-color="#F59F0A"/>
+      <stop offset="100%" stop-color="#B85305"/>
+    </linearGradient>
+    <linearGradient id="g-gold-wing-r" x1="85%" y1="5%" x2="10%" y2="95%">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="28%" stop-color="#FFE14A"/>
+      <stop offset="65%" stop-color="#F59F0A"/>
+      <stop offset="100%" stop-color="#B85305"/>
+    </linearGradient>
+    <linearGradient id="g-gold-wing-sub" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFD43B"/>
+      <stop offset="50%" stop-color="#E88608"/>
+      <stop offset="100%" stop-color="#9A3F04"/>
+    </linearGradient>
+    <linearGradient id="g-gold-bevel" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBE0"/>
+      <stop offset="18%" stop-color="#FFE55C"/>
+      <stop offset="48%" stop-color="#F7AA14"/>
+      <stop offset="78%" stop-color="#CC6807"/>
+      <stop offset="100%" stop-color="#FFCF4A"/>
+    </linearGradient>
+    <linearGradient id="g-gold-inner-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A84C04"/>
+      <stop offset="45%" stop-color="#F5A00E"/>
+      <stop offset="100%" stop-color="#FFF5A8"/>
+    </linearGradient>
+
+    <!-- Royal & Sky Blue Enamel Shield Field -->
+    <linearGradient id="g-blue-left" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#87E4FF"/>
+      <stop offset="28%" stop-color="#33B7F7"/>
+      <stop offset="68%" stop-color="#1E6EE3"/>
+      <stop offset="100%" stop-color="#173D96"/>
+    </linearGradient>
+    <linearGradient id="g-blue-right" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#48BFFA"/>
+      <stop offset="35%" stop-color="#1E7CE8"/>
+      <stop offset="75%" stop-color="#1643A8"/>
+      <stop offset="100%" stop-color="#0F2666"/>
+    </linearGradient>
+    <linearGradient id="g-shield-gloss" x1="10%" y1="0%" x2="70%" y2="80%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#B8F0FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Teal Heraldic Pennant / Ribbon -->
+    <linearGradient id="g-teal-ribbon" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#6AF0E2"/>
+      <stop offset="28%" stop-color="#22BFA9"/>
+      <stop offset="72%" stop-color="#0F7B77"/>
+      <stop offset="100%" stop-color="#09484E"/>
+    </linearGradient>
+    <linearGradient id="g-teal-sash" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5CEAD9"/>
+      <stop offset="30%" stop-color="#1EB8A3"/>
+      <stop offset="78%" stop-color="#0D7270"/>
+      <stop offset="100%" stop-color="#08444A"/>
+    </linearGradient>
+    <linearGradient id="g-teal-fold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C5D5E"/>
+      <stop offset="100%" stop-color="#062F36"/>
+    </linearGradient>
+
+    <!-- Crisp Shirt Collar & Executive Crimson Necktie -->
+    <linearGradient id="g-collar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#EEF7FF"/>
+      <stop offset="100%" stop-color="#C5DCF2"/>
+    </linearGradient>
+    <linearGradient id="g-tie-red" x1="25%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FF8291"/>
+      <stop offset="24%" stop-color="#F53848"/>
+      <stop offset="68%" stop-color="#C91628"/>
+      <stop offset="100%" stop-color="#840B1A"/>
+    </linearGradient>
+    <linearGradient id="g-tie-knot" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFA0AC"/>
+      <stop offset="35%" stop-color="#F23B4B"/>
+      <stop offset="100%" stop-color="#9A0F20"/>
+    </linearGradient>
+
+    <!-- Golden Star Facets -->
+    <linearGradient id="g-star-lit" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF0"/>
+      <stop offset="45%" stop-color="#FFE459"/>
+      <stop offset="100%" stop-color="#F7A712"/>
+    </linearGradient>
+    <linearGradient id="g-star-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2980B"/>
+      <stop offset="100%" stop-color="#B04B04"/>
+    </linearGradient>
+
+    <!-- Golden Rim Light Stroke Gradient -->
+    <linearGradient id="g-rim-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBE0"/>
+      <stop offset="45%" stop-color="#FFE052"/>
+      <stop offset="100%" stop-color="#FFB824" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Clip for Shield Interior -->
+    <clipPath id="g-shield-clip">
+      <path d="M128 73 C152 73 171 79 180 86 L180 135 C180 176 155 203 128 216 C101 203 76 176 76 135 L76 86 C85 79 104 73 128 73 Z"/>
+    </clipPath>
+    <!-- Clip for Tie Blade Stripes -->
+    <clipPath id="g-tie-clip">
+      <path d="M119 125 L137 125 L146 168 L128 189 L110 168 Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#g-sticker-shadow)">
+    <!-- ========== LAYER 1: SWALLOWTAIL HERALDIC PENNANT TAILS (휘장 꼬리) ========== -->
+    <g stroke="#1C1A33" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Left pennant tail -->
+      <path d="M74 166 L42 224 L62 214 L76 232 L98 186 Z" fill="url(#g-teal-ribbon)"/>
+      <!-- Right pennant tail -->
+      <path d="M182 166 L214 224 L194 214 L180 232 L158 186 Z" fill="url(#g-teal-ribbon)"/>
+    </g>
+    <!-- Golden inner trim stripes on pennant tails -->
+    <path d="M75 174 L51 215 L63 209 L75 223 L92 187" stroke="#FFE152" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <path d="M181 174 L205 215 L193 209 L181 223 L164 187" stroke="#FFE152" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+
+    <!-- ========== LAYER 2: TWIN GOLDEN WINGS (좌우 황금 날개) ========== -->
+    <!-- Left Wing (Back secondary feathers + Front primary feathers) -->
+    <g stroke="#261710" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Left lower secondary feathers -->
+      <path d="M76 130 C54 134 38 148 33 160 C46 164 64 159 80 148 Z" fill="url(#g-gold-wing-sub)"/>
+      <path d="M74 114 C46 115 24 128 18 143 C34 148 56 144 76 132 Z" fill="url(#g-gold-wing-sub)"/>
+      <!-- Left main layered wing body (3 plump sculpted feathers) -->
+      <path d="M80 76 C56 54 24 44 12 52 C14 70 28 84 44 90 C28 91 15 99 13 111 C25 121 44 120 62 114 C49 121 38 130 37 140 C52 145 70 137 82 124 Z" fill="url(#g-gold-wing-l)"/>
+    </g>
+    <!-- Left wing feather separation & golden specular highlights -->
+    <path d="M44 90 C56 91 68 92 78 96" stroke="#8C3E04" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M62 114 C70 112 76 111 81 112" stroke="#8C3E04" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M20 56 C35 53 56 61 74 78" stroke="#FFFBE0" stroke-width="4" stroke-linecap="round" opacity="0.92"/>
+    <path d="M22 104 C33 98 48 97 65 100" stroke="#FFF5A8" stroke-width="3.2" stroke-linecap="round" opacity="0.82"/>
+    <path d="M44 134 C53 128 63 124 74 121" stroke="#FFF5A8" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Right Wing (Symmetrical mirror of Left Wing) -->
+    <g stroke="#261710" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Right lower secondary feathers -->
+      <path d="M180 130 C202 134 218 148 223 160 C210 164 192 159 176 148 Z" fill="url(#g-gold-wing-sub)"/>
+      <path d="M182 114 C210 115 232 128 238 143 C222 148 200 144 180 132 Z" fill="url(#g-gold-wing-sub)"/>
+      <!-- Right main layered wing body -->
+      <path d="M176 76 C200 54 232 44 244 52 C242 70 228 84 212 90 C228 91 241 99 243 111 C231 121 212 120 194 114 C207 121 218 130 219 140 C204 145 186 137 174 124 Z" fill="url(#g-gold-wing-r)"/>
+    </g>
+    <!-- Right wing feather separation & golden specular highlights -->
+    <path d="M212 90 C200 91 188 92 178 96" stroke="#8C3E04" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M194 114 C186 112 180 111 175 112" stroke="#8C3E04" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M236 56 C221 53 200 61 182 78" stroke="#FFFBE0" stroke-width="4" stroke-linecap="round" opacity="0.92"/>
+    <path d="M234 104 C223 98 208 97 191 100" stroke="#FFF5A8" stroke-width="3.2" stroke-linecap="round" opacity="0.82"/>
+    <path d="M212 134 C203 128 193 124 182 121" stroke="#FFF5A8" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- ========== LAYER 3: 3D GOLD-BEVELED ROYAL BLUE SHIELD (파랑 방패) ========== -->
+    <!-- Outer thick golden shield frame -->
+    <path d="M128 56 C158 56 184 65 196 75 L196 136 C196 187 164 218 128 234 C92 218 60 187 60 136 L60 75 C72 65 98 56 128 56 Z"
+          fill="url(#g-gold-bevel)" stroke="#1E182E" stroke-width="7.5" stroke-linejoin="round"/>
+    <!-- Top-left golden specular rim highlight on shield frame -->
+    <path d="M67 80 C79 70 102 63 128 63 C152 63 174 69 187 78"
+          stroke="#FFFCE6" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+    <!-- Warm golden bounce rim on lower shield curve -->
+    <path d="M74 166 C85 194 105 213 128 225 C151 213 171 194 182 166"
+          stroke="#FFE873" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Inner recessed gold bevel border -->
+    <path d="M128 69 C154 69 175 76 184 84 L184 135 C184 179 157 207 128 220 C99 207 72 179 72 135 L72 84 C81 76 102 69 128 69 Z"
+          fill="url(#g-gold-inner-rim)" stroke="#753606" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Inner Blue Faceted Enamel Field -->
+    <g clip-path="url(#g-shield-clip)">
+      <!-- Left brighter sky-royal facet -->
+      <rect x="72" y="68" width="56" height="154" fill="url(#g-blue-left)"/>
+      <!-- Right deeper royal-sapphire facet -->
+      <rect x="128" y="68" width="56" height="154" fill="url(#g-blue-right)"/>
+      <!-- Subtle teal-sky lower inner glow -->
+      <ellipse cx="128" cy="196" rx="46" ry="26" fill="#3BE2DA" opacity="0.22"/>
+      <!-- Crisp center vertical bevel line -->
+      <line x1="128" y1="73" x2="128" y2="216" stroke="#7ADFFF" stroke-width="1.5" opacity="0.32"/>
+      <!-- Diagonal glass enamel sheen -->
+      <path d="M70 72 L154 72 L96 176 L70 154 Z" fill="url(#g-shield-gloss)"/>
+      <!-- Subtle heraldic chevron glow behind tie -->
+      <path d="M76 144 L128 178 L180 144 L180 160 L128 194 L76 160 Z" fill="#59D9FF" opacity="0.16"/>
+    </g>
+    <!-- Crisp inner ink rim around enamel field -->
+    <path d="M128 73 C152 73 171 79 180 86 L180 135 C180 176 155 203 128 216 C101 203 76 176 76 135 L76 86 C85 79 104 73 128 73 Z"
+          stroke="#132257" stroke-width="3.5" stroke-linejoin="round"/>
+
+    <!-- 4 Corner Golden Rivets on Shield Frame -->
+    <g fill="#FFF5B5" stroke="#7A3805" stroke-width="2">
+      <circle cx="68" cy="88" r="3.4"/>
+      <circle cx="188" cy="88" r="3.4"/>
+      <circle cx="69" cy="144" r="3.2"/>
+      <circle cx="187" cy="144" r="3.2"/>
+    </g>
+
+    <!-- ========== LAYER 4: KOREAN OFFICE COLLAR + NECKTIE CREST (넥타이 문장) ========== -->
+    <!-- Soft drop shadow cast by collar & tie onto blue enamel -->
+    <g opacity="0.36" fill="#0B1642">
+      <path d="M97 96 L128 119 L159 96 L149 128 L128 122 L107 128 Z" transform="translate(0,5)"/>
+      <path d="M119 127 L137 127 L147 170 L128 193 L109 170 Z" transform="translate(0,5)"/>
+    </g>
+
+    <!-- Necktie Blade (behind collar flaps) -->
+    <path d="M119 125 L137 125 L146 168 L128 189 L110 168 Z"
+          fill="url(#g-tie-red)" stroke="#231320" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Diagonal Golden Regimental Stripes on Necktie -->
+    <g clip-path="url(#g-tie-clip)">
+      <path d="M104 148 L150 128 L154 137 L108 157 Z" fill="url(#g-gold-main)"/>
+      <path d="M106 168 L152 148 L156 156 L110 176 Z" fill="url(#g-gold-main)"/>
+      <!-- Vertical glossy highlight along left side of tie -->
+      <path d="M119 128 L125 128 L121 174 L115 167 Z" fill="#FFFFFF" opacity="0.28"/>
+    </g>
+    <!-- Re-stroke tie outline cleanly over clipped stripes -->
+    <path d="M119 125 L137 125 L146 168 L128 189 L110 168 Z"
+          stroke="#231320" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Golden Tie Clip Bar (넥타이 핀) -->
+    <rect x="115" y="151" width="24" height="6.5" rx="3.2" fill="url(#g-gold-bevel)" stroke="#261710" stroke-width="2.6"/>
+    <line x1="119" y1="153.2" x2="134" y2="153.2" stroke="#FFFCE6" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Crisp White Dress Shirt Collar V (와이셔츠 칼라) -->
+    <g stroke="#1B2242" stroke-width="4.6" stroke-linejoin="round">
+      <!-- Left collar wing -->
+      <path d="M97 93 C107 90 119 94 128 108 L112 127 C104 119 98 107 97 93 Z" fill="url(#g-collar)"/>
+      <!-- Right collar wing -->
+      <path d="M159 93 C149 90 137 94 128 108 L144 127 C152 119 158 107 159 93 Z" fill="url(#g-collar)"/>
+    </g>
+    <!-- Collar crisp white highlight lines -->
+    <path d="M102 97 C109 96 116 99 122 107" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M154 97 C147 96 140 99 134 107" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- Plump Windsor Tie Knot -->
+    <path d="M116 108 C122 105 134 105 140 108 L137 125 C132 128 124 128 119 125 Z"
+          fill="url(#g-tie-knot)" stroke="#231320" stroke-width="4.6" stroke-linejoin="round"/>
+    <path d="M121 111 C125 109.5 131 109.5 135 111" stroke="#FFC2CA" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- ========== LAYER 5: FRONT HERALDIC SCROLL SASH (하단 휘장 리본) ========== -->
+    <!-- Recessed ribbon folds flanking lower shield -->
+    <path d="M55 186 L72 178 L78 198 L58 206 Z" fill="url(#g-teal-fold)" stroke="#181930" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M201 186 L184 178 L178 198 L198 206 Z" fill="url(#g-teal-fold)" stroke="#181930" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Curved front teal-gold sash (no text, pure ornamental crest ribbon) -->
+    <path d="M56 184 C84 202 106 208 128 208 C150 208 172 202 200 184 L194 208 C168 224 148 230 128 230 C108 230 88 224 62 208 Z"
+          fill="url(#g-teal-sash)" stroke="#181930" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Golden top & bottom trim on sash -->
+    <path d="M63 190 C88 206 108 212 128 212 C148 212 168 206 193 190"
+          stroke="#FFE45C" stroke-width="3" stroke-linecap="round"/>
+    <path d="M67 205 C91 219 109 224 128 224 C147 224 165 219 189 205"
+          stroke="#F7A70E" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Center embossed golden crest diamond + twin studs on sash -->
+    <path d="M128 211 L136 218 L128 225 L120 218 Z" fill="#FFF4A3" stroke="#7D3B05" stroke-width="2"/>
+    <circle cx="105" cy="215" r="3.2" fill="#FFE054" stroke="#7D3B05" stroke-width="1.8"/>
+    <circle cx="151" cy="215" r="3.2" fill="#FFE054" stroke="#7D3B05" stroke-width="1.8"/>
+
+    <!-- ========== LAYER 6: TOP 3D FACETED GOLDEN STAR CREST (상단 황금 별) ========== -->
+    <!-- Small teal jewel collar holding the star atop the shield -->
+    <path d="M104 64 C112 56 144 56 152 64 C144 73 112 73 104 64 Z"
+          fill="url(#g-teal-sash)" stroke="#1B1A33" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- 3D Faceted 5-point Star -->
+    <g filter="url(#g-gold-glow)">
+      <!-- Main star outer silhouette -->
+      <path d="M128 13 L137.8 31.8 L158.6 35.1 L143.6 50.0 L147.0 70.8 L128 61.1 L109.0 70.8 L112.4 50.0 L97.4 35.1 L118.2 31.8 Z"
+            fill="url(#g-gold-main)" stroke="#261710" stroke-width="6.5" stroke-linejoin="round"/>
+    </g>
+    <!-- Crisp 3D bevel facets inside star -->
+    <path d="M128 16 L128 44 L118.8 33 Z" fill="#FFFCE6"/>
+    <path d="M128 16 L137.2 33 L128 44 Z" fill="#FFE152"/>
+    <path d="M155.5 36.2 L128 44 L137.2 33 Z" fill="#FFF5B0"/>
+    <path d="M155.5 36.2 L142.2 49.5 L128 44 Z" fill="url(#g-star-shade)"/>
+    <path d="M145.4 68 L128 44 L142.2 49.5 Z" fill="#C45C06"/>
+    <path d="M145.4 68 L128 59.5 L128 44 Z" fill="#DF7C08"/>
+    <path d="M110.6 68 L128 44 L128 59.5 Z" fill="#F29B0D"/>
+    <path d="M110.6 68 L113.8 49.5 L128 44 Z" fill="#FFD33D"/>
+    <path d="M100.5 36.2 L128 44 L113.8 49.5 Z" fill="#FFE45C"/>
+    <path d="M100.5 36.2 L118.8 33 L128 44 Z" fill="#FFFBE0"/>
+    <!-- Star outer contour reinforce -->
+    <path d="M128 13 L137.8 31.8 L158.6 35.1 L143.6 50.0 L147.0 70.8 L128 61.1 L109.0 70.8 L112.4 50.0 L97.4 35.1 L118.2 31.8 Z"
+          stroke="#261710" stroke-width="5.8" stroke-linejoin="round"/>
+    <!-- Crisp bright specular rim along top-left star edge -->
+    <path d="M103 37 L119 34 L128 18" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+    <!-- ========== LAYER 7: GOLDEN RIM-LIGHT SPARKLES (황금 림라이트 & 반짝임) ========== -->
+    <!-- Upper-left 4-point sparkle -->
+    <g filter="url(#g-gold-glow)">
+      <path d="M40 24 C41.8 31.5 44.5 34.2 52 36 C44.5 37.8 41.8 40.5 40 48 C38.2 40.5 35.5 37.8 28 36 C35.5 34.2 38.2 31.5 40 24 Z"
+            fill="#FFFDF2" stroke="#F5A614" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Upper-right 4-point sparkle -->
+      <path d="M216 20 C217.4 26 219.6 28.2 225.5 29.5 C219.6 30.8 217.4 33 216 39 C214.6 33 212.4 30.8 206.5 29.5 C212.4 28.2 214.6 26 216 20 Z"
+            fill="#FFFDF2" stroke="#F5A614" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Lower-right crisp sparkle -->
+      <path d="M225 170 C226.2 175 228 176.8 233 178 C228 179.2 226.2 181 225 186 C223.8 181 222 179.2 217 178 C222 176.8 223.8 175 225 170 Z"
+            fill="#FFFDF2" stroke="#F5A614" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <!-- Small golden twinkle dots -->
+    <circle cx="84" cy="31" r="3.2" fill="#FFF7B2" stroke="#D97B08" stroke-width="1.4"/>
+    <circle cx="174" cy="34" r="2.8" fill="#FFF7B2" stroke="#D97B08" stroke-width="1.4"/>
+  </g>
+</svg>

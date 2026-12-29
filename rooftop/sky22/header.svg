@@ -1,0 +1,14 @@
+<svg viewBox="0 0 390 72" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="fill" x2="0" y2="1">
+    <stop stop-color="#314e6b"/><stop offset=".48" stop-color="#223c58"/><stop offset="1" stop-color="#142d46"/>
+  </linearGradient>
+  <pattern id="pin" width="6" height="6" patternUnits="userSpaceOnUse"><path stroke="#98e8ff" opacity=".04" d="M-1 1l2 -2M0 6l6 -6M5 7l2 -2"/></pattern>
+  <path id="base" d="M-4 -4H394V45H172Q165 45 161 51L155 61Q151 68 143 68H-4Z"/>
+</defs>
+<use href="#base" transform="translate(0 3)" fill="#162939" fill-opacity=".28"/>
+<use href="#base" fill="url(#fill)" stroke="#101e30" stroke-width="3"/>
+<use href="#base" fill="url(#pin)"/>
+<path d="M0 64.5H143Q149 64.5 152 59L158.5 49Q163 41.5 172 41.5H390" stroke="#85c3d8" stroke-opacity=".4" stroke-width="2" fill="none"/>
+<path d="M0 1H390" stroke="#85c3d8" stroke-opacity=".25" stroke-width="2"/>
+</svg>

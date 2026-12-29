@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <!-- Unified sticker drop shadow & golden rim glow -->
+    <filter id="e-sticker-shadow" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#11162E" flood-opacity="0.34"/>
+    </filter>
+    <filter id="e-gold-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Rich Luminous Gold Gradients (unified with guild.svg & assets/icons.png) -->
+    <linearGradient id="e-gold-main" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="24%" stop-color="#FFE14D"/>
+      <stop offset="60%" stop-color="#F6A40E"/>
+      <stop offset="100%" stop-color="#B85405"/>
+    </linearGradient>
+    <linearGradient id="e-gold-ring" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFFCE0"/>
+      <stop offset="30%" stop-color="#FFE459"/>
+      <stop offset="65%" stop-color="#F2990A"/>
+      <stop offset="100%" stop-color="#A84A04"/>
+    </linearGradient>
+    <linearGradient id="e-gold-trim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59F0A"/>
+      <stop offset="35%" stop-color="#FFF6B3"/>
+      <stop offset="70%" stop-color="#FFD43B"/>
+      <stop offset="100%" stop-color="#C96406"/>
+    </linearGradient>
+
+    <!-- Teal / Turquoise Calendar Frame & Gift Box -->
+    <linearGradient id="e-teal-board" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#69F0E2"/>
+      <stop offset="26%" stop-color="#22BFA9"/>
+      <stop offset="70%" stop-color="#0E7B77"/>
+      <stop offset="100%" stop-color="#08464C"/>
+    </linearGradient>
+    <linearGradient id="e-teal-box-front" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#76F4E7"/>
+      <stop offset="32%" stop-color="#24C4AE"/>
+      <stop offset="100%" stop-color="#0E7D78"/>
+    </linearGradient>
+    <linearGradient id="e-teal-box-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#199E93"/>
+      <stop offset="100%" stop-color="#094D52"/>
+    </linearGradient>
+    <linearGradient id="e-teal-lid" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#9BF8EE"/>
+      <stop offset="45%" stop-color="#2FD1BC"/>
+      <stop offset="100%" stop-color="#118680"/>
+    </linearGradient>
+
+    <!-- Festive Crimson / Coral-Red Header & Gift Bow -->
+    <linearGradient id="e-red-header" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FF8695"/>
+      <stop offset="25%" stop-color="#F63B4B"/>
+      <stop offset="72%" stop-color="#C91628"/>
+      <stop offset="100%" stop-color="#870C1B"/>
+    </linearGradient>
+    <linearGradient id="e-red-bow-lit" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFA5B0"/>
+      <stop offset="30%" stop-color="#F73E4E"/>
+      <stop offset="78%" stop-color="#C41527"/>
+      <stop offset="100%" stop-color="#7E0B1A"/>
+    </linearGradient>
+    <linearGradient id="e-red-bow-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC1A2C"/>
+      <stop offset="100%" stop-color="#6E0916"/>
+    </linearGradient>
+
+    <!-- Warm Cream Calendar Page & Curled Corner -->
+    <linearGradient id="e-paper" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FFF8E5"/>
+      <stop offset="100%" stop-color="#F2D7A0"/>
+    </linearGradient>
+    <linearGradient id="e-paper-stack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E6C382"/>
+      <stop offset="100%" stop-color="#B98743"/>
+    </linearGradient>
+    <linearGradient id="e-paper-curl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7DC"/>
+      <stop offset="55%" stop-color="#F2CE8A"/>
+      <stop offset="100%" stop-color="#C79246"/>
+    </linearGradient>
+
+    <!-- Sky-Blue Radial Medallion behind Event Star -->
+    <radialGradient id="e-sky-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7CE5FF" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#2BB5F4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#24BFA9" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Star Facet Shading -->
+    <linearGradient id="e-star-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2980B"/>
+      <stop offset="100%" stop-color="#AD4904"/>
+    </linearGradient>
+
+    <!-- Confetti Sky Blue -->
+    <linearGradient id="e-sky-confetti" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE8FF"/>
+      <stop offset="50%" stop-color="#29B6F6"/>
+      <stop offset="100%" stop-color="#1966D2"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#e-sticker-shadow)">
+    <!-- ========== LAYER 1: BACK CONFETTI STREAMERS (꽃가루 리본 뒤레이어) ========== -->
+    <g stroke="#1C1A33" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Top-left festive sky-blue curly streamer -->
+      <path d="M16 58 C12 40 24 28 38 30 C46 31 50 38 44 44 C38 49 28 45 28 56 C28 62 32 67 24 72 C18 70 17 65 16 58 Z"
+            fill="url(#e-sky-confetti)"/>
+      <!-- Top-right festive coral-red ribbon curl -->
+      <path d="M214 38 C226 30 242 36 244 49 C245 58 237 64 230 60 C225 57 229 48 220 48 C214 48 210 43 214 38 Z"
+            fill="url(#e-red-header)"/>
+      <!-- Right-mid festive teal pennant confetti -->
+      <path d="M228 84 L245 78 L240 97 L225 94 Z" fill="url(#e-teal-lid)"/>
+      <!-- Left-mid warm gold diamond confetti -->
+      <path d="M21 108 L31 117 L21 128 L12 118 Z" fill="url(#e-gold-main)"/>
+    </g>
+
+    <!-- ========== LAYER 2: 3D SPECIAL CALENDAR (청록·레드·금색 특별한 달력) ========== -->
+    <g transform="rotate(-4.5 112 132)">
+      <!-- 3D Extruded Golden-Teal Backboard Shadow/Thickness -->
+      <rect x="27" y="54" width="176" height="168" rx="26" fill="url(#e-gold-main)" stroke="#1E1930" stroke-width="7"/>
+      <!-- Inner Teal Metallic Calendar Case -->
+      <rect x="33" y="58" width="164" height="158" rx="21" fill="url(#e-teal-board)" stroke="#182038" stroke-width="4.5"/>
+      <!-- Bright golden top-left rim light on calendar case -->
+      <path d="M40 76 C40 65 48 61 58 61 L172 61" stroke="#FFFBE0" stroke-width="3.6" stroke-linecap="round" opacity="0.9"/>
+
+      <!-- Stacked Paper Depth Edge (bottom thickness of pages) -->
+      <path d="M42 104 L188 104 L188 197 C188 205 182 210 174 210 L56 210 C48 210 42 205 42 197 Z"
+            fill="url(#e-paper-stack)" stroke="#241914" stroke-width="4.2" stroke-linejoin="round"/>
+      <!-- Middle stacked page sheet line -->
+      <path d="M46 202 L184 202" stroke="#8C5D23" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- Main Top Ivory Calendar Page (with playful curled bottom-left corner) -->
+      <path d="M42 104 L188 104 L188 191 C188 198 183 203 175 203 L76 203 C60 203 42 190 42 174 Z"
+            fill="url(#e-paper)" stroke="#261B15" stroke-width="4.5" stroke-linejoin="round"/>
+
+      <!-- Graphic Calendar Grid Tiles (NO text, NO numbers — clean sky-teal blocks) -->
+      <g opacity="0.9">
+        <rect x="55" y="118" width="32" height="22" rx="6" fill="#D4F4F7" stroke="#8AD9E0" stroke-width="2"/>
+        <rect x="99" y="118" width="32" height="22" rx="6" fill="#C4EEFA" stroke="#7AC8F0" stroke-width="2"/>
+        <rect x="143" y="118" width="32" height="22" rx="6" fill="#D4F4F7" stroke="#8AD9E0" stroke-width="2"/>
+        <rect x="55" y="148" width="32" height="22" rx="6" fill="#C4EEFA" stroke="#7AC8F0" stroke-width="2"/>
+        <rect x="99" y="148" width="32" height="22" rx="6" fill="#FFEBA3" stroke="#F5B427" stroke-width="2"/>
+        <rect x="143" y="148" width="32" height="22" rx="6" fill="#D4F4F7" stroke="#8AD9E0" stroke-width="2"/>
+      </g>
+
+      <!-- Curled Bottom-Left Page Corner (matching assets/icons.png clipboard curl!) -->
+      <path d="M44 176 C56 177 68 181 74 202 C61 198 48 188 44 176 Z"
+            fill="url(#e-paper-curl)" stroke="#261B15" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M49 180 C57 181 64 185 69 194" stroke="#FFFDF2" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- Festive Crimson-Red Calendar Top Header -->
+      <path d="M35 76 C35 64 44 58 56 58 L174 58 C186 58 195 64 195 76 L195 106 L35 106 Z"
+            fill="url(#e-red-header)" stroke="#241422" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Glossy top specular pill highlight on red header -->
+      <path d="M52 66 L178 66" stroke="#FFB8C1" stroke-width="4.5" stroke-linecap="round" opacity="0.72"/>
+      <!-- Gleaming Golden Molding Seam Bar between Header and Page -->
+      <rect x="35" y="100" width="160" height="10" rx="3" fill="url(#e-gold-trim)" stroke="#261710" stroke-width="3.8"/>
+      <line x1="42" y1="103" x2="188" y2="103" stroke="#FFFCE6" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- 3 Dark Recessed Binder Holes & Cast Shadows -->
+      <g fill="#450A15">
+        <circle cx="67" cy="76" r="10.5"/>
+        <circle cx="115" cy="76" r="10.5"/>
+        <circle cx="163" cy="76" r="10.5"/>
+      </g>
+      <g fill="#19162B">
+        <circle cx="67" cy="74" r="8.2"/>
+        <circle cx="115" cy="74" r="8.2"/>
+        <circle cx="163" cy="74" r="8.2"/>
+      </g>
+
+      <!-- 3 Chunky 3D Golden Spiral Binder Rings -->
+      <g stroke="#261710" stroke-width="5.2" stroke-linejoin="round">
+        <rect x="59" y="34" width="16" height="42" rx="8" fill="url(#e-gold-ring)"/>
+        <rect x="107" y="34" width="16" height="42" rx="8" fill="url(#e-gold-ring)"/>
+        <rect x="155" y="34" width="16" height="42" rx="8" fill="url(#e-gold-ring)"/>
+      </g>
+      <!-- Crisp bright gold specular highlights on binder rings -->
+      <g stroke="#FFFDF0" stroke-width="3" stroke-linecap="round">
+        <line x1="64.5" y1="41" x2="64.5" y2="63"/>
+        <line x1="112.5" y1="41" x2="112.5" y2="63"/>
+        <line x1="160.5" y1="41" x2="160.5" y2="63"/>
+      </g>
+
+      <!-- ========== BIG 3D FACETED SPARKLING GOLDEN STAR ON CALENDAR ========== -->
+      <!-- Sky-teal luminous sunburst glow behind star -->
+      <circle cx="114" cy="153" r="44" fill="url(#e-sky-halo)"/>
+      <!-- Subtle radiating light ticks behind star -->
+      <g stroke="#29B6F6" stroke-width="3" stroke-linecap="round" opacity="0.55">
+        <line x1="114" y1="111" x2="114" y2="118"/>
+        <line x1="76" y1="130" x2="82" y2="134"/>
+        <line x1="152" y1="130" x2="146" y2="134"/>
+        <line x1="74" y1="173" x2="81" y2="169"/>
+      </g>
+      <!-- Star shadow on paper -->
+      <path d="M114 118 L124.8 139.2 L148.2 142.8 L131.2 159.4 L135.2 182.6 L114 171.6 L92.8 182.6 L96.8 159.4 L79.8 142.8 L103.2 139.2 Z"
+            fill="#C79246" opacity="0.42" transform="translate(2, 5)"/>
+      <!-- Main 3D Faceted Golden Star -->
+      <g filter="url(#e-gold-glow)">
+        <path d="M114 116 L124.8 137.2 L148.2 140.8 L131.2 157.4 L135.2 180.6 L114 169.6 L92.8 180.6 L96.8 157.4 L79.8 140.8 L103.2 137.2 Z"
+              fill="url(#e-gold-main)" stroke="#261710" stroke-width="6" stroke-linejoin="round"/>
+      </g>
+      <!-- Crisp 3D Star Bevel Facets -->
+      <path d="M114 119 L114 150 L104 138.5 Z" fill="#FFFCE6"/>
+      <path d="M114 119 L124 138.5 L114 150 Z" fill="#FFE052"/>
+      <path d="M144.8 142 L114 150 L124 138.5 Z" fill="#FFF5B2"/>
+      <path d="M144.8 142 L129.8 156.8 L114 150 Z" fill="url(#e-star-shade)"/>
+      <path d="M133.4 177.5 L114 150 L129.8 156.8 Z" fill="#C45C06"/>
+      <path d="M133.4 177.5 L114 167.8 L114 150 Z" fill="#DF7C08"/>
+      <path d="M94.6 177.5 L114 150 L114 167.8 Z" fill="#F29B0D"/>
+      <path d="M94.6 177.5 L98.2 156.8 L114 150 Z" fill="#FFD33D"/>
+      <path d="M83.2 142 L114 150 L98.2 156.8 Z" fill="#FFE45C"/>
+      <path d="M83.2 142 L104 138.5 L114 150 Z" fill="#FFFBE0"/>
+      <!-- Re-stroke Star Outline -->
+      <path d="M114 116 L124.8 137.2 L148.2 140.8 L131.2 157.4 L135.2 180.6 L114 169.6 L92.8 180.6 L96.8 157.4 L79.8 140.8 L103.2 137.2 Z"
+            stroke="#261710" stroke-width="5.5" stroke-linejoin="round"/>
+      <!-- Specular white-gold rim along upper-left star edge -->
+      <path d="M86 143 L104 139.5 L114 121" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    </g>
+
+    <!-- ========== LAYER 3: FOREGROUND 3D FESTIVE GIFT BOX (청록·금색·레드 선물 상자) ========== -->
+    <!-- Soft contact shadow cast onto calendar lower-right -->
+    <ellipse cx="184" cy="212" rx="48" ry="28" fill="#121833" opacity="0.28"/>
+
+    <g transform="translate(136, 124)">
+      <!-- Gift Box Body: Front-Left Face (Bright Teal) + Right Side Face (Deep Sea-Teal) -->
+      <path d="M14 54 L60 66 L60 112 L16 98 Z"
+            fill="url(#e-teal-box-front)" stroke="#1B1A33" stroke-width="5.6" stroke-linejoin="round"/>
+      <path d="M60 66 L98 52 L96 96 L60 112 Z"
+            fill="url(#e-teal-box-side)" stroke="#1B1A33" stroke-width="5.6" stroke-linejoin="round"/>
+
+      <!-- Wide Gleaming Golden Vertical Ribbons on Box Body -->
+      <path d="M30 58.5 L44 62.2 L44 107 L31 102.8 Z"
+            fill="url(#e-gold-main)" stroke="#261710" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M73 61.2 L86 56.5 L84.5 101 L72.5 106.5 Z"
+            fill="url(#e-gold-ring)" stroke="#261710" stroke-width="3.6" stroke-linejoin="round"/>
+      <!-- Specular edge on front golden ribbon -->
+      <line x1="34.5" y1="63" x2="35" y2="100" stroke="#FFFCE6" stroke-width="2.2" stroke-linecap="round" opacity="0.88"/>
+
+      <!-- Subtle lid shadow band under lid overhang -->
+      <path d="M15 58 L60 70 L97 56" stroke="#08363B" stroke-width="4" opacity="0.45"/>
+
+      <!-- Gift Box Overhang Lid (3D Top + Front-Left Rim + Right Rim) -->
+      <path d="M8 40 L60 54 L104 38 L54 25 Z"
+            fill="url(#e-teal-lid)" stroke="#1B1A33" stroke-width="5.6" stroke-linejoin="round"/>
+      <path d="M8 40 L60 54 L60 69 L9 54 Z"
+            fill="url(#e-teal-box-front)" stroke="#1B1A33" stroke-width="5.6" stroke-linejoin="round"/>
+      <path d="M60 54 L104 38 L103 53 L60 69 Z"
+            fill="url(#e-teal-box-side)" stroke="#1B1A33" stroke-width="5.6" stroke-linejoin="round"/>
+
+      <!-- Golden Cross Ribbons across Top Lid & Lid Rim -->
+      <path d="M27 45 L75 30.5 L87 33.8 L39 48.5 Z"
+            fill="url(#e-gold-main)" stroke="#261710" stroke-width="3.4" stroke-linejoin="round"/>
+      <path d="M35 31.5 L85 45 L73 49.5 L24 35.5 Z"
+            fill="url(#e-gold-main)" stroke="#261710" stroke-width="3.4" stroke-linejoin="round"/>
+      <path d="M28 45.5 L42 49.2 L42 63.5 L28.5 59.8 Z"
+            fill="url(#e-gold-main)" stroke="#261710" stroke-width="3.4" stroke-linejoin="round"/>
+      <path d="M74 48.8 L88 43.8 L87.5 58.2 L74 63.5 Z"
+            fill="url(#e-gold-ring)" stroke="#261710" stroke-width="3.4" stroke-linejoin="round"/>
+
+      <!-- Crisp golden rim highlight along lid top-left edge -->
+      <path d="M14 40 L54 28" stroke="#E0FFF9" stroke-width="3" stroke-linecap="round" opacity="0.88"/>
+
+      <!-- Lush 3D Crimson-Red Ribbon Bow atop Gift Box -->
+      <!-- Bow fluttering tails -->
+      <path d="M46 38 C36 45 26 53 19 63 L31 61 L35 69 C41 58 47 48 53 42 Z"
+            fill="url(#e-red-bow-lit)" stroke="#26121E" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M65 39 C76 46 84 53 91 63 L80 61 L76 69 C70 59 64 50 58 43 Z"
+            fill="url(#e-red-bow-lit)" stroke="#26121E" stroke-width="4.5" stroke-linejoin="round"/>
+      <!-- Left Bow Loop -->
+      <path d="M53 34 C44 14 21 8 16 22 C12 33 27 42 50 39 Z"
+            fill="url(#e-red-bow-lit)" stroke="#26121E" stroke-width="5.2" stroke-linejoin="round"/>
+      <!-- Left Bow Inner Shadow Fold -->
+      <path d="M47 36 C38 27 28 24 23 28 C25 34 36 37 47 36 Z" fill="url(#e-red-bow-dark)"/>
+      <!-- Right Bow Loop -->
+      <path d="M61 34 C72 13 94 9 98 23 C101 34 85 42 63 39 Z"
+            fill="url(#e-red-bow-lit)" stroke="#26121E" stroke-width="5.2" stroke-linejoin="round"/>
+      <!-- Right Bow Inner Shadow Fold -->
+      <path d="M66 36 C75 27 85 24 90 28 C88 34 77 37 66 36 Z" fill="url(#e-red-bow-dark)"/>
+      <!-- Bow Glossy Highlights -->
+      <path d="M23 19 C31 15 41 18 47 26" stroke="#FFC2CA" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M90 19 C83 15 73 19 67 27" stroke="#FFC2CA" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- Center Plump Bow Knot with Golden Rim Glint -->
+      <ellipse cx="57" cy="36" rx="10.5" ry="9" fill="url(#e-red-bow-lit)" stroke="#26121E" stroke-width="4.8"/>
+      <path d="M52 32.5 C55 30.5 60 30.5 63 32.5" stroke="#FFD6DC" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+
+    <!-- ========== LAYER 4: FOREGROUND CONFETTI & GOLDEN SPARKLES (꽃가루 & 반짝별) ========== -->
+    <!-- Festive crisp outlined confetti pieces -->
+    <g stroke="#1C1A33" stroke-width="3.5" stroke-linejoin="round">
+      <!-- Top-center-right golden diamond -->
+      <path d="M204 20 L213 28 L204 37 L195 28 Z" fill="url(#e-gold-main)"/>
+      <!-- Lower-left festive sky-blue diamond -->
+      <path d="M26 205 L36 213 L26 223 L16 214 Z" fill="url(#e-sky-confetti)"/>
+      <!-- Lower-left coral-red festive dot -->
+      <circle cx="46" cy="233" r="6" fill="url(#e-red-header)"/>
+      <!-- Top-left golden confetti dot -->
+      <circle cx="62" cy="18" r="5.5" fill="url(#e-gold-main)"/>
+    </g>
+
+    <!-- Luminous 4-Point White-Gold Sparkles (matching guild.svg) -->
+    <g filter="url(#e-gold-glow)">
+      <!-- Big sparkle near top-right of calendar -->
+      <path d="M214 66 C216 74.5 219 77.5 227.5 79.5 C219 81.5 216 84.5 214 93 C212 84.5 209 81.5 200.5 79.5 C209 77.5 212 74.5 214 66 Z"
+            fill="#FFFDF2" stroke="#F5A614" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Crisp sparkle near upper-left -->
+      <path d="M35 80 C36.5 86.5 39 89 45.5 90.5 C39 92 36.5 94.5 35 101 C33.5 94.5 31 92 24.5 90.5 C31 89 33.5 86.5 35 80 Z"
+            fill="#FFFDF2" stroke="#F5A614" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Crisp sparkle right above the gift bow -->
+      <path d="M180 116 C181.4 122 183.6 124.2 189.5 125.5 C183.6 126.8 181.4 129 180 135 C178.6 129 176.4 126.8 170.5 125.5 C176.4 124.2 178.6 122 180 116 Z"
+            fill="#FFFDF2" stroke="#F5A614" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <!-- Tiny warm twinkle dots -->
+    <circle cx="144" cy="19" r="3" fill="#FFF7B2" stroke="#D97B08" stroke-width="1.4"/>
+    <circle cx="238" cy="126" r="3.2" fill="#FFF7B2" stroke="#D97B08" stroke-width="1.4"/>
+  </g>
+</svg>
