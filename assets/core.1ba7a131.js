@@ -1,0 +1,1 @@
+const BUS=(()=>{const e={};return{on:(t,n)=>(e[t]||=[]).push(n),emit:(t,...n)=>(e[t]||[]).forEach(e=>{try{e(...n)}catch(e){console.error(t,e)}})}})();

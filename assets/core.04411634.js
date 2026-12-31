@@ -1,0 +1,1 @@
+window.WEEKART={};for(const e of WEEKDATA.bosses){const t={}[e.id];if(t)e.art=t}
