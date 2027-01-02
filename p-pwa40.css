@@ -30,3 +30,12 @@ html.pwa40-on.pwa40-standalone.pwa40-sab #tab {
   padding-bottom: calc(env(safe-area-inset-bottom, 0px) / var(--fitz, 1));
   box-sizing: content-box;
 }
+
+/* polish42:holdimg */
+html.pwa40-on #sh40-hold-img,
+#sh40-hold-img {
+  -webkit-touch-callout: default !important;
+  -webkit-user-select: auto !important;
+  user-select: auto !important;
+  pointer-events: auto !important;
+}
