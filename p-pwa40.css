@@ -1,0 +1,32 @@
+/* pwa40: iOS/안드로이드 홈화면 설치·노치 안전영역 보강 (끄기: FLAG24.pwa40 = false)
+   - 모든 규칙은 html.pwa40-on 범위에만 적용(플래그 off 시 39x 그대로 복귀)
+   - 그라데이션·광택·빛 번짐·이모지 0, fit2.js / p-fit39.css / p-front25.css 좌표계 무간섭 */
+html.pwa40-on {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+html.pwa40-on body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* iOS Safari 자동 글자 확대 차단(FIT39의 명시적 ux1-lg 115% size-adjust에는 무간섭) */
+html.pwa40-on.pwa40-ios body {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* 홈화면 독립 앱(standalone) 실행 시 안전영역 바탕색을 theme-color(#212a36)와 일치 */
+html.pwa40-on.pwa40-standalone {
+  background: #212a36;
+}
+
+/* 홈화면 독립 앱 + FaceID 홈 인디케이터 기기에서만 하단 탭 바가 홈 바에 가리지 않게 보호
+   (일반 브라우저/데스크톱/safe-area 0 기기에서는 0px로 무변화, 기존 17개 env(safe-area-inset-*) 규칙과 이중 패딩 없음) */
+html.pwa40-on.pwa40-standalone.pwa40-sab #pday-nav,
+html.pwa40-on.pwa40-standalone.pwa40-sab #tab {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) / var(--fitz, 1));
+  box-sizing: content-box;
+}
