@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildId": "e80bd509",
+  "buildId": "a21c0ff8",
   "legacy": {
     "core": [
       "p-fmt42.js",
@@ -1019,7 +1019,8 @@
       "p-events500.js",
       "p-gears500.js",
       "p-vfx500.js",
-      "p-expand500-wire.js"
+      "p-expand500-wire.js",
+      "p-look60.css"
     ]
   },
   "lazy": [],
@@ -1218,9 +1219,9 @@
       "css": [],
       "deps": [],
       "requiresRest": true,
-      "gzipBytes": 49005,
+      "gzipBytes": 49007,
       "budgetKiB": 25,
-      "inlineGzipBytes": 45363,
+      "inlineGzipBytes": 45365,
       "overBudget": true
     },
     "core": {
@@ -1515,7 +1516,7 @@
         "assets/core.45004e39.js",
         "assets/core.734c797c.js",
         "assets/core.74927503.js",
-        "assets/core.85d5b9d2.js",
+        "assets/core.886f5229.js",
         "assets/core.a0051e92.js",
         "assets/core.a46d4082.js",
         "assets/core.b7d1e1bc.js",
@@ -1530,7 +1531,7 @@
         "boot"
       ],
       "requiresRest": false,
-      "gzipBytes": 2150921,
+      "gzipBytes": 2150938,
       "budgetKiB": 395,
       "overBudget": true
     },
@@ -2223,29 +2224,30 @@
         "p-trig42.css",
         "p-trig42.js",
         "p-look41.css",
-        "p-look41.js"
+        "p-look41.js",
+        "p-look60.css"
       ],
       "files": [
         "assets/rest.14cb0621.js",
+        "assets/rest.22b55090.js",
         "assets/rest.268799e9.js",
-        "assets/rest.2e887e3c.css",
-        "assets/shared.5b9746ccdfeb6307.css",
+        "assets/rest.3131c04e.js",
+        "assets/rest.39feb267.css",
+        "assets/shared.b4d6d2a2906b8dae.css",
         "assets/shared.ec3b5d79bd53f90c.css",
         "assets/shared.1edd0600d23239c4.css",
         "assets/shared.50668cd7edcf19a1.css",
         "assets/shared.ec8362be2b0353d2.css",
-        "assets/rest.3131c04e.js",
         "assets/rest.3b1ab11b.js",
         "assets/rest.419f9f0b.js",
-        "assets/rest.4d8c192d.js",
         "assets/rest.4fec14af.js",
+        "assets/rest.55b4cd19.js",
         "assets/rest.6982d718.js",
-        "assets/rest.8be31472.js",
         "assets/rest.96bcfd14.js",
         "assets/rest.a28f2303.js",
-        "assets/rest.a2d3d8e8.js",
         "assets/rest.b0f2a599.js",
-        "assets/rest.dc552e11.js"
+        "assets/rest.dc552e11.js",
+        "assets/rest.fbf10ee2.js"
       ],
       "js": [],
       "css": [],
@@ -2253,7 +2255,7 @@
         "core"
       ],
       "requiresRest": true,
-      "gzipBytes": 5002685,
+      "gzipBytes": 5005187,
       "budgetKiB": 440,
       "overBudget": true
     },
