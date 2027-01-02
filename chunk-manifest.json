@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildId": "bbb54252",
+  "buildId": "32f825c9",
   "legacy": {
     "core": [
       "p-fmt42.js",
@@ -1244,9 +1244,9 @@
       "css": [],
       "deps": [],
       "requiresRest": true,
-      "gzipBytes": 49012,
+      "gzipBytes": 49006,
       "budgetKiB": 25,
-      "inlineGzipBytes": 45370,
+      "inlineGzipBytes": 45364,
       "overBudget": true
     },
     "core": {
@@ -1525,18 +1525,19 @@
         "assets/core.140baf2f.js",
         "assets/core.1ba7a131.js",
         "assets/core.1ca3288b.js",
-        "assets/core.2f1d8db8.js",
         "assets/core.45004e39.js",
-        "assets/core.734c797c.js",
-        "assets/core.74927503.js",
-        "assets/core.898e49b5.js",
-        "assets/core.8b8b9ea8.js",
+        "assets/core.4c5b75bc.js",
+        "assets/core.56674901.js",
+        "assets/core.737507f3.js",
         "assets/core.a0051e92.js",
+        "assets/core.a390a66c.js",
         "assets/core.a46d4082.js",
         "assets/core.b7d1e1bc.js",
         "assets/core.e0991b78.js",
         "assets/core.e0ba894f.js",
         "assets/core.e24c0663.js",
+        "assets/core.e848cb05.js",
+        "assets/core.e8fea560.js",
         "assets/core.fa643ce3.css",
         "assets/shared.78435e09ee661561.css",
         "assets/shared.228ed98c828410a3.css",
@@ -1547,8 +1548,7 @@
         "assets/shared.b27988957a12b421.css",
         "assets/shared.6d4e8717e5d71986.css",
         "assets/shared.c52dd81badfb8911.css",
-        "assets/shared.e489950812f2d12b.css",
-        "assets/core.fd6255fb.js"
+        "assets/shared.e489950812f2d12b.css"
       ],
       "js": [],
       "css": [],
@@ -1556,7 +1556,7 @@
         "boot"
       ],
       "requiresRest": false,
-      "gzipBytes": 2151157,
+      "gzipBytes": 2152014,
       "budgetKiB": 395,
       "overBudget": true
     },
@@ -2252,25 +2252,25 @@
         "p-look41.js"
       ],
       "files": [
-        "assets/rest.14cb0621.js",
+        "assets/rest.1fbd09c8.js",
         "assets/rest.268799e9.js",
         "assets/rest.3131c04e.js",
-        "assets/rest.43cdd6ae.js",
-        "assets/rest.4fcf0157.js",
+        "assets/rest.4e8d7e2a.js",
         "assets/rest.6982d718.js",
+        "assets/rest.6eb86eba.js",
         "assets/rest.96bcfd14.js",
         "assets/rest.a28f2303.js",
         "assets/rest.abbf3233.js",
         "assets/rest.b0f2a599.js",
-        "assets/rest.d68f7fbc.js",
-        "assets/rest.dc552e11.js",
-        "assets/rest.f2dc07ae.js",
-        "assets/rest.f3552206.css",
-        "assets/shared.b4d6d2a2906b8dae.css",
+        "assets/rest.cd2b4a61.css",
+        "assets/shared.3f72b50a83af3d67.css",
         "assets/shared.ec3b5d79bd53f90c.css",
         "assets/shared.1edd0600d23239c4.css",
         "assets/shared.50668cd7edcf19a1.css",
         "assets/shared.ec8362be2b0353d2.css",
+        "assets/rest.cda5fb33.js",
+        "assets/rest.dc552e11.js",
+        "assets/rest.e6b12c14.js",
         "assets/rest.fbf10ee2.js"
       ],
       "js": [],
@@ -2279,7 +2279,7 @@
         "core"
       ],
       "requiresRest": true,
-      "gzipBytes": 5054999,
+      "gzipBytes": 5056265,
       "budgetKiB": 440,
       "overBudget": true
     },
